@@ -143,8 +143,8 @@ function Datenschutz() {
         </p>
         <p>
           Von RevenueCat erhalten und speichern wir nur: Store (App Store oder Google Play), Produkt, Ende des
-          bezahlten Zeitraums und ob Vela+ aktiv ist. Löschst du dein Konto, löschen wir diese Angaben sofort. Ein
-          In-App-Abo können wir nicht für dich beenden; kündige es vorher in den Abo-Einstellungen deines Apple- bzw.
+          bezahlten Zeitraums und ob Vela+ aktiv ist. Löschst du dein Konto, löschen wir diese Angaben sofort und
+          lassen auch deinen Kundendatensatz bei RevenueCat löschen. Ein In-App-Abo können wir nicht für dich beenden; kündige es vorher in den Abo-Einstellungen deines Apple- bzw.
           Google-Kontos.
         </p>
       </Section>

@@ -21,6 +21,7 @@ import { env } from "@/lib/env.server";
 import { syncPlus } from "./stripe.server";
 import { entitlementFromSubscriber, eventUserIds, type StoreEntitlement } from "./store-entitlement";
 import { publicSdkKeys, type StoreSdk } from "./in-app-purchase";
+import { deleteRevenueCatCustomer, type CustomerDeletion } from "./revenuecat-customer";
 
 export class RevenueCatError extends Error {}
 
@@ -114,4 +115,14 @@ export async function handleRevenueCatEvent(sql: Sql, event: unknown): Promise<n
     updated += 1;
   }
   return updated;
+}
+
+/**
+ * Account deletion: also delete the customer at RevenueCat (our processor),
+ * so the VELA user id and its purchase history don't stay there. Skipped when
+ * no secret key is set; never throws. A running store subscription is not
+ * ended by this (only the person can cancel it in their Apple/Google account).
+ */
+export async function forgetStoreCustomer(userId: string): Promise<{ result: CustomerDeletion; status: number | null }> {
+  return deleteRevenueCatCustomer(userId, { key: env("REVENUECAT_SECRET_KEY") });
 }

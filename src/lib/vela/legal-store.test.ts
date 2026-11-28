@@ -16,6 +16,7 @@ describe("legal texts for in-app purchases", () => {
     assert.match(page, /Standardvertragsklauseln/);
     assert.match(page, /App Store/);
     assert.match(page, /Google Play/);
+    assert.match(page, /Kundendatensatz bei RevenueCat löschen/);
   });
 
   it("AGB explain store billing, renewal, cancellation 24 h before, refunds and restore", () => {

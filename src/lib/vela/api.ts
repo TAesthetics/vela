@@ -1418,6 +1418,18 @@ export const deleteProfile = createServerFn({ method: "POST" })
       await tx`delete from "account" where "userId" = ${id}`;
       await tx`delete from "user" where id = ${id}`;
     });
+    // DSGVO Art. 17 at our processor too: delete the customer at RevenueCat
+    // (no-op until it's set up). Only after the account is gone, and a failure
+    // never undoes or blocks the deletion; it's logged without the user id.
+    try {
+      const { forgetStoreCustomer } = await import("@/lib/vela/store-purchases.server");
+      const { result, status } = await forgetStoreCustomer(id);
+      if (result === "failed") {
+        await recordServerError("revenuecat:delete-customer", new Error(`RevenueCat ${status ?? "nicht erreichbar"}`));
+      }
+    } catch (err) {
+      await recordServerError("revenuecat:delete-customer", err).catch(() => {});
+    }
     return emptySnapshot();
   });
 

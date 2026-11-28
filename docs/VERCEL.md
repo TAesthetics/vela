@@ -107,7 +107,10 @@ Webhook (RevenueCat → Integrationen → Webhooks): `https://<deine-domain>/api
 Produktion und Sandbox (Apple prüft Käufe in der Sandbox). Jedes Ereignis liest den Stand
 frisch bei RevenueCat nach, Reihenfolge und Doppelte sind egal. Gespeichert wird nur
 Store, Produkt, Ablaufdatum und aktiv ja/nein (Tabelle `vela_store_purchases`), gelöscht
-mit dem Konto. In-App-Abos kann VELA nicht selbst kündigen; die App weist beim
+mit dem Konto. Beim Konto-Löschen löscht der Server außerdem den Kunden bei RevenueCat
+(`DELETE /v1/subscribers/{id}` mit `REVENUECAT_SECRET_KEY`, ohne Schlüssel übersprungen; klappt
+das nicht, ist das Konto trotzdem gelöscht und der Fehler steht unter /admin/age).
+In-App-Abos kann VELA nicht selbst kündigen; die App weist beim
 Konto-Löschen darauf hin.
 Die SDK-Schlüssel sind öffentlich (sie stecken in jeder App), der Server gibt aber nur Werte mit
 `appl_`- bzw. `goog_`-Anfang weiter; ein versehentlich eingetragener `sk_…`-Schlüssel erreicht nie ein Handy.
