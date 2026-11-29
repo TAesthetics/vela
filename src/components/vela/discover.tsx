@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { EyeOff, Flame, Lock, PenLine, Undo2, X } from "lucide-react";
 import {
+  EMAIL_UNCONFIRMED_TEXT,
   ORBITS,
   orbitLabel,
   resonance,
@@ -61,6 +62,12 @@ export function Discover({
 
   function requestSpark(promptId: string, note: string) {
     if (fly || !topRef.current) return;
+    // Server refuses it anyway; say why instead of letting the card fly off and back.
+    if (useVela.getState().emailUnconfirmed) {
+      setSheet(false);
+      useVela.setState({ toast: EMAIL_UNCONFIRMED_TEXT });
+      return;
+    }
     if (left === 0) {
       onPlus();
       return;

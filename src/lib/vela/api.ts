@@ -5,6 +5,7 @@ import { getSql, withTransaction, type Sql } from "@/lib/db";
 import { authMiddleware } from "@/lib/auth/middleware";
 import { errorMonitor } from "@/lib/vela/error-monitor";
 import { userFacingError } from "@/lib/vela/user-facing-error";
+import { mailConfigFrom } from "@/lib/vela/mail";
 import { ACTION_LIMITED_TEXT, EXPORT_LIMITED_TEXT, LOAD_LIMITED_TEXT } from "@/lib/vela/request-failure";
 import {
   FREE_SWIPES,
@@ -20,6 +21,7 @@ import {
   OLDER_PAGE_SIZE,
   olderPageStart,
   consentProblem,
+  EMAIL_UNCONFIRMED_TEXT,
   type Me,
   type Message,
   type Orbit,
@@ -296,6 +298,22 @@ async function canInteract(sql: Sql, me: string, other: string) {
   if (mine[0]?.status !== "active") return false;
   if ((await statusOf(sql, other)) !== "active") return false;
   return !(await isBlocked(sql, me, other));
+}
+
+/**
+ * True while e-mail confirmation is switched on (RESEND_API_KEY + MAIL_FROM,
+ * see mail.ts) and this account has not confirmed its address. Such accounts
+ * may browse but not send sparks or messages, so a ban by e-mail can't be
+ * dodged with made-up addresses. Off (false) without a mail service.
+ */
+async function emailUnconfirmed(sql: Sql, userId: string) {
+  if (!mailConfigFrom(process.env)) return false;
+  const rows = await sql<{ emailVerified: boolean | string | null }>`
+    select "emailVerified" from "user" where id = ${userId}
+  `;
+  // No auth row (dev user without sign-in): nothing to confirm.
+  if (!rows[0]) return false;
+  return !asBool(rows[0].emailVerified);
 }
 
 /** True once the operator approved an ID for this person. */
@@ -600,6 +618,7 @@ async function snapshot(sql: Sql, userId: string, options: SnapshotOptions = {})
     inbound: plus ? inboundRows.map((row) => toPerson(row, true)) : [],
     inboundCount: Number(inboundRows[0]?.total ?? 0),
     threads,
+    emailUnconfirmed: await emailUnconfirmed(sql, userId),
   };
 }
 
@@ -808,6 +827,10 @@ export const swipe = createServerFn({ method: "POST" })
       from vela_profiles where user_id = ${toUser}
     `;
     if (!target[0]) return { status: "skip" as const, snapshot: await reply() };
+    // Passing is fine unconfirmed; a spark reaches another person.
+    if (direction === "spark" && (await emailUnconfirmed(sql, context.userId))) {
+      return { status: "unconfirmed" as const, snapshot: await reply() };
+    }
     if (!(await canInteract(sql, context.userId, toUser))) {
       return { status: "skip" as const, snapshot: await reply() };
     }
@@ -991,6 +1014,9 @@ export const sendMessage = createServerFn({ method: "POST" })
     }
     if (!(await canInteract(sql, context.userId, toUser))) {
       return { error: "Dieses Gespräch ist beendet.", snapshot: await reply() };
+    }
+    if (await emailUnconfirmed(sql, context.userId)) {
+      return { error: EMAIL_UNCONFIRMED_TEXT, snapshot: await reply() };
     }
     // Limit checks, a duplicate check and the insert run in one transaction
     // under a per-sender advisory lock, so parallel requests can't overrun the

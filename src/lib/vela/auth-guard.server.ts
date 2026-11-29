@@ -14,6 +14,12 @@ const AUTH_RULES: Array<{ match: (path: string) => boolean; scope: string; rule:
   { match: (p) => p.startsWith("/sign-up/"), scope: "vela:auth-sign-up", rule: { windowSec: 60 * 60, max: 10 } },
   { match: (p) => p === "/change-password", scope: "vela:auth-change-password", rule: { windowSec: 15 * 60, max: 10 } },
   { match: (p) => p === "/change-email", scope: "vela:auth-change-email", rule: { windowSec: 60 * 60, max: 10 } },
+  // Each call sends a real mail (costs quota, can annoy a stranger's inbox).
+  {
+    match: (p) => p === "/send-verification-email",
+    scope: "vela:auth-send-verification",
+    rule: { windowSec: 60 * 60, max: 5 },
+  },
 ];
 
 /** Rule for a request URL under /api/auth, or null when it is not limited here. */
@@ -156,4 +162,44 @@ export async function weakPasswordRejected(request: Request): Promise<Response |
     status: 400,
     headers: { "content-type": "application/json" },
   });
+}
+
+/**
+ * Per-address brake on confirmation mails: Better Auth also sends one when
+ * nobody is signed in (for any unconfirmed address), so without this a
+ * stranger could fill someone's inbox from many IPs. The key is a hash.
+ */
+export const VERIFICATION_MAIL_ADDRESS_RULE: RateRule = { windowSec: 60 * 60, max: 3 };
+
+/** E-mail of an /api/auth/send-verification-email request, or null for any other request. */
+export async function verificationMailAddressOf(request: Request): Promise<string | null> {
+  let pathname: string;
+  try {
+    pathname = new URL(request.url).pathname;
+  } catch {
+    return null;
+  }
+  if (!/\/api\/auth\/send-verification-email\/?$/.test(pathname)) return null;
+  try {
+    const body = (await request.clone().json()) as { email?: unknown };
+    const email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
+    return email && email.length <= 320 ? email : null;
+  } catch {
+    return null;
+  }
+}
+
+/** 429 when this address already got VERIFICATION_MAIL_ADDRESS_RULE.max mails this hour. Fails open on DB errors. */
+export async function verificationMailLimited(email: string, getSql: () => Promise<Sql>): Promise<Response | null> {
+  try {
+    const sql = await getSql();
+    const key = rateLimitKey("vela:auth-verify-mail-address", email);
+    if (await consumeRateLimit(sql, key, VERIFICATION_MAIL_ADDRESS_RULE)) return null;
+  } catch {
+    return null;
+  }
+  return new Response(
+    JSON.stringify({ code: "TOO_MANY_REQUESTS", message: "Zu viele Mails an diese Adresse. Warte bitte eine Stunde." }),
+    { status: 429, headers: { "content-type": "application/json", "retry-after": String(VERIFICATION_MAIL_ADDRESS_RULE.windowSec) } },
+  );
 }

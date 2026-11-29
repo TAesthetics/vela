@@ -93,3 +93,19 @@ describe("per-account sign-in brake", () => {
     assert.match(client, /code === "ACCOUNT_LOCKED"/);
   });
 });
+
+describe("confirmation mails", () => {
+  it("are limited per IP and per address", async () => {
+    const { verificationMailAddressOf, VERIFICATION_MAIL_ADDRESS_RULE } = await import("./auth-guard.server.ts");
+    assert.deepEqual(authRuleFor("https://vela.example/api/auth/send-verification-email"), {
+      scope: "vela:auth-send-verification",
+      rule: { windowSec: 3600, max: 5 },
+    });
+    assert.equal(VERIFICATION_MAIL_ADDRESS_RULE.max, 3);
+    const req = (path: string, body: unknown) =>
+      new Request(`https://vela.example/api/auth/${path}`, { method: "POST", body: JSON.stringify(body) });
+    assert.equal(await verificationMailAddressOf(req("send-verification-email", { email: " A@B.at " })), "a@b.at");
+    assert.equal(await verificationMailAddressOf(req("sign-in/email", { email: "a@b.at" })), null);
+    assert.equal(await verificationMailAddressOf(req("send-verification-email", { email: 5 })), null);
+  });
+});

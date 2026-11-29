@@ -43,12 +43,32 @@ Nach jeder Änderung: **Deployments → … → Redeploy**.
 ## 4. Anmeldung
 
 E-Mail + Passwort (Better Auth, Passwort mind. 8 Zeichen, nur als Hash gespeichert).
-Kein Google, kein X, kein Mail-Dienst: keine Bestätigungs- und keine Reset-Mails.
-Passwort vergessen → Mail an den Betreiber.
+Kein Google, kein X. Passwort vergessen → Mail an den Betreiber.
+
+### E-Mail-Bestätigung (vorbereitet, aus bis zum Einrichten)
+
+Ohne Mail-Dienst wird keine Adresse bestätigt. Sobald beide Variablen gesetzt sind, bekommt jede
+neue Registrierung eine Mail mit Bestätigungslink (24 Stunden gültig). Unbestätigte Konten können
+sich anmelden und umsehen, aber keine Funken und keine Nachrichten senden (der Server lehnt ab,
+die App zeigt oben einen Hinweis mit „Mail erneut senden“). Das gilt auch für **alle bestehenden
+Konten**, die ihre Adresse noch nie bestätigt haben: sie sehen den Hinweis und schicken sich den
+Link selbst. Erneut senden: höchstens 5 pro Stunde pro IP und 3 pro Stunde pro Adresse.
+
+| Variable | Wert |
+| --- | --- |
+| `RESEND_API_KEY` | resend.com → API Keys → „Sending access“ (`re_…`) |
+| `MAIL_FROM` | Absender auf einer bei Resend bestätigten Domain, z. B. `Vela <hallo@deine-domain.at>` |
+
+Voraussetzung: eine **eigene Domain** (eine `*.vercel.app`-Adresse kann man bei Resend nicht
+bestätigen). Bei Resend die Domain hinzufügen und die angezeigten DNS-Einträge (SPF/DKIM) beim
+Domain-Anbieter eintragen. Der Gratis-Tarif von Resend reicht für den Anfang (Stand Nov. 2026:
+3.000 Mails/Monat, 100/Tag). Resend als Auftragsverarbeiter steht schon in der Datenschutzerklärung
+(Punkt 2); der Auftragsverarbeitungsvertrag (resend.com/legal/dpa) gilt mit dem Konto.
+Danach Redeploy und einmal selbst registrieren: die Mail muss ankommen (auch Spam-Ordner prüfen).
 
 **Wichtig:** Registriere dich nach dem ersten Deploy sofort selbst mit der Adresse aus
-`ADMIN_EMAILS`. E-Mails werden nicht bestätigt, also bekommt Admin-Rechte, wer die
-Adresse zuerst registriert.
+`ADMIN_EMAILS`. Ohne Mail-Dienst werden E-Mails nicht bestätigt, also bekommt Admin-Rechte,
+wer die Adresse zuerst registriert.
 
 Jede Adresse aus `ADMIN_EMAILS` wird beim ersten Öffnen von `/admin` fest an dieses Konto
 gebunden (Tabelle `vela_admin_pins`). Wird das Konto gelöscht und jemand registriert die

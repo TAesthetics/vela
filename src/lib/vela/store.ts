@@ -18,9 +18,9 @@ import {
 } from "@/lib/vela/api";
 import { ACTION_LIMITED_TEXT, LOAD_LIMITED_TEXT, SIGNED_OUT_TEXT, failureText, isActionLimited, isLoadLimited, isOffline, isUnauthorized, loadFailureText, type FailedAction } from "@/lib/vela/request-failure";
 import { reportError } from "@/lib/vela/error-reporter";
-import { emptySnapshot, keepOlderMessages, mergeMessages, messageTotal, prependOlder, type Billing, type Me, type Person, type Snapshot, type Suspension, type Thread } from "@/lib/vela/data";
+import { EMAIL_UNCONFIRMED_TEXT, emptySnapshot, keepOlderMessages, mergeMessages, messageTotal, prependOlder, type Billing, type Me, type Person, type Snapshot, type Suspension, type Thread } from "@/lib/vela/data";
 
-export type SparkResult = "match" | "sent" | "ok" | "limit" | "skip" | "filtered";
+export type SparkResult = "match" | "sent" | "ok" | "limit" | "skip" | "filtered" | "unconfirmed";
 
 type VelaStore = {
   ready: boolean;
@@ -44,6 +44,8 @@ type VelaStore = {
   inbound: Person[];
   inboundCount: number;
   threads: Thread[];
+  /** E-mail confirmation is on and still open: no sparks or messages yet (banner in app.tsx). */
+  emailUnconfirmed: boolean;
   frontId: string | null;
   seen: Record<string, number>;
   seenCoach: boolean;
@@ -196,6 +198,7 @@ function apply(snapshot: Snapshot, extra?: Partial<VelaStore>) {
     inbound: snapshot.inbound,
     inboundCount: snapshot.inboundCount,
     threads: snapshot.threads,
+    emailUnconfirmed: snapshot.emailUnconfirmed,
     ready: true,
     loadError: null,
     ...extra,
@@ -260,6 +263,7 @@ export const useVela = create<VelaStore>((set, get) => ({
       inbound: snapshot.inbound,
       inboundCount: snapshot.inboundCount,
       threads: mergeThreads(snapshot.threads, get().threads),
+      emailUnconfirmed: snapshot.emailUnconfirmed,
     });
   },
   save: async (me) => {
@@ -318,6 +322,8 @@ export const useVela = create<VelaStore>((set, get) => ({
               ? "Heute sind die Swipes alle."
               : result.status === "filtered"
                 ? "Die Notiz enthält ein Wort, das wir bei Vela nicht durchlassen. Formulier sie bitte anders."
+              : result.status === "unconfirmed"
+                ? EMAIL_UNCONFIRMED_TEXT
               : get().toast,
       }),
     );

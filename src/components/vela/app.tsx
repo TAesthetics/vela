@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { useVela } from "@/lib/vela/store";
 import { hasUnread } from "@/lib/vela/data";
+import { resendConfirmationMail } from "@/lib/auth/client";
 import { Frame, PrimaryButton, Wordmark } from "@/components/vela/ui";
 import { useBack } from "@/components/vela/use-back";
 import { Onboarding } from "@/components/vela/onboarding";
@@ -9,6 +10,53 @@ import { Discover } from "@/components/vela/discover";
 import { Celebrate, Chat, MeScreen, Nav, PersonView, Plus, Signals } from "@/components/vela/flows";
 import { SignInPanel } from "@/components/vela/signin";
 import { Suspended } from "@/components/vela/suspended";
+
+/**
+ * E-mail confirmation is on and this account hasn't opened its link: say so
+ * above the tabs and offer to send the link again. Disappears by itself once
+ * the next sync sees the confirmed address.
+ */
+function ConfirmEmailBanner({ email }: { email: string | null }) {
+  const [state, setState] = useState<"idle" | "sending" | "sent">("idle");
+  const [error, setError] = useState<string | null>(null);
+  const resend = async () => {
+    if (!email || state === "sending") return;
+    setState("sending");
+    setError(null);
+    try {
+      await resendConfirmationMail(email);
+      setState("sent");
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Die Mail ging gerade nicht raus.");
+      setState("idle");
+    }
+  };
+  return (
+    <div role="status" className="mx-5 mt-4 rounded-2xl border border-ember/40 px-4 py-3 text-sm text-paper">
+      <p>
+        Bitte bestätige deine E-Mail-Adresse{email ? ` (${email})` : ""} über den Link in unserer Mail. Bis dahin kannst
+        du dich umsehen, aber noch keine Funken oder Nachrichten senden.
+      </p>
+      {state === "sent" ? (
+        <p className="mt-2 text-muted">Neue Mail ist unterwegs. Schau auch im Spam-Ordner nach.</p>
+      ) : (
+        <button
+          type="button"
+          onClick={() => void resend()}
+          disabled={!email || state === "sending"}
+          className="mt-2 text-ember underline underline-offset-4 disabled:opacity-50"
+        >
+          {state === "sending" ? "Sendet…" : "Mail erneut senden"}
+        </button>
+      )}
+      {error && (
+        <p role="alert" className="mt-2 text-ember">
+          {error}
+        </p>
+      )}
+    </div>
+  );
+}
 
 type Tab = "discover" | "signals" | "me";
 type Screen =
@@ -77,11 +125,12 @@ export function VelaApp() {
       </Frame>
     );
   }
-  return <Authed />;
+  return <Authed email={user.primaryEmail} />;
 }
 
-function Authed() {
+function Authed({ email }: { email: string | null }) {
   const ready = useVela((state) => state.ready);
+  const emailUnconfirmed = useVela((state) => state.emailUnconfirmed);
   const signedOut = useVela((state) => state.signedOut);
   const loadError = useVela((state) => state.loadError);
   const me = useVela((state) => state.me);
@@ -126,6 +175,26 @@ function Authed() {
     window.addEventListener("online", onOnline);
     return () => window.removeEventListener("online", onOnline);
   }, [ready, loadError, load]);
+
+  // Back from the confirmation link in the mail (?email=confirmed, Better Auth
+  // adds &error=… when the link was expired or invalid).
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const url = new URL(window.location.href);
+    if (url.searchParams.get("email") !== "confirmed") return;
+    const error = url.searchParams.get("error");
+    url.searchParams.delete("email");
+    url.searchParams.delete("error");
+    window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+    useVela.setState({
+      toast: !error
+        ? "Danke! Deine E-Mail-Adresse ist bestätigt."
+        : error === "TOKEN_EXPIRED"
+          ? "Der Link ist abgelaufen. Tipp auf „Mail erneut senden“ für einen neuen."
+          : "Der Link hat nicht geklappt. Fordere über „Mail erneut senden“ einen neuen an.",
+    });
+    void load().catch(() => undefined);
+  }, [load]);
 
   // Back from Stripe Checkout / billing portal (?plus=success|cancel|portal).
   useEffect(() => {
@@ -248,6 +317,7 @@ function Authed() {
       }
       overlay={overlay}
     >
+      {emailUnconfirmed && screen.name === "tabs" && <ConfirmEmailBanner email={email} />}
       {screen.name === "chat" && <Chat id={screen.id} onBack={() => setScreen({ name: "tabs" })} />}
       {screen.name === "plus" && <Plus onBack={() => setScreen({ name: "tabs" })} />}
       {screen.name === "person" && (

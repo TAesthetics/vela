@@ -8,5 +8,5 @@ export const OPERATOR = {
   email: "terence.nwaeke@gmail.com",
   purpose: "Betrieb der Dating-App Vela",
   database: "Neon Inc. (USA), serverloses PostgreSQL",
-  updated: "28. November 2026",
+  updated: "29. November 2026",
 };

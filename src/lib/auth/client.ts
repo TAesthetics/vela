@@ -211,13 +211,29 @@ export async function signOutOtherDevices(): Promise<void> {
   if (error) throw new Error(emailAuthErrorMessage(error));
 }
 
+/** Where the confirmation link in the mail leads back to (app.tsx shows the result). */
+const CONFIRMED_CALLBACK = "/?email=confirmed";
+
+/**
+ * Send the e-mail confirmation link again (only when the server has e-mail
+ * confirmation switched on). Throws a German message on failure.
+ */
+export async function resendConfirmationMail(email: string): Promise<void> {
+  const { error } = await authClient.sendVerificationEmail({ email: email.trim(), callbackURL: CONFIRMED_CALLBACK });
+  if (!error) return;
+  if (error.code === "EMAIL_ALREADY_VERIFIED") return;
+  if (error.status === 429) throw new Error(error.message || "Zu viele Mails. Warte bitte eine Stunde.");
+  throw new Error("Die Mail ging gerade nicht raus. Versuch es später noch einmal.");
+}
+
 /** Create an account with e-mail + password (signed in right after). */
 export async function signUpWithEmail(email: string, password: string): Promise<void> {
   const clean = email.trim();
   // Better Auth needs a name; the public VELA name is set in onboarding.
   const name = clean.split("@")[0]?.slice(0, 40) || "Vela";
   const { error } = await authClient.signUp.email(
-    { email: clean, password, name },
+    // callbackURL is only used when the server sends a confirmation mail.
+    { email: clean, password, name, callbackURL: CONFIRMED_CALLBACK },
     { onSuccess: (ctx) => keepPreviewBearer(ctx.response) },
   );
   if (error) throw new Error(emailAuthErrorMessage(error));

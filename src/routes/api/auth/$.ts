@@ -1,7 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { auth, authRateLimitEnabled } from "@/lib/auth/server";
 import { getSql } from "@/lib/db";
-import { authRateLimited, signInEmailOf, weakPasswordRejected, withSignInAccountLimit } from "@/lib/vela/auth-guard.server";
+import {
+  authRateLimited,
+  signInEmailOf,
+  verificationMailAddressOf,
+  verificationMailLimited,
+  weakPasswordRejected,
+  withSignInAccountLimit,
+} from "@/lib/vela/auth-guard.server";
 
 export const Route = createFileRoute("/api/auth/$")({
   server: {
@@ -11,6 +18,11 @@ export const Route = createFileRoute("/api/auth/$")({
         if (authRateLimitEnabled) {
           const limited = await authRateLimited(request, getSql);
           if (limited) return limited;
+          const mailTo = await verificationMailAddressOf(request);
+          if (mailTo) {
+            const tooMany = await verificationMailLimited(mailTo, getSql);
+            if (tooMany) return tooMany;
+          }
           const email = await signInEmailOf(request);
           if (email) return withSignInAccountLimit(email, getSql, () => auth.handler(request));
         }

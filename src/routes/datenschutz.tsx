@@ -24,11 +24,22 @@ function Datenschutz() {
           Jahre alt bist. Beim Anlegen deines Profils speichern wir, wann du das bestätigt und die AGB mit den Regeln
           von Vela akzeptiert hast. Wir speichern deine E-Mail-Adresse, eine Nutzerkennung und dein Passwort nur als
           nicht umkehrbaren Hash (wir kennen dein Passwort nie). Es gibt keine Anmeldung über Google, X oder
-          andere Dritte, und wir schicken keine Werbe- oder Bestätigungsmails. Passwort vergessen? Schreib uns
+          andere Dritte, und wir schicken keine Werbemails. Passwort vergessen? Schreib uns
           von deiner Konto-Adresse an {OPERATOR.email}; wir antworten mit einem Link zum Zurücksetzen, der 24
           Stunden und nur einmal gilt. Von diesem Link speichern wir nur einen nicht umkehrbaren Hash; benutzte und
           abgelaufene Links löschen wir spätestens nach 7 Tagen. Nach dem Zurücksetzen wirst du auf allen Geräten
           abgemeldet.
+        </p>
+        <p>
+          Bestätigung der E-Mail-Adresse: Ist sie eingeschaltet, schicken wir dir nach der Registrierung (und
+          wenn du „Mail erneut senden“ antippst) eine Mail mit einem Link, der 24 Stunden gilt. Bis du ihn öffnest,
+          kannst du dich umsehen, aber keine Funken oder Nachrichten senden; so lassen sich Sperren nicht mit
+          erfundenen Adressen umgehen. Wir speichern dazu nur, ob deine Adresse bestätigt ist. Für den Versand
+          nutzen wir Resend (Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, USA) als
+          Auftragsverarbeiter (Art. 28 DSGVO); Resend erhält deine E-Mail-Adresse und den Inhalt der Mail und
+          speichert Zustelldaten nach eigenen Fristen. Für die Übermittlung in die USA gelten das EU-US Data
+          Privacy Framework (Resend ist zertifiziert) und die Standardvertragsklauseln aus dem
+          Auftragsverarbeitungsvertrag von Resend.
         </p>
         <p>
           Rechtsgrundlage: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO). Nach der Anmeldung setzen
@@ -169,7 +180,7 @@ function Datenschutz() {
           Die App wird bei Vercel Inc. (USA) gehostet; die Datenbank liegt bei {OPERATOR.database}.
           Diese Anbieter verarbeiten Daten in unserem Auftrag (Art. 28 DSGVO). Bei Übermittlungen in die
           USA stützen wir uns auf das EU-US Data Privacy Framework bzw. Standardvertragsklauseln. Für Zahlungen bei
-          Vela+ siehe Punkt 8 (Stripe, Apple, Google und RevenueCat). Eine Weitergabe an sonstige Dritte oder ein Verkauf deiner Daten findet nicht statt.
+          Vela+ siehe Punkt 8 (Stripe, Apple, Google und RevenueCat), für den Versand der Bestätigungsmail Punkt 2 (Resend). Eine Weitergabe an sonstige Dritte oder ein Verkauf deiner Daten findet nicht statt.
         </p>
       </Section>
 

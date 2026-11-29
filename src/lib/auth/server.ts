@@ -38,6 +38,7 @@ import { Pool } from "pg";
 import { ensureDbReady, getPglite } from "../db";
 import { isSelfHosted, isWorkspacePreview, selfHostedPublicUrl } from "../env.server";
 import { emailAndPasswordEnabled } from "./email-password";
+import { mailConfigFrom, sendMail, verificationMail } from "../vela/mail";
 import { GATE_PROVIDER_ID, gateIdentitySessions } from "./gate-session.server";
 import { GROK_PROVIDERS } from "./providers";
 import { pgliteDialect } from "./pglite-dialect";
@@ -187,6 +188,11 @@ const grokOAuthPlugin =
 /** Same switch as Better Auth's database rate limiter below (real Postgres only). */
 export const authRateLimitEnabled = !authDisabled && Boolean(databaseUrl);
 
+// E-mail confirmation (src/lib/vela/mail.ts): only with RESEND_API_KEY and
+// MAIL_FROM set. Sign-in keeps working unconfirmed; VELA itself blocks sparks
+// and messages until the link was opened (see emailUnconfirmed in api.ts).
+const mailConfig = emailAndPasswordEnabled && !authDisabled ? mailConfigFrom(process.env) : null;
+
 export const auth = betterAuth({
   baseURL,
   // Deployed apps inject BETTER_AUTH_SECRET. Preview: process-stable secret on
@@ -244,6 +250,7 @@ export const auth = betterAuth({
       "/sign-up/*": { window: 60 * 60, max: 10 },
       "/change-password": { window: 15 * 60, max: 10 },
       "/change-email": { window: 60 * 60, max: 10 },
+      "/send-verification-email": { window: 60 * 60, max: 5 },
     },
   },
 
@@ -258,6 +265,25 @@ export const auth = betterAuth({
           maxPasswordLength: 128,
           requireEmailVerification: false,
           autoSignIn: true,
+        },
+      }
+    : {}),
+
+  ...(mailConfig
+    ? {
+        emailVerification: {
+          sendOnSignUp: true,
+          sendOnSignIn: false,
+          autoSignInAfterVerification: true,
+          expiresIn: 24 * 60 * 60,
+          sendVerificationEmail: async ({ user, url }: { user: { email: string }; url: string }) => {
+            // Awaited with a short timeout (serverless may stop right after the
+            // answer); a failed send never breaks sign-up, the app offers "Mail
+            // erneut senden".
+            const sent = await sendMail(mailConfig, { to: user.email, ...verificationMail(url) });
+            // No address in the log; check the Resend dashboard (domain, key) when this shows up.
+            if (!sent) console.warn("[vela] confirmation mail was not accepted by Resend");
+          },
         },
       }
     : {}),

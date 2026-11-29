@@ -100,7 +100,17 @@ export type Snapshot = {
   inbound: Person[];
   inboundCount: number;
   threads: Thread[];
+  /**
+   * E-mail confirmation is switched on (RESEND_API_KEY + MAIL_FROM) and this
+   * account has not opened its link yet: browsing works, sparks and messages
+   * are refused by the server until then.
+   */
+  emailUnconfirmed: boolean;
 };
+
+/** Shown when the server refuses a spark or message of an unconfirmed account. */
+export const EMAIL_UNCONFIRMED_TEXT =
+  "Bestätige zuerst deine E-Mail-Adresse. Den Link haben wir dir geschickt.";
 
 export const FREE_SWIPES = 12;
 
@@ -287,6 +297,7 @@ export function emptySnapshot(): Snapshot {
     inbound: [],
     inboundCount: 0,
     threads: [],
+    emailUnconfirmed: false,
   };
 }
 
