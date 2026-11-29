@@ -3,6 +3,7 @@ import { auth, authRateLimitEnabled } from "@/lib/auth/server";
 import { getSql } from "@/lib/db";
 import {
   authRateLimited,
+  emailVariantRejected,
   signInEmailOf,
   verificationMailAddressOf,
   verificationMailLimited,
@@ -29,6 +30,9 @@ export const Route = createFileRoute("/api/auth/$")({
         // Also in the preview: a guessable new password is refused everywhere.
         const weak = await weakPasswordRejected(request);
         if (weak) return weak;
+        // One inbox, one account (m.i.a@gmail.com = mia@gmail.com), also in the preview.
+        const variant = await emailVariantRejected(request, getSql);
+        if (variant) return variant;
         return auth.handler(request);
       },
     },

@@ -53,6 +53,10 @@ sich anmelden und umsehen, aber keine Funken und keine Nachrichten senden (der S
 die App zeigt oben einen Hinweis mit „Mail erneut senden“). Das gilt auch für **alle bestehenden
 Konten**, die ihre Adresse noch nie bestätigt haben: sie sehen den Hinweis und schicken sich den
 Link selbst. Erneut senden: höchstens 5 pro Stunde pro IP und 3 pro Stunde pro Adresse.
+Ein Postfach, ein Konto (gilt auch ohne Mail-Dienst): Varianten einer schon registrierten Adresse
+(`name+x@…`, bei Gmail Punkte wie `n.a.m.e@gmail.com` und `@googlemail.com`) werden bei der
+Registrierung abgelehnt, sonst käme die Bestätigungsmail im selben Postfach an und eine Sperre
+wäre umgangen.
 
 | Variable | Wert |
 | --- | --- |

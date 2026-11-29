@@ -1,6 +1,7 @@
 import type { Sql } from "@/lib/db";
 import { clientIp, consumeRateLimit, rateLimitKey, type RateRule } from "./rate-limit.server.ts";
 import { weakPasswordReason } from "./password-policy.ts";
+import { CANONICAL_EMAIL_SQL, canonicalEmail } from "./email-identity.ts";
 
 /**
  * Atomic per-IP limits for the Better Auth endpoints, checked in
@@ -202,4 +203,50 @@ export async function verificationMailLimited(email: string, getSql: () => Promi
     JSON.stringify({ code: "TOO_MANY_REQUESTS", message: "Zu viele Mails an diese Adresse. Warte bitte eine Stunde." }),
     { status: 429, headers: { "content-type": "application/json", "retry-after": String(VERIFICATION_MAIL_ADDRESS_RULE.windowSec) } },
   );
+}
+
+export const EMAIL_VARIANT_MESSAGE =
+  "Zu dieser E-Mail-Adresse gibt es schon ein Konto: Punkte bei Gmail und Zusätze mit + ergeben keine neue Adresse. Melde dich mit deiner bisherigen Adresse an.";
+
+/**
+ * 409 when an e-mail sign-up uses a variant of an address that already has an
+ * account (same canonical form, see email-identity.ts: "+tag", Gmail dots,
+ * googlemail.com), otherwise null. One inbox gets one account, so a banned
+ * person can't simply register again as m.i.a@gmail.com or mia+2@gmail.com
+ * (a confirmation mail would arrive there too). The exact same address is
+ * left to Better Auth (its own "already exists" answer). Never says which
+ * address it was. Fails open on DB errors.
+ */
+export async function emailVariantRejected(request: Request, getSql: () => Promise<Sql>): Promise<Response | null> {
+  let pathname: string;
+  try {
+    pathname = new URL(request.url).pathname;
+  } catch {
+    return null;
+  }
+  if (!/\/api\/auth\/sign-up\/email\/?$/.test(pathname)) return null;
+  let email: string;
+  try {
+    const body = (await request.clone().json()) as { email?: unknown };
+    email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
+  } catch {
+    return null; // Better Auth answers malformed bodies itself
+  }
+  if (!email || email.length > 320) return null;
+  const canonical = canonicalEmail(email);
+  if (!canonical) return null;
+  try {
+    const sql = await getSql();
+    const rows = await sql.query<{ email: string }>(
+      `select email from "user" where ${CANONICAL_EMAIL_SQL} = $1 and lower(trim(email)) <> $2 limit 1`,
+      [canonical, email],
+    );
+    if (rows.length === 0) return null;
+  } catch {
+    return null;
+  }
+  return new Response(JSON.stringify({ code: "EMAIL_VARIANT_EXISTS", message: EMAIL_VARIANT_MESSAGE }), {
+    status: 409,
+    headers: { "content-type": "application/json" },
+  });
 }

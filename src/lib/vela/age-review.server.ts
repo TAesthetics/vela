@@ -5,6 +5,7 @@
  * decides on /admin/age (suspend, approve/reject an uploaded ID).
  */
 import type { Sql } from "@/lib/db";
+import { emailIdentities } from "./email-identity.ts";
 
 export type AgeSource = "report" | "operator";
 
@@ -141,22 +142,16 @@ export async function purgeStaleAuthRows(sql: Sql, now = Date.now()) {
 }
 
 /**
- * Normalized e-mail for the suspension check: lower-case, "+tag" dropped, so
- * "Name+x@Mail.com" and "name@mail.com" count as the same person.
- */
-function normalizeEmail(email: string): string {
-  const [local = "", domain = ""] = email.trim().toLowerCase().split("@");
-  return `${local.split("+")[0]}@${domain}`;
-}
-
-/**
  * Keyed hashes of a login identity. OAuth: provider + account id. E-mail +
  * password ("credential", whose account id is just the user id): the
  * normalized e-mail, so re-registering with the same address after deleting
- * a suspended account does not dodge the suspension. Lets an open age
+ * a suspended account does not dodge the suspension. Both the canonical form
+ * (Gmail dots and googlemail.com count as the same inbox, see
+ * email-identity.ts); the lookup also tries the older form without that rule,
+ * so entries stored before keep matching. Lets an open age
  * suspension survive full account deletion without keeping who it was.
  */
-async function identityHashes(sql: Sql, userId: string): Promise<string[]> {
+async function identityHashes(sql: Sql, userId: string, purpose: "remember" | "carry"): Promise<string[]> {
   const { createHmac } = await import("node:crypto");
   const key = process.env.BETTER_AUTH_SECRET?.trim() || "vela-identity";
   const rows = await sql<{ providerId: string; accountId: string; email: string | null }>`
@@ -164,10 +159,10 @@ async function identityHashes(sql: Sql, userId: string): Promise<string[]> {
     from "account" a left join "user" u on u.id = a."userId"
     where a."userId" = ${userId}
   `;
-  const identities = rows.map((row) =>
+  const identities = rows.flatMap((row) =>
     row.providerId === "credential"
-      ? `email:${normalizeEmail(row.email ?? row.accountId)}`
-      : `${row.providerId}:${row.accountId}`,
+      ? emailIdentities(row.email ?? row.accountId, purpose)
+      : [`${row.providerId}:${row.accountId}`],
   );
   return [...new Set(identities)].map((identity) =>
     createHmac("sha256", key).update(identity).digest("hex"),
@@ -203,7 +198,7 @@ export function carriedFromReasons(reasons: string[]): { ban: boolean; age: bool
  */
 export async function rememberSuspendedIdentity(sql: Sql, userId: string, kind: RememberedSuspension = "age") {
   const reason = REMEMBERED_REASON[kind];
-  for (const hash of await identityHashes(sql, userId)) {
+  for (const hash of await identityHashes(sql, userId, "remember")) {
     // Merge with an earlier entry instead of overwriting: neither a ban nor an
     // age suspension may get lost.
     await sql`
@@ -229,7 +224,7 @@ export async function rememberSuspendedIdentity(sql: Sql, userId: string, kind: 
  * age suspension.
  */
 export async function carryOverSuspension(sql: Sql, userId: string): Promise<CarriedSuspension | null> {
-  const hashes = await identityHashes(sql, userId);
+  const hashes = await identityHashes(sql, userId, "carry");
   const reasons: string[] = [];
   for (const hash of hashes) {
     const hit = await sql<{ reason: string }>`
