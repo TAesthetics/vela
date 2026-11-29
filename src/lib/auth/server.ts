@@ -255,8 +255,9 @@ export const auth = betterAuth({
   },
 
   // Local email/password — toggled only via `./email-password` (not a plugin).
-  // No mail service: no verification mail and no reset mail (reset by e-mail
-  // to the operator, see the login screen).
+  // Better Auth's own reset mail stays off: "Passwort vergessen" uses VELA's
+  // one-time links (src/lib/vela/password-reset*.ts), mailed via Resend when
+  // a mail service is set, otherwise created by the operator on /admin/age.
   ...(emailAndPasswordEnabled
     ? {
         emailAndPassword: {

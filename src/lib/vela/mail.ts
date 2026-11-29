@@ -6,6 +6,8 @@
  * sparks or messages (fake addresses would otherwise make a ban by e-mail
  * pointless). Pure and injectable so it can be tested without network.
  *
+ * The same service sends "Passwort vergessen" links (password-reset.server.ts).
+ *
  * Never throws: a mail problem must not break sign-up.
  */
 export type MailConfig = { key: string; from: string };
@@ -48,6 +50,31 @@ export function verificationMail(url: string): { subject: string; text: string; 
     `<p>Falls der Knopf nicht geht, kopier diesen Link in den Browser:<br>${safe}</p>` +
     `<p>Erst danach kannst du Funken und Nachrichten senden. Hast du dich nicht bei Vela registriert? ` +
     `Dann ignorier diese Mail einfach, es passiert nichts.</p><p>Vela</p>`;
+  return { subject, text, html };
+}
+
+/** Subject, plain text and HTML of the "Passwort vergessen" mail (link to /passwort-neu). */
+export function passwordResetMail(url: string): { subject: string; text: string; html: string } {
+  const subject = "Neues Passwort für Vela";
+  const text = [
+    "Hallo,",
+    "",
+    "mit diesem Link setzt du ein neues Passwort für dein Vela-Konto (24 Stunden gültig, nur einmal):",
+    url,
+    "",
+    "Danach wirst du auf allen Geräten abgemeldet und meldest dich mit dem neuen Passwort an.",
+    "Hast du das nicht angefordert? Dann ignorier diese Mail einfach, dein Passwort bleibt, wie es ist.",
+    "",
+    "Vela",
+  ].join("\n");
+  const safe = escapeHtml(url);
+  const html =
+    `<p>Hallo,</p>` +
+    `<p>mit diesem Link setzt du ein neues Passwort für dein Vela-Konto (24 Stunden gültig, nur einmal):</p>` +
+    `<p><a href="${safe}">Neues Passwort setzen</a></p>` +
+    `<p>Falls der Knopf nicht geht, kopier diesen Link in den Browser:<br>${safe}</p>` +
+    `<p>Danach wirst du auf allen Geräten abgemeldet. Hast du das nicht angefordert? ` +
+    `Dann ignorier diese Mail einfach, dein Passwort bleibt, wie es ist.</p><p>Vela</p>`;
   return { subject, text, html };
 }
 

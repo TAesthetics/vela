@@ -1,11 +1,13 @@
 import { createHash, randomBytes } from "node:crypto";
 import { hashPassword } from "better-auth/crypto";
 import type { Sql } from "@/lib/db";
-import { clientIp, consumeRateLimit, rateLimitKey } from "@/lib/vela/rate-limit.server";
-import { clearSignInAccountLimit } from "@/lib/vela/auth-guard.server";
-import { weakPasswordReason } from "@/lib/vela/password-policy";
+import { clientIp, consumeRateLimit, rateLimitKey } from "./rate-limit.server.ts";
+import { clearSignInAccountLimit } from "./auth-guard.server.ts";
+import { weakPasswordReason } from "./password-policy.ts";
+import { canonicalEmail } from "./email-identity.ts";
+import { passwordResetMail } from "./mail.ts";
 
-/** How long an operator-created reset link stays valid. */
+/** How long a reset link (operator-created or by mail) stays valid. */
 export const RESET_LINK_HOURS = 24;
 
 /** Public reset attempts per IP (DB-backed; holds across serverless instances). */
@@ -95,4 +97,58 @@ export async function resetWithToken(
     // The brake ends on its own after 15 minutes.
   }
   return { ok: true };
+}
+
+/** "Passwort vergessen" mails per client IP and per address (like the confirmation mail). */
+export const RESET_MAIL_IP_LIMIT = { windowSec: 60 * 60, max: 5 } as const;
+export const RESET_MAIL_ADDRESS_LIMIT = { windowSec: 60 * 60, max: 3 } as const;
+
+/** Same answer for every address, so nobody can test which addresses have an account. */
+export const RESET_MAIL_SENT_TEXT =
+  "Wenn es zu dieser Adresse ein Vela-Konto gibt, ist jetzt eine Mail mit einem Link unterwegs (24 Stunden gültig). Schau auch im Spam-Ordner nach.";
+
+export type ResetMailResult = { ok: true; message: string } | { ok: false; error: string };
+
+/**
+ * Self-service "Passwort vergessen": creates the same one-time link the
+ * operator can create on /admin/age and mails it to the account's address.
+ * Unknown addresses and accounts without a password get the same answer and
+ * no mail (no account enumeration); the limits apply to every address alike,
+ * so they don't reveal anything either. A failed send is only logged.
+ * `send` is injected (Resend in production, a recorder in tests).
+ */
+export async function requestResetMail(
+  sql: Sql,
+  email: string,
+  opts: {
+    headers?: Headers | null;
+    origin: string;
+    send: (to: string, mail: { subject: string; text: string; html: string }) => Promise<boolean>;
+  },
+): Promise<ResetMailResult> {
+  const normalized = email.trim().toLowerCase();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalized) || normalized.length > 320) {
+    return { ok: false, error: "Bitte gib die E-Mail-Adresse deines Kontos ein." };
+  }
+  const ipOk = await consumeRateLimit(sql, rateLimitKey("vela:reset-mail-ip", clientIp(opts.headers)), RESET_MAIL_IP_LIMIT);
+  if (!ipOk) return { ok: false, error: "Zu viele Anfragen. Bitte warte eine Stunde und versuch es dann nochmal." };
+  // Variants of one inbox (Gmail dots, +tags) share one counter.
+  const addressKey = rateLimitKey("vela:reset-mail-address", canonicalEmail(normalized) || normalized);
+  if (!(await consumeRateLimit(sql, addressKey, RESET_MAIL_ADDRESS_LIMIT))) {
+    return { ok: false, error: "Zu viele Mails an diese Adresse. Warte bitte eine Stunde." };
+  }
+  const created = await createResetToken(sql, normalized, "mail");
+  if (created.ok) {
+    const link = `${opts.origin.replace(/\/+$/, "")}/passwort-neu?token=${created.token}`;
+    const sent = await opts.send(normalized, passwordResetMail(link));
+    // No address in the log; check the Resend dashboard (domain, key) when this shows up.
+    if (!sent) console.warn("[vela] password reset mail was not accepted by Resend");
+  }
+  return { ok: true, message: RESET_MAIL_SENT_TEXT };
+}
+
+/** Wait until at least `ms` have passed since `startedAt`, so a sent mail and no mail take about as long. */
+export async function padDuration(startedAt: number, ms: number, now: () => number = Date.now): Promise<void> {
+  const rest = ms - (now() - startedAt);
+  if (rest > 0) await new Promise((resolve) => setTimeout(resolve, rest));
 }

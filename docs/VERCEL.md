@@ -43,7 +43,11 @@ Nach jeder Änderung: **Deployments → … → Redeploy**.
 ## 4. Anmeldung
 
 E-Mail + Passwort (Better Auth, Passwort mind. 8 Zeichen, nur als Hash gespeichert).
-Kein Google, kein X. Passwort vergessen → Mail an den Betreiber.
+Kein Google, kein X. Passwort vergessen → ohne Mail-Dienst Mail an den Betreiber (Link unter
+`/admin/age` erzeugen), mit Mail-Dienst (unten) schicken sich Nutzer den Link auf der Anmeldeseite
+über „Passwort vergessen?“ selbst: gleiche Antwort für jede Adresse (verrät nicht, ob es ein Konto
+gibt), höchstens 5 Anfragen pro Stunde pro IP und 3 pro Stunde pro Adresse, Link 24 Stunden und
+einmal gültig, danach auf allen Geräten abgemeldet.
 
 ### E-Mail-Bestätigung (vorbereitet, aus bis zum Einrichten)
 

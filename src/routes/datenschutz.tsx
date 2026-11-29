@@ -24,9 +24,10 @@ function Datenschutz() {
           Jahre alt bist. Beim Anlegen deines Profils speichern wir, wann du das bestätigt und die AGB mit den Regeln
           von Vela akzeptiert hast. Wir speichern deine E-Mail-Adresse, eine Nutzerkennung und dein Passwort nur als
           nicht umkehrbaren Hash (wir kennen dein Passwort nie). Es gibt keine Anmeldung über Google, X oder
-          andere Dritte, und wir schicken keine Werbemails. Passwort vergessen? Schreib uns
-          von deiner Konto-Adresse an {OPERATOR.email}; wir antworten mit einem Link zum Zurücksetzen, der 24
-          Stunden und nur einmal gilt. Von diesem Link speichern wir nur einen nicht umkehrbaren Hash; benutzte und
+          andere Dritte, und wir schicken keine Werbemails. Passwort vergessen? Ist der Mail-Versand eingeschaltet,
+          schickst du dir über „Passwort vergessen?“ auf der Anmeldeseite selbst eine Mail mit einem Link zum
+          Zurücksetzen (Versand über Resend, siehe unten); sonst schreib uns von deiner Konto-Adresse an{" "}
+          {OPERATOR.email} und wir antworten mit dem Link. Der Link gilt 24 Stunden und nur einmal. Von diesem Link speichern wir nur einen nicht umkehrbaren Hash; benutzte und
           abgelaufene Links löschen wir spätestens nach 7 Tagen. Nach dem Zurücksetzen wirst du auf allen Geräten
           abgemeldet.
         </p>
@@ -180,7 +181,7 @@ function Datenschutz() {
           Die App wird bei Vercel Inc. (USA) gehostet; die Datenbank liegt bei {OPERATOR.database}.
           Diese Anbieter verarbeiten Daten in unserem Auftrag (Art. 28 DSGVO). Bei Übermittlungen in die
           USA stützen wir uns auf das EU-US Data Privacy Framework bzw. Standardvertragsklauseln. Für Zahlungen bei
-          Vela+ siehe Punkt 8 (Stripe, Apple, Google und RevenueCat), für den Versand der Bestätigungsmail Punkt 2 (Resend). Eine Weitergabe an sonstige Dritte oder ein Verkauf deiner Daten findet nicht statt.
+          Vela+ siehe Punkt 8 (Stripe, Apple, Google und RevenueCat), für den Versand der Bestätigungs- und Passwort-Mails Punkt 2 (Resend). Eine Weitergabe an sonstige Dritte oder ein Verkauf deiner Daten findet nicht statt.
         </p>
       </Section>
 

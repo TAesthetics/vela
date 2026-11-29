@@ -14,6 +14,8 @@ import {
 import { Wordmark } from "@/components/vela/ui";
 import { LegalLinks } from "@/components/vela/legal";
 import { OPERATOR } from "@/lib/vela/legal-info";
+import { passwordResetMailAvailable, requestPasswordResetMail } from "@/lib/vela/password-reset";
+import { isOffline } from "@/lib/vela/request-failure";
 
 const INPUT =
   "h-12 w-full rounded-2xl border border-line bg-surface px-4 text-base text-paper outline-none placeholder:text-muted";
@@ -26,6 +28,37 @@ export function SignInPanel() {
   const [password, setPassword] = useState("");
   const [adult, setAdult] = useState(false);
   const [emailBusy, setEmailBusy] = useState(false);
+  // "Passwort vergessen" by mail: only once the server has a mail service.
+  const [resetByMail, setResetByMail] = useState(false);
+  const [forgot, setForgot] = useState(false);
+  const [resetSent, setResetSent] = useState<string | null>(null);
+
+  useEffect(() => {
+    let alive = true;
+    passwordResetMailAvailable()
+      .then((on) => alive && setResetByMail(on === true))
+      .catch(() => undefined);
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  async function submitReset(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (emailBusy) return;
+    setError(null);
+    setResetSent(null);
+    setEmailBusy(true);
+    try {
+      const result = await requestPasswordResetMail({ data: { email } });
+      if (result.ok) setResetSent(result.message);
+      else setError(result.error);
+    } catch {
+      setError(isOffline() ? "Keine Verbindung. Bitte versuch es gleich nochmal." : "Hat nicht geklappt. Bitte versuch es gleich nochmal.");
+    } finally {
+      setEmailBusy(false);
+    }
+  }
 
   async function submitEmail(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -108,6 +141,8 @@ export function SignInPanel() {
                 aria-selected={mode === key}
                 onClick={() => {
                   setMode(key);
+                  setForgot(false);
+                  setResetSent(null);
                   setError(null);
                 }}
                 className={
@@ -120,54 +155,117 @@ export function SignInPanel() {
               </button>
             ))}
           </div>
-          <form onSubmit={(event) => void submitEmail(event)} className="mt-5 grid gap-3">
-            <input
-              type="email"
-              name="email"
-              required
-              autoComplete="email"
-              inputMode="email"
-              placeholder="E-Mail"
-              value={email}
-              onChange={(event) => setEmail(event.target.value)}
-              className={INPUT}
-            />
-            <input
-              type="password"
-              name="password"
-              required
-              minLength={mode === "signup" ? 8 : undefined}
-              maxLength={128}
-              autoComplete={mode === "signup" ? "new-password" : "current-password"}
-              placeholder={mode === "signup" ? "Passwort (mind. 8 Zeichen)" : "Passwort"}
-              value={password}
-              onChange={(event) => setPassword(event.target.value)}
-              className={INPUT}
-            />
-            {mode === "signup" && (
-              <label className="flex items-start gap-3 text-sm text-paper">
-                <input
-                  type="checkbox"
-                  required
-                  checked={adult}
-                  onChange={(event) => setAdult(event.target.checked)}
-                  className="mt-0.5 size-5 shrink-0 accent-ember"
-                />
-                <span>
-                  Ich bin mindestens 18 Jahre alt.
-                  <span className="block text-xs text-muted">Pflicht. Vela ist nur für Erwachsene.</span>
-                </span>
-              </label>
-            )}
+          {forgot && mode === "signin" ? (
+            <form onSubmit={(event) => void submitReset(event)} className="mt-5 grid gap-3">
+              <p className="text-sm text-paper">
+                Passwort vergessen? Gib die E-Mail-Adresse deines Kontos ein. Wir schicken dir einen Link, mit dem du
+                ein neues Passwort setzt.
+              </p>
+              <input
+                type="email"
+                name="email"
+                required
+                autoComplete="email"
+                inputMode="email"
+                aria-label="E-Mail-Adresse deines Kontos"
+                placeholder="E-Mail"
+                value={email}
+                onChange={(event) => setEmail(event.target.value)}
+                className={INPUT}
+              />
+              <button
+                type="submit"
+                disabled={emailBusy}
+                className="h-14 rounded-full bg-ember text-base font-medium text-ink disabled:opacity-50"
+              >
+                {emailBusy ? "Einen Moment…" : "Link schicken"}
+              </button>
+              {resetSent && (
+                <p className="rounded-2xl bg-surface p-3 text-sm text-paper" role="status">
+                  {resetSent}
+                </p>
+              )}
+              <button
+                type="button"
+                onClick={() => {
+                  setForgot(false);
+                  setResetSent(null);
+                  setError(null);
+                }}
+                className="text-sm text-muted underline"
+              >
+                Zurück zur Anmeldung
+              </button>
+              <p className="text-xs text-muted">
+                Keine Mail bekommen? Schreib von deiner Konto-Adresse an{" "}
+                <a href={`mailto:${OPERATOR.email}?subject=${encodeURIComponent("Vela: Passwort vergessen")}`} className="underline">
+                  {OPERATOR.email}
+                </a>
+                .
+              </p>
+            </form>
+          ) : (
+            <form onSubmit={(event) => void submitEmail(event)} className="mt-5 grid gap-3">
+              <input
+                type="email"
+                name="email"
+                required
+                autoComplete="email"
+                inputMode="email"
+                placeholder="E-Mail"
+                value={email}
+                onChange={(event) => setEmail(event.target.value)}
+                className={INPUT}
+              />
+              <input
+                type="password"
+                name="password"
+                required
+                minLength={mode === "signup" ? 8 : undefined}
+                maxLength={128}
+                autoComplete={mode === "signup" ? "new-password" : "current-password"}
+                placeholder={mode === "signup" ? "Passwort (mind. 8 Zeichen)" : "Passwort"}
+                value={password}
+                onChange={(event) => setPassword(event.target.value)}
+                className={INPUT}
+              />
+              {mode === "signup" && (
+                <label className="flex items-start gap-3 text-sm text-paper">
+                  <input
+                    type="checkbox"
+                    required
+                    checked={adult}
+                    onChange={(event) => setAdult(event.target.checked)}
+                    className="mt-0.5 size-5 shrink-0 accent-ember"
+                  />
+                  <span>
+                    Ich bin mindestens 18 Jahre alt.
+                    <span className="block text-xs text-muted">Pflicht. Vela ist nur für Erwachsene.</span>
+                  </span>
+                </label>
+              )}
+              <button
+                type="submit"
+                disabled={emailBusy}
+                className="h-14 rounded-full bg-ember text-base font-medium text-ink disabled:opacity-50"
+              >
+                {emailBusy ? "Einen Moment…" : mode === "signup" ? "Konto erstellen" : "Anmelden"}
+              </button>
+            </form>
+          )}
+          {mode === "signin" && !forgot && resetByMail && (
             <button
-              type="submit"
-              disabled={emailBusy}
-              className="h-14 rounded-full bg-ember text-base font-medium text-ink disabled:opacity-50"
+              type="button"
+              onClick={() => {
+                setForgot(true);
+                setError(null);
+              }}
+              className="mt-3 text-left text-sm text-muted underline"
             >
-              {emailBusy ? "Einen Moment…" : mode === "signup" ? "Konto erstellen" : "Anmelden"}
+              Passwort vergessen?
             </button>
-          </form>
-          {mode === "signin" && (
+          )}
+          {mode === "signin" && !forgot && !resetByMail && (
             <p className="mt-3 text-xs text-muted">
               Passwort vergessen? Schreib von deiner Konto-Adresse an{" "}
               <a href={`mailto:${OPERATOR.email}?subject=${encodeURIComponent("Vela: Passwort vergessen")}`} className="underline">
