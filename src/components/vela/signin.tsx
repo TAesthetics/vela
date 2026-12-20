@@ -13,6 +13,7 @@ import {
 } from "@/lib/auth/client";
 import { Wordmark } from "@/components/vela/ui";
 import { LegalLinks } from "@/components/vela/legal";
+import { InfoLinks, InstallHint, ShareVela } from "@/components/vela/growth";
 import { OPERATOR } from "@/lib/vela/legal-info";
 import { passwordResetMailAvailable, requestPasswordResetMail } from "@/lib/vela/password-reset";
 import { isOffline } from "@/lib/vela/request-failure";
@@ -310,6 +311,9 @@ export function SignInPanel() {
         Nur ab 18. Wie wir mit deinen Daten umgehen, steht in der Datenschutzerklärung.
       </p>
       <LegalLinks className="mt-3" />
+      <InfoLinks className="mt-3" />
+      <InstallHint className="mt-6" />
+      <ShareVela className="mt-4" />
     </div>
   );
 }

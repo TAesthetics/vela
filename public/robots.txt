@@ -6,3 +6,5 @@ Disallow: /passwort-neu
 Disallow: /api/
 Disallow: /auth/
 Allow: /
+
+Sitemap: https://vela-sable-six.vercel.app/sitemap.xml

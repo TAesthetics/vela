@@ -21,6 +21,7 @@ import { FieldLabel, LengthHint, Portrait, PrimaryButton, TextInput, cn } from "
 import { useBack, useDialogFocus } from "@/components/vela/use-back";
 import { SafetyMenu } from "@/components/vela/safety";
 import { LegalLinks } from "@/components/vela/legal";
+import { InfoLinks, InstallHint, ShareVela } from "@/components/vela/growth";
 import { DataExportButton } from "@/components/vela/data-export";
 import { InAppPlus } from "@/components/vela/in-app-plus";
 import { canBuyInApp } from "@/lib/vela/in-app-store";
@@ -720,7 +721,10 @@ export function MeScreen({ onPlus }: { onPlus: () => void }) {
           weiter.
         </p>
       )}
+      <InstallHint className="mt-8" />
+      <ShareVela className="mt-4" />
       <LegalLinks className="mt-8" />
+      <InfoLinks className="mt-3" />
     </div>
   );
 }

@@ -12,10 +12,13 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AgbRouteImport } from './routes/agb'
 import { Route as DatenschutzRouteImport } from './routes/datenschutz'
+import { Route as DatingOhneKiRouteImport } from './routes/dating-ohne-ki'
 import { Route as HealthzRouteImport } from './routes/healthz'
 import { Route as ImpressumRouteImport } from './routes/impressum'
 import { Route as LoginRouteImport } from './routes/login'
+import { Route as OpenSourceDatingAppRouteImport } from './routes/open-source-dating-app'
 import { Route as PasswortNeuRouteImport } from './routes/passwort-neu'
+import { Route as SlowDatingSalzburgRouteImport } from './routes/slow-dating-salzburg'
 import { Route as AdminAgeRouteImport } from './routes/admin/age'
 import { Route as ApiClientErrorRouteImport } from './routes/api/client-error'
 import { Route as AuthNativeRouteImport } from './routes/auth/native'
@@ -39,6 +42,11 @@ const DatenschutzRoute = DatenschutzRouteImport.update({
   path: '/datenschutz',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DatingOhneKiRoute = DatingOhneKiRouteImport.update({
+  id: '/dating-ohne-ki',
+  path: '/dating-ohne-ki',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const HealthzRoute = HealthzRouteImport.update({
   id: '/healthz',
   path: '/healthz',
@@ -54,9 +62,19 @@ const LoginRoute = LoginRouteImport.update({
   path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
+const OpenSourceDatingAppRoute = OpenSourceDatingAppRouteImport.update({
+  id: '/open-source-dating-app',
+  path: '/open-source-dating-app',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PasswortNeuRoute = PasswortNeuRouteImport.update({
   id: '/passwort-neu',
   path: '/passwort-neu',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SlowDatingSalzburgRoute = SlowDatingSalzburgRouteImport.update({
+  id: '/slow-dating-salzburg',
+  path: '/slow-dating-salzburg',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminAgeRoute = AdminAgeRouteImport.update({
@@ -99,10 +117,13 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/agb': typeof AgbRoute
   '/datenschutz': typeof DatenschutzRoute
+  '/dating-ohne-ki': typeof DatingOhneKiRoute
   '/healthz': typeof HealthzRoute
   '/impressum': typeof ImpressumRoute
   '/login': typeof LoginRoute
+  '/open-source-dating-app': typeof OpenSourceDatingAppRoute
   '/passwort-neu': typeof PasswortNeuRoute
+  '/slow-dating-salzburg': typeof SlowDatingSalzburgRoute
   '/admin/age': typeof AdminAgeRoute
   '/api/client-error': typeof ApiClientErrorRoute
   '/auth/native': typeof AuthNativeRoute
@@ -115,10 +136,13 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/agb': typeof AgbRoute
   '/datenschutz': typeof DatenschutzRoute
+  '/dating-ohne-ki': typeof DatingOhneKiRoute
   '/healthz': typeof HealthzRoute
   '/impressum': typeof ImpressumRoute
   '/login': typeof LoginRoute
+  '/open-source-dating-app': typeof OpenSourceDatingAppRoute
   '/passwort-neu': typeof PasswortNeuRoute
+  '/slow-dating-salzburg': typeof SlowDatingSalzburgRoute
   '/admin/age': typeof AdminAgeRoute
   '/api/client-error': typeof ApiClientErrorRoute
   '/auth/native': typeof AuthNativeRoute
@@ -132,10 +156,13 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/agb': typeof AgbRoute
   '/datenschutz': typeof DatenschutzRoute
+  '/dating-ohne-ki': typeof DatingOhneKiRoute
   '/healthz': typeof HealthzRoute
   '/impressum': typeof ImpressumRoute
   '/login': typeof LoginRoute
+  '/open-source-dating-app': typeof OpenSourceDatingAppRoute
   '/passwort-neu': typeof PasswortNeuRoute
+  '/slow-dating-salzburg': typeof SlowDatingSalzburgRoute
   '/admin/age': typeof AdminAgeRoute
   '/api/client-error': typeof ApiClientErrorRoute
   '/auth/native': typeof AuthNativeRoute
@@ -150,10 +177,13 @@ export interface FileRouteTypes {
     | '/'
     | '/agb'
     | '/datenschutz'
+    | '/dating-ohne-ki'
     | '/healthz'
     | '/impressum'
     | '/login'
+    | '/open-source-dating-app'
     | '/passwort-neu'
+    | '/slow-dating-salzburg'
     | '/admin/age'
     | '/api/client-error'
     | '/auth/native'
@@ -166,10 +196,13 @@ export interface FileRouteTypes {
     | '/'
     | '/agb'
     | '/datenschutz'
+    | '/dating-ohne-ki'
     | '/healthz'
     | '/impressum'
     | '/login'
+    | '/open-source-dating-app'
     | '/passwort-neu'
+    | '/slow-dating-salzburg'
     | '/admin/age'
     | '/api/client-error'
     | '/auth/native'
@@ -182,10 +215,13 @@ export interface FileRouteTypes {
     | '/'
     | '/agb'
     | '/datenschutz'
+    | '/dating-ohne-ki'
     | '/healthz'
     | '/impressum'
     | '/login'
+    | '/open-source-dating-app'
     | '/passwort-neu'
+    | '/slow-dating-salzburg'
     | '/admin/age'
     | '/api/client-error'
     | '/auth/native'
@@ -199,10 +235,13 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AgbRoute: typeof AgbRoute
   DatenschutzRoute: typeof DatenschutzRoute
+  DatingOhneKiRoute: typeof DatingOhneKiRoute
   HealthzRoute: typeof HealthzRoute
   ImpressumRoute: typeof ImpressumRoute
   LoginRoute: typeof LoginRoute
+  OpenSourceDatingAppRoute: typeof OpenSourceDatingAppRoute
   PasswortNeuRoute: typeof PasswortNeuRoute
+  SlowDatingSalzburgRoute: typeof SlowDatingSalzburgRoute
   AdminAgeRoute: typeof AdminAgeRoute
   ApiClientErrorRoute: typeof ApiClientErrorRoute
   AuthNativeRoute: typeof AuthNativeRoute
@@ -235,6 +274,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DatenschutzRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dating-ohne-ki': {
+      id: '/dating-ohne-ki'
+      path: '/dating-ohne-ki'
+      fullPath: '/dating-ohne-ki'
+      preLoaderRoute: typeof DatingOhneKiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/healthz': {
       id: '/healthz'
       path: '/healthz'
@@ -256,11 +302,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LoginRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/open-source-dating-app': {
+      id: '/open-source-dating-app'
+      path: '/open-source-dating-app'
+      fullPath: '/open-source-dating-app'
+      preLoaderRoute: typeof OpenSourceDatingAppRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/passwort-neu': {
       id: '/passwort-neu'
       path: '/passwort-neu'
       fullPath: '/passwort-neu'
       preLoaderRoute: typeof PasswortNeuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/slow-dating-salzburg': {
+      id: '/slow-dating-salzburg'
+      path: '/slow-dating-salzburg'
+      fullPath: '/slow-dating-salzburg'
+      preLoaderRoute: typeof SlowDatingSalzburgRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/age': {
@@ -319,10 +379,13 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AgbRoute: AgbRoute,
   DatenschutzRoute: DatenschutzRoute,
+  DatingOhneKiRoute: DatingOhneKiRoute,
   HealthzRoute: HealthzRoute,
   ImpressumRoute: ImpressumRoute,
   LoginRoute: LoginRoute,
+  OpenSourceDatingAppRoute: OpenSourceDatingAppRoute,
   PasswortNeuRoute: PasswortNeuRoute,
+  SlowDatingSalzburgRoute: SlowDatingSalzburgRoute,
   AdminAgeRoute: AdminAgeRoute,
   ApiClientErrorRoute: ApiClientErrorRoute,
   AuthNativeRoute: AuthNativeRoute,

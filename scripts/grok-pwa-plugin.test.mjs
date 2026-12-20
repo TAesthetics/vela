@@ -539,3 +539,12 @@ test("vite plugin bakes og identity as a virtual module", () => {
   assert.match(plugin, /snapshotOgIdentity/);
 });
 
+
+test("keeps an app's own per-page share tags and manifest", () => {
+  const html =
+    '<html><head><title>Seite</title><link rel="manifest" href="/manifest.webmanifest"><meta property="og:url" content="https://x.test/a"><meta property="og:title" content="Eigene"></head></html>';
+  const out = injectGrokPwaHead(html, { appName: "Vela", site: {} });
+  assert.match(out, /property="og:title" content="Eigene"/);
+  assert.equal(out.split('property="og:title"').length - 1, 1);
+  assert.doesNotMatch(out, /__grok\/manifest/);
+});

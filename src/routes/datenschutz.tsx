@@ -164,7 +164,7 @@ function Datenschutz() {
       <Section title="9. Speicherung im Browser">
         <p>
           Im Browser speichern wir nur technisch notwendige Daten: das Sitzungs-Cookie bzw. -Token und
-          lokale Einstellungen (z. B. welche Nachrichten du gesehen hast). Wir verwenden keine Tracking-
+          lokale Einstellungen (z. B. welche Nachrichten du gesehen hast oder dass du den Hinweis „Als App installieren“ geschlossen hast). Im Web legt Vela außerdem einen Service Worker an, der nur App-Dateien (Programmcode, Icons) für schnelleres Laden zwischenspeichert, nie deine Profile oder Nachrichten. Wir verwenden keine Tracking-
           oder Werbe-Cookies und keine Analysedienste.
         </p>
         <p>
