@@ -5,6 +5,7 @@ import {
   ORBITS,
   VEIL_AFTER,
   VALUES,
+  FREE_SWIPES,
   PLUS_PRICE_LABEL,
   formatListTime,
   hasUnread,
@@ -766,7 +767,7 @@ export function Plus({ onBack }: { onBack: () => void }) {
   };
   const features = [
     { icon: Eye, title: "Wer schon wartet", line: "Sieh die Menschen, die im Stillen zurückfunken würden." },
-    { icon: Flame, title: "Unbegrenzte Swipes", line: "Kostenlos 12 am Tag, links oder rechts. Vela+ hört nicht auf." },
+    { icon: Flame, title: "Unbegrenzte Swipes", line: `Kostenlos ${FREE_SWIPES} am Tag, links oder rechts. Vela+ hört nicht auf.` },
     { icon: Undo2, title: "Einen Schritt zurück", line: "Die letzte Weiter-Geste holst du dir wieder." },
   ];
   return (

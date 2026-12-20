@@ -84,7 +84,7 @@ export type Billing = {
   storeSdk?: StoreSdk | null;
 };
 
-export const PLUS_PRICE_LABEL = "10 €";
+export const PLUS_PRICE_LABEL = "5 €";
 
 export type Snapshot = {
   me: Me | null;
@@ -112,7 +112,7 @@ export type Snapshot = {
 export const EMAIL_UNCONFIRMED_TEXT =
   "Bestätige zuerst deine E-Mail-Adresse. Den Link haben wir dir geschickt.";
 
-export const FREE_SWIPES = 12;
+export const FREE_SWIPES = 20;
 
 /**
  * Hard ceiling on swipes per person, also for VELA+ (which has no daily

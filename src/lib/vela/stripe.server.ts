@@ -5,21 +5,20 @@
  * Env:
  *   STRIPE_SECRET_KEY      sk_live_... / sk_test_... (required for payments)
  *   STRIPE_WEBHOOK_SECRET  whsec_... of the /api/stripe/webhook endpoint
- *   STRIPE_PRICE_ID        optional price_...; otherwise 10 EUR / month inline
+ *   STRIPE_PRICE_ID        optional price_...; otherwise 5 EUR / month inline
  *
  * Checkout runs on Stripe's hosted page without `payment_method_types`, so the
  * payment methods enabled in the Stripe dashboard show up there (card, Apple
  * Pay, Google Pay, ...).
  */
-import { createHmac, timingSafeEqual } from "node:crypto";
 import type { Sql } from "@/lib/db";
 import { env } from "@/lib/env.server";
 import { checkoutDecision } from "./checkout-reuse";
 import { storeRowActive } from "./store-entitlement";
+import { buildCheckoutParams, PLUS_CURRENCY, PLUS_PRICE_CENTS, type StripeParams, verifySignature } from "./stripe-helpers";
 import { isActiveStatus, subscriptionUpdate } from "./subscription-state";
 
-export const PLUS_PRICE_CENTS = 1000;
-export const PLUS_CURRENCY = "eur";
+export { PLUS_CURRENCY, PLUS_PRICE_CENTS, verifySignature };
 
 export function stripeConfigured(): boolean {
   return Boolean(env("STRIPE_SECRET_KEY"));
@@ -27,7 +26,7 @@ export function stripeConfigured(): boolean {
 
 export { isActiveStatus, subscriptionUpdate };
 
-type Params = Record<string, string | number | boolean | undefined | null>;
+type Params = StripeParams;
 
 function form(params: Params): string {
   const body = new URLSearchParams();
@@ -123,29 +122,13 @@ export async function createCheckout(
   origin: string,
 ): Promise<string> {
   const existing = await billingOf(sql, user.id);
-  const priceId = env("STRIPE_PRICE_ID");
-  const params: Params = {
-    mode: "subscription",
-    client_reference_id: user.id,
-    "metadata[user_id]": user.id,
-    "subscription_data[metadata][user_id]": user.id,
-    "line_items[0][quantity]": 1,
-    success_url: `${origin}/?plus=success`,
-    cancel_url: `${origin}/?plus=cancel`,
-    locale: "de",
-    "custom_text[submit][message]":
-      "Mit dem Abschluss verlangst du, dass VELA+ sofort startet. Du kannst innerhalb von 14 Tagen widerrufen und zahlst dann nur anteilig. Kündigen geht jederzeit zum Ende des Monats. Details: Abo-Bedingungen in der App (/agb).",
-  };
-  if (priceId) {
-    params["line_items[0][price]"] = priceId;
-  } else {
-    params["line_items[0][price_data][currency]"] = PLUS_CURRENCY;
-    params["line_items[0][price_data][unit_amount]"] = PLUS_PRICE_CENTS;
-    params["line_items[0][price_data][recurring][interval]"] = "month";
-    params["line_items[0][price_data][product_data][name]"] = "VELA+";
-  }
-  if (existing?.stripe_customer_id) params.customer = existing.stripe_customer_id;
-  else if (user.email) params.customer_email = user.email;
+  const params = buildCheckoutParams({
+    userId: user.id,
+    email: user.email,
+    customerId: existing?.stripe_customer_id,
+    origin,
+    priceId: env("STRIPE_PRICE_ID"),
+  });
   const session = await stripe<{ id?: string; url?: string }>("POST", "/checkout/sessions", params);
   if (!session.url) throw new StripeError("Stripe hat keine Checkout-Seite geliefert.");
   if (session.id) {
@@ -295,37 +278,6 @@ async function applySubscription(
     const current = await billingOf(tx, userId);
     if (subscriptionUpdate(current, sub, fromCheckout) === "save")
       await saveSubscription(tx, userId, sub);
-  });
-}
-
-/**
- * Verifies the `Stripe-Signature` header (HMAC-SHA256 over "t.payload").
- * Returns false for anything missing, malformed, stale or wrong.
- */
-export function verifySignature(
-  payload: string,
-  header: string | null,
-  secret: string,
-  toleranceSeconds = 300,
-  now = Math.floor(Date.now() / 1000),
-): boolean {
-  if (!header) return false;
-  let timestamp: string | undefined;
-  const signatures: string[] = [];
-  for (const part of header.split(",")) {
-    const [k, v] = part.split("=", 2).map((s) => s?.trim());
-    if (k === "t") timestamp = v;
-    else if (k === "v1" && v) signatures.push(v);
-  }
-  if (!timestamp || !/^\d+$/.test(timestamp) || signatures.length === 0) return false;
-  if (Math.abs(now - Number(timestamp)) > toleranceSeconds) return false;
-  const expected = Buffer.from(
-    createHmac("sha256", secret).update(`${timestamp}.${payload}`, "utf8").digest("hex"),
-    "utf8",
-  );
-  return signatures.some((sig) => {
-    const given = Buffer.from(sig, "utf8");
-    return given.length === expected.length && timingSafeEqual(given, expected);
   });
 }
 

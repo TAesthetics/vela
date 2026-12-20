@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LegalPage, OPERATOR, Section } from "@/components/vela/legal";
-import { PLUS_PRICE_LABEL } from "@/lib/vela/data";
+import { FREE_SWIPES, PLUS_PRICE_LABEL } from "@/lib/vela/data";
 
 export const Route = createFileRoute("/agb")({
   head: () => ({ meta: [{ title: "AGB und Abo-Bedingungen – Vela" }] }),
@@ -21,7 +21,7 @@ function Agb() {
 
       <Section title="2. Vela kostenlos">
         <p>
-          Die Grundfunktionen von Vela (Profil, Swipes bis zum Tageslimit, Matches, Nachrichten, Schleier) sind
+          Die Grundfunktionen von Vela (Profil, {FREE_SWIPES} Swipes pro Tag, Matches, Nachrichten, Schleier) sind
           kostenlos. Für alle gelten die Regeln für ein respektvolles Miteinander (Punkt 3); wer dagegen verstößt,
           wird gesperrt.
         </p>

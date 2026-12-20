@@ -89,7 +89,7 @@ als `ADMIN_USER_IDS` eintragen und neu deployen.
 - Startseite öffnen, „Registrieren“, Profil anlegen.
 - `/admin` mit der Adresse aus `ADMIN_EMAILS`.
 
-## 6. Vela+ mit Stripe (10 € / Monat)
+## 6. Vela+ mit Stripe (5 € / Monat)
 
 Stripe Checkout (gehostete Bezahlseite) im Abo-Modus. Karte, Apple Pay und Google Pay
 erscheinen dort automatisch, wenn sie in Stripe unter **Einstellungen → Zahlungsmethoden**
@@ -99,7 +99,7 @@ aktiv sind. Ohne `STRIPE_SECRET_KEY` zeigt die App „Zahlungen sind noch nicht 
 | --- | --- |
 | `STRIPE_SECRET_KEY` | Stripe → Entwickler → API-Schlüssel → Geheimer Schlüssel (`sk_live_…`, zum Testen `sk_test_…`) |
 | `STRIPE_WEBHOOK_SECRET` | Signatur-Geheimnis (`whsec_…`) des Webhooks unten |
-| `STRIPE_PRICE_ID` | optional `price_…`; ohne wird 10 € / Monat direkt im Code angelegt |
+| `STRIPE_PRICE_ID` | optional `price_…`; ohne wird 5 € / Monat direkt im Code angelegt |
 
 Webhook (Stripe → Entwickler → Webhooks → Endpunkt hinzufügen):
 `https://<deine-domain>/api/stripe/webhook` mit den Ereignissen

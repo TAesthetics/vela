@@ -191,15 +191,15 @@ async function billingSnapshot(sql: Sql, userId: string): Promise<Billing> {
 /** Public https origin for Stripe return URLs. */
 async function appOrigin() {
   const { selfHostedPublicUrl } = await import("@/lib/env.server");
+  const { resolveOrigin } = await import("@/lib/vela/stripe-helpers");
   const { getRequest } = await import("@tanstack/react-start/server");
   const request = getRequest();
-  if (request) {
-    const url = new URL(request.url);
-    const host = request.headers.get("x-forwarded-host") ?? url.host;
-    const proto = request.headers.get("x-forwarded-proto") ?? url.protocol.replace(":", "");
-    if (host) return `${proto}://${host}`;
-  }
-  return selfHostedPublicUrl() ?? "";
+  return resolveOrigin(
+    request?.url ?? null,
+    request?.headers.get("x-forwarded-host") ?? null,
+    request?.headers.get("x-forwarded-proto") ?? null,
+    selfHostedPublicUrl() ?? "",
+  );
 }
 
 function ageReview() {
