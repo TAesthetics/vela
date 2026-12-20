@@ -22,7 +22,7 @@ export function LegalLinks({ className }: { className?: string }) {
 
 export function LegalPage({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <main className="mx-auto min-h-dvh w-full max-w-2xl bg-bg px-6 py-10 text-paper">
+    <main className="py-safe-page mx-auto min-h-dvh w-full max-w-2xl bg-bg px-6 text-paper">
       <Link to="/" className="text-sm text-muted underline-offset-4 hover:underline">
         ← Zurück zu Vela
       </Link>

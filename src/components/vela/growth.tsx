@@ -161,7 +161,7 @@ export function InfoLinks({ className }: { className?: string }) {
 
 export function InfoPage({ path, kicker, heading, children }: { path: string; kicker: string; heading: string; children: ReactNode }) {
   return (
-    <main className="mx-auto min-h-dvh w-full max-w-2xl bg-bg px-6 py-10 text-paper">
+    <main className="py-safe-page mx-auto min-h-dvh w-full max-w-2xl bg-bg px-6 text-paper">
       <Link to="/" className="text-sm text-muted underline-offset-4 hover:underline">← Zu Vela</Link>
       <p className="mt-8 text-xs uppercase tracking-[0.2em] text-ember">{kicker}</p>
       <h1 className="mt-2 font-display text-4xl leading-tight">{heading}</h1>

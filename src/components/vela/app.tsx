@@ -119,7 +119,7 @@ export function VelaApp() {
   if (!user) {
     return (
       <Frame>
-        <div className="flex min-h-0 flex-1 flex-col px-6 py-8">
+        <div className="pb-safe flex min-h-0 flex-1 flex-col overflow-y-auto px-6 pt-8">
           <SignInPanel />
         </div>
       </Frame>
@@ -274,7 +274,7 @@ function Authed({ email }: { email: string | null }) {
       {!online && (
         <div
           role="status"
-          className="pointer-events-none absolute inset-x-5 top-5 z-50 rounded-full border border-ember/40 bg-ink px-4 py-2 text-center text-xs text-paper"
+          className="pointer-events-none absolute inset-x-5 top-[calc(env(safe-area-inset-top,0px)+1.25rem)] z-50 rounded-full border border-ember/40 bg-ink px-4 py-2 text-center text-xs text-paper"
         >
           Keine Verbindung. Vela holt alles nach, sobald du wieder Netz hast.
         </div>
@@ -282,7 +282,7 @@ function Authed({ email }: { email: string | null }) {
       {toast && (
         <div
           role="status"
-          className={`pointer-events-none absolute inset-x-5 ${online ? "top-5" : "top-16"} z-50 rounded-full bg-paper px-4 py-3 text-center text-sm text-ink`}
+          className={`pointer-events-none absolute inset-x-5 ${online ? "top-[calc(env(safe-area-inset-top,0px)+1.25rem)]" : "top-[calc(env(safe-area-inset-top,0px)+4rem)]"} z-50 rounded-full bg-paper px-4 py-3 text-center text-sm text-ink`}
         >
           {toast}
         </div>

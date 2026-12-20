@@ -170,8 +170,8 @@ export function Frame({
   overlay?: ReactNode;
 }) {
   return (
-    <div className="min-h-dvh bg-bg text-paper">
-      <div className="mx-auto grid min-h-dvh w-full max-w-6xl lg:grid-cols-2">
+    <div className="fixed inset-0 bg-bg text-paper lg:static lg:min-h-dvh">
+      <div className="mx-auto grid h-full w-full max-w-6xl lg:min-h-dvh lg:grid-cols-2">
         <aside className="hidden h-dvh flex-col justify-between px-14 py-16 lg:flex">
           <div>
             <Wordmark />
@@ -199,7 +199,7 @@ export function Frame({
             </blockquote>
           </div>
         </aside>
-        <div className="relative mx-auto flex h-dvh w-full min-w-0 max-w-lg flex-col overflow-hidden lg:max-w-none lg:border-l lg:border-line">
+        <div className="pt-safe relative mx-auto flex h-full w-full min-w-0 max-w-lg flex-col overflow-hidden lg:h-dvh lg:max-w-none lg:border-l lg:border-line lg:pt-0">
           {children}
           {nav}
           {overlay}

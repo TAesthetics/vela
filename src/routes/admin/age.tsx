@@ -386,7 +386,7 @@ function ReportDetails({ reportId }: { reportId: string }) {
 
 function Shell({ children }: { children: React.ReactNode }) {
   return (
-    <main className="mx-auto min-h-dvh w-full max-w-3xl bg-bg px-6 py-10 text-paper">
+    <main className="py-safe-page mx-auto min-h-dvh w-full max-w-3xl bg-bg px-6 text-paper">
       <h1 className="font-display text-3xl">Vela · Altersprüfung</h1>
       {children}
     </main>

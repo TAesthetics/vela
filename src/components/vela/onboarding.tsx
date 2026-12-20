@@ -64,7 +64,7 @@ export function Onboarding() {
   useBack(step > 0 && !busy, "screen", back);
 
   return (
-    <div className="flex min-h-0 flex-1 flex-col px-6 pt-8 pb-6">
+    <div className="pb-safe flex min-h-0 flex-1 flex-col px-6 pt-8">
       <div className="flex items-center justify-between">
         <Wordmark />
         {step > 0 && <span className="text-xs tracking-widest text-muted">Schritt {step} von 4</span>}

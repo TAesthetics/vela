@@ -48,7 +48,7 @@ function NewPassword() {
   }
 
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col bg-bg px-6 py-10 text-paper">
+    <main className="py-safe-page mx-auto flex min-h-dvh w-full max-w-md flex-col bg-bg px-6 text-paper">
       <Wordmark />
       <h1 className="mt-8 font-display text-3xl">Neues Passwort</h1>
       {done ? (

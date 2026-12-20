@@ -42,7 +42,7 @@ function BlogArticlePage() {
 
   if (!post) {
     return (
-      <main className="mx-auto min-h-dvh w-full max-w-2xl bg-bg px-6 py-10 text-paper">
+      <main className="py-safe-page mx-auto min-h-dvh w-full max-w-2xl bg-bg px-6 text-paper">
         <Link to="/blog" className="text-sm text-muted underline-offset-4 hover:underline">
           ← Alle Artikel im Vela Blog
         </Link>
@@ -72,7 +72,7 @@ function BlogArticlePage() {
   const relatedSeo = SEO_PAGES.filter((page) => post.relatedSeoPaths.includes(page.path));
 
   return (
-    <main className="mx-auto min-h-dvh w-full max-w-2xl bg-bg px-6 py-10 text-paper">
+    <main className="py-safe-page mx-auto min-h-dvh w-full max-w-2xl bg-bg px-6 text-paper">
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-muted">
         <Link to="/" className="underline-offset-4 hover:underline">
           Vela

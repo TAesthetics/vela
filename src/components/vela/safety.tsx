@@ -73,7 +73,7 @@ export function SafetyMenu({ personId, name, onDone }: { personId: string; name:
           <div
             ref={panel}
             tabIndex={-1}
-            className="w-full max-w-md rounded-t-3xl bg-bg p-5 pb-8 text-paper outline-none"
+            className="pb-safe w-full max-w-md rounded-t-3xl bg-bg p-5 text-paper outline-none"
             onClick={(event) => event.stopPropagation()}
           >
             {step === "menu" && (
