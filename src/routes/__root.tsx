@@ -35,8 +35,8 @@ export const Route = createRootRoute({
         property: "og:description",
         content: "Dating ohne KI aus Salzburg: Das Foto bleibt verschleiert, bis ihr beide je 3 echte Nachrichten geschrieben habt.",
       },
-      { property: "og:url", content: "https://vela-sable-six.vercel.app/" },
-      { property: "og:image", content: "https://vela-sable-six.vercel.app/og.jpg" },
+      { property: "og:url", content: "https://veladating.vercel.app/" },
+      { property: "og:image", content: "https://veladating.vercel.app/og.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

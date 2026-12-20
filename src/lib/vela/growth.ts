@@ -1,6 +1,6 @@
 /** Free growth helpers (install, share, SEO). No tracking, no backend, pure functions. */
 
-export const SITE_URL = "https://vela-sable-six.vercel.app";
+export const SITE_URL = "https://veladating.vercel.app";
 export const OG_IMAGE = `${SITE_URL}/og.jpg`;
 export const INSTALL_DISMISS_KEY = "vela:install-dismissed";
 
