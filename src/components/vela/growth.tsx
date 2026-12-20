@@ -154,6 +154,7 @@ export function InfoLinks({ className }: { className?: string }) {
       <Link to="/dating-ohne-ki" className="underline-offset-4 hover:underline">Dating ohne KI</Link>
       <Link to="/slow-dating-salzburg" className="underline-offset-4 hover:underline">Slow Dating Salzburg</Link>
       <Link to="/open-source-dating-app" className="underline-offset-4 hover:underline">Open Source</Link>
+      <Link to="/blog" className="underline-offset-4 hover:underline">Blog</Link>
     </nav>
   );
 }
@@ -176,6 +177,9 @@ export function InfoPage({ path, kicker, heading, children }: { path: string; ki
             {p.title.replace(" – Vela", "")} →
           </a>
         ))}
+        <Link to="/blog" className="text-muted underline-offset-4 hover:underline">
+          Alle Artikel im Vela Blog →
+        </Link>
       </nav>
       <LegalLinks className="mt-10" />
     </main>

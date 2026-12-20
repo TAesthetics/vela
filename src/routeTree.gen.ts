@@ -22,6 +22,8 @@ import { Route as SlowDatingSalzburgRouteImport } from './routes/slow-dating-sal
 import { Route as AdminAgeRouteImport } from './routes/admin/age'
 import { Route as ApiClientErrorRouteImport } from './routes/api/client-error'
 import { Route as AuthNativeRouteImport } from './routes/auth/native'
+import { Route as BlogIndexRouteImport } from './routes/blog/index'
+import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
 import { Route as ApiCronRetentionRouteImport } from './routes/api/cron/retention'
 import { Route as ApiRevenuecatWebhookRouteImport } from './routes/api/revenuecat/webhook'
@@ -92,6 +94,16 @@ const AuthNativeRoute = AuthNativeRouteImport.update({
   path: '/auth/native',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
   id: '/api/auth/$',
   path: '/api/auth/$',
@@ -127,6 +139,8 @@ export interface FileRoutesByFullPath {
   '/admin/age': typeof AdminAgeRoute
   '/api/client-error': typeof ApiClientErrorRoute
   '/auth/native': typeof AuthNativeRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog/': typeof BlogIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/cron/retention': typeof ApiCronRetentionRoute
   '/api/revenuecat/webhook': typeof ApiRevenuecatWebhookRoute
@@ -146,6 +160,8 @@ export interface FileRoutesByTo {
   '/admin/age': typeof AdminAgeRoute
   '/api/client-error': typeof ApiClientErrorRoute
   '/auth/native': typeof AuthNativeRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog': typeof BlogIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/cron/retention': typeof ApiCronRetentionRoute
   '/api/revenuecat/webhook': typeof ApiRevenuecatWebhookRoute
@@ -166,6 +182,8 @@ export interface FileRoutesById {
   '/admin/age': typeof AdminAgeRoute
   '/api/client-error': typeof ApiClientErrorRoute
   '/auth/native': typeof AuthNativeRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog/': typeof BlogIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/cron/retention': typeof ApiCronRetentionRoute
   '/api/revenuecat/webhook': typeof ApiRevenuecatWebhookRoute
@@ -187,6 +205,8 @@ export interface FileRouteTypes {
     | '/admin/age'
     | '/api/client-error'
     | '/auth/native'
+    | '/blog/$slug'
+    | '/blog/'
     | '/api/auth/$'
     | '/api/cron/retention'
     | '/api/revenuecat/webhook'
@@ -206,6 +226,8 @@ export interface FileRouteTypes {
     | '/admin/age'
     | '/api/client-error'
     | '/auth/native'
+    | '/blog/$slug'
+    | '/blog'
     | '/api/auth/$'
     | '/api/cron/retention'
     | '/api/revenuecat/webhook'
@@ -225,6 +247,8 @@ export interface FileRouteTypes {
     | '/admin/age'
     | '/api/client-error'
     | '/auth/native'
+    | '/blog/$slug'
+    | '/blog/'
     | '/api/auth/$'
     | '/api/cron/retention'
     | '/api/revenuecat/webhook'
@@ -245,6 +269,8 @@ export interface RootRouteChildren {
   AdminAgeRoute: typeof AdminAgeRoute
   ApiClientErrorRoute: typeof ApiClientErrorRoute
   AuthNativeRoute: typeof AuthNativeRoute
+  BlogSlugRoute: typeof BlogSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   ApiCronRetentionRoute: typeof ApiCronRetentionRoute
   ApiRevenuecatWebhookRoute: typeof ApiRevenuecatWebhookRoute
@@ -344,6 +370,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthNativeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/auth/$': {
       id: '/api/auth/$'
       path: '/api/auth/$'
@@ -389,6 +429,8 @@ const rootRouteChildren: RootRouteChildren = {
   AdminAgeRoute: AdminAgeRoute,
   ApiClientErrorRoute: ApiClientErrorRoute,
   AuthNativeRoute: AuthNativeRoute,
+  BlogSlugRoute: BlogSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
   ApiCronRetentionRoute: ApiCronRetentionRoute,
   ApiRevenuecatWebhookRoute: ApiRevenuecatWebhookRoute,

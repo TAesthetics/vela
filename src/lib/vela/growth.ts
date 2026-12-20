@@ -1,4 +1,5 @@
 /** Free growth helpers (install, share, SEO). No tracking, no backend, pure functions. */
+import { BLOG_POSTS } from "./blog-posts.ts";
 
 export const SITE_URL = "https://veladating.vercel.app";
 export const OG_IMAGE = `${SITE_URL}/og.jpg`;
@@ -65,7 +66,15 @@ export const SEO_PAGES: SeoPage[] = [
   },
 ];
 
-export const SITEMAP_PATHS = ["/", ...SEO_PAGES.map((page) => page.path), "/datenschutz", "/agb", "/impressum"];
+export const SITEMAP_PATHS = [
+  "/",
+  ...SEO_PAGES.map((page) => page.path),
+  "/blog",
+  ...BLOG_POSTS.map((post) => `/blog/${post.slug}`),
+  "/datenschutz",
+  "/agb",
+  "/impressum",
+];
 
 export function absoluteUrl(path: string): string {
   return path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`;
@@ -76,28 +85,49 @@ export function buildSitemap(paths: string[] = SITEMAP_PATHS): string {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 }
 
-/** TanStack head() for a public page: title, description, canonical, Open Graph, Twitter. */
-export function seoHead(page: SeoPage) {
+export type SeoHeadOptions = {
+  ogType?: "website" | "article";
+  publishedTime?: string;
+  jsonLd?: Record<string, unknown>;
+};
+
+/** TanStack head() for a public page: title, description, canonical, Open Graph, Twitter, optional JSON-LD. */
+export function seoHead(page: SeoPage, options: SeoHeadOptions = {}) {
   const url = absoluteUrl(page.path);
+  const ogType = options.ogType ?? "website";
+  const meta: Array<Record<string, string>> = [
+    { title: page.title },
+    { name: "description", content: page.description },
+    { property: "og:type", content: ogType },
+    { property: "og:site_name", content: "Vela" },
+    { property: "og:locale", content: "de_AT" },
+    { property: "og:title", content: page.title },
+    { property: "og:description", content: page.description },
+    { property: "og:url", content: url },
+    { property: "og:image", content: OG_IMAGE },
+    { property: "og:image:width", content: "1200" },
+    { property: "og:image:height", content: "630" },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: page.title },
+    { name: "twitter:description", content: page.description },
+    { name: "twitter:image", content: OG_IMAGE },
+  ];
+  if (options.publishedTime) {
+    meta.push({ property: "article:published_time", content: options.publishedTime });
+  }
   return {
-    meta: [
-      { title: page.title },
-      { name: "description", content: page.description },
-      { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "Vela" },
-      { property: "og:locale", content: "de_AT" },
-      { property: "og:title", content: page.title },
-      { property: "og:description", content: page.description },
-      { property: "og:url", content: url },
-      { property: "og:image", content: OG_IMAGE },
-      { property: "og:image:width", content: "1200" },
-      { property: "og:image:height", content: "630" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: page.title },
-      { name: "twitter:description", content: page.description },
-      { name: "twitter:image", content: OG_IMAGE },
-    ],
+    meta,
     links: [{ rel: "canonical", href: url }],
+    ...(options.jsonLd
+      ? {
+          scripts: [
+            {
+              type: "application/ld+json",
+              children: JSON.stringify(options.jsonLd),
+            },
+          ],
+        }
+      : {}),
   };
 }
 
