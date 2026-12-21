@@ -318,6 +318,395 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     relatedSeoPaths: ["/slow-dating-salzburg", "/open-source-dating-app"],
   },
+  {
+    slug: "erste-nachricht-schreiben-ehrlich",
+    title: "Die erste Nachricht: Wie du ehrlich schreibst, ohne Floskeln und ohne Druck",
+    description: "Konkrete Tipps für eine erste Dating-Nachricht, die ehrlich, neugierig und persönlich ist – statt „Hey, wie geht’s?“ ins Leere zu schicken.",
+    kicker: "Ehrliche Kommunikation",
+    publishedAt: "2026-12-21",
+    readingMinutes: 5,
+    summary: "Die erste Nachricht entscheidet oft, ob ein Gespräch entsteht. Mit Ehrlichkeit, einer echten Frage und etwas Mut wird daraus kein Pflichtprogramm.",
+    intro: [
+      "Vor der ersten Nachricht sitzen viele Menschen länger als vor einer Bewerbung. Man tippt, löscht, tippt wieder – und schickt am Ende doch ein „Hey, wie geht’s?“. Die Antwort darauf ist meistens genauso knapp, und das Gespräch versandet nach drei Zeilen.",
+      "Das Problem ist nicht fehlender Witz. Das Problem ist, dass eine Standardnachricht nichts über dich verrät und dem Gegenüber nichts gibt, worauf es antworten kann. Ehrliche Kommunikation beginnt genau hier: mit einem Satz, der zeigt, dass du wirklich gelesen hast."
+    ],
+    sections: [
+      {
+        heading: "Warum Floskeln Gespräche ausbremsen",
+        paragraphs: [
+          "Eine Floskel ist bequem, weil sie zu jedem Profil passt. Genau deshalb wirkt sie aber auch beliebig. Wer sie bekommt, spürt sofort: Diese Nachricht hätte jede andere Person genauso erhalten können.",
+          "Dazu kommt, dass eine allgemeine Frage die ganze Arbeit beim Gegenüber ablädt. „Erzähl mal was über dich“ klingt offen, fühlt sich aber an wie ein Formular. Eine gute erste Nachricht nimmt der anderen Person diese Last ab."
+        ],
+      },
+      {
+        heading: "Die einfache Formel: Beobachtung, Gefühl, Frage",
+        paragraphs: [
+          "Eine ehrliche erste Nachricht braucht keine perfekte Pointe. Sie braucht drei kleine Bausteine, die zusammen meist nur zwei bis drei Sätze ergeben.",
+          "Zuerst eine konkrete Beobachtung aus dem Profil. Dann ein kurzer, ehrlicher Satz dazu, was dich daran anspricht. Und zum Schluss eine Frage, die man nicht mit Ja oder Nein beantworten kann."
+        ],
+        bullets: [
+          "Beobachtung: „Du schreibst, dass du sonntags gern ohne Ziel wanderst.“",
+          "Gefühl: „Das kenne ich, bei mir endet das meistens bei einer Hütte mit Kaiserschmarrn.“",
+          "Frage: „Was war der schönste Ort, an dem du so zufällig gelandet bist?“"
+        ],
+      },
+      {
+        heading: "Ehrlich sein heißt nicht, alles zu erzählen",
+        paragraphs: [
+          "Ehrlichkeit wird oft mit totaler Offenheit verwechselt. Am Anfang geht es aber nicht darum, deine ganze Lebensgeschichte zu teilen. Es geht darum, nichts vorzuspielen.",
+          "Du musst nicht vorgeben, dass du Jazz liebst, nur weil es im Profil steht. Du kannst ehrlich sagen: „Von Jazz habe ich wenig Ahnung, aber ich bin neugierig – womit sollte ich anfangen?“ Das ist sympathischer als jede gespielte Begeisterung.",
+          "Genauso gilt: Wenn du gerade wenig Zeit hast, schreib das. Ein kurzer Hinweis wie „Ich antworte heute Abend ausführlicher“ ist ehrlicher als stundenlanges Schweigen ohne Erklärung."
+        ],
+      },
+      {
+        heading: "Wenn ein Foto-Schleier im Spiel ist",
+        paragraphs: [
+          "Bei Vela sind Profilfotos anfangs verschleiert. Das verändert die erste Nachricht spürbar: Komplimente zum Aussehen fallen weg, und plötzlich zählt, was jemand schreibt und denkt.",
+          "Viele empfinden das als Erleichterung. Statt über ein Foto zu urteilen, reagierst du auf Interessen, Formulierungen und Humor. Nutze das bewusst und stelle Fragen, die neugierig auf den Menschen machen, nicht auf sein Bild."
+        ],
+      },
+      {
+        heading: "Typische Fehler – und was du stattdessen tun kannst",
+        paragraphs: [
+          "Ein paar Muster tauchen immer wieder auf und lassen sich leicht vermeiden, wenn man sie einmal erkannt hat."
+        ],
+        bullets: [
+          "Copy-Paste an viele Profile: Schreib lieber weniger Nachrichten, dafür jede einzeln.",
+          "Zu lange Textblöcke: Zwei bis drei Sätze reichen für den Anfang völlig.",
+          "Sofort nach Treffen oder Nummer fragen: Erst ein paar Nachrichten Rhythmus finden lassen.",
+          "Ironie ohne Kontext: Was im Kopf lustig klingt, kann schriftlich schnell abweisend wirken.",
+          "Auf Antwort drängen: Ein Nachhaken nach einigen Tagen ist okay, mehrere sind Druck."
+        ],
+      },
+      {
+        heading: "Und wenn keine Antwort kommt?",
+        paragraphs: [
+          "Nicht jede ehrliche Nachricht bekommt eine Antwort. Das sagt meist mehr über die Lebenssituation der anderen Person aus als über dich. Vielleicht passt der Zeitpunkt nicht, vielleicht ist schon ein anderes Gespräch im Gange.",
+          "Nimm es als Information, nicht als Urteil. Wer bewusst und ehrlich schreibt, erhält vielleicht weniger Antworten – aber die, die kommen, sind meistens deutlich interessanter."
+        ],
+      }
+    ],
+    takeaways: [
+      "Eine gute erste Nachricht bezieht sich auf etwas Konkretes aus dem Profil.",
+      "Beobachtung, ehrliches Gefühl und offene Frage reichen als Struktur völlig aus.",
+      "Ehrlich sein heißt, nichts vorzuspielen – nicht, alles zu erzählen.",
+      "Weniger, dafür persönliche Nachrichten führen zu besseren Gesprächen."
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/dating-ohne-ki"
+    ],
+  },
+  {
+    slug: "erstes-date-entspannt-und-sicher",
+    title: "Das erste Date bewusst planen: Entspannt, sicher und ohne Erwartungsdruck",
+    description: "Wie du ein erstes Treffen planst, das sich leicht anfühlt: passender Ort, klare Absprachen, Sicherheit und ein ehrlicher Abschluss.",
+    kicker: "Bewusstes Kennenlernen",
+    publishedAt: "2026-12-21",
+    readingMinutes: 5,
+    summary: "Ein erstes Date muss kein Bewerbungsgespräch sein. Mit ein paar einfachen Entscheidungen vorab wird es entspannter und sicherer für beide.",
+    intro: [
+      "Nach ein paar guten Nachrichten kommt der Moment, in dem einer von beiden fragt: „Wollen wir uns mal treffen?“ Für viele beginnt genau hier die Nervosität. Wohin? Wie lange? Und was, wenn es komisch wird?",
+      "Bewusstes Kennenlernen heißt, diese Fragen nicht dem Zufall zu überlassen. Wer ein paar Dinge vorher klärt, kann sich beim Treffen auf das Wichtigste konzentrieren: herauszufinden, ob man sich im echten Leben genauso gut versteht wie im Chat."
+    ],
+    sections: [
+      {
+        heading: "Klein anfangen: kurze Treffen statt großer Abende",
+        paragraphs: [
+          "Ein erstes Date muss nicht drei Stunden dauern. Ein Kaffee, ein Spaziergang oder ein kurzes Treffen nach der Arbeit nimmt enorm viel Druck raus. Wenn es gut läuft, kann man immer noch verlängern.",
+          "Ein bewusst kurzer Rahmen hilft auch beim Abschied. Niemand muss eine Ausrede erfinden, wenn nach einer Stunde klar ist, dass es nicht passt."
+        ],
+      },
+      {
+        heading: "Den richtigen Ort wählen",
+        paragraphs: [
+          "Für das erste Treffen eignen sich öffentliche, belebte Orte, an denen man gut reden kann. Laute Bars oder Kinos sind schwierig, weil man sich kaum unterhält oder gar nicht sieht.",
+          "Gut funktionieren Cafés, bekannte Plätze in der Innenstadt oder ein Spaziergang auf einem belebten Weg. In Salzburg bieten sich etwa ein Treffpunkt beim Mirabellgarten oder ein Spaziergang am Salzach-Ufer an – überall dort, wo auch andere Menschen unterwegs sind."
+        ],
+        bullets: [
+          "Öffentlich und belebt, besonders beim ersten Treffen.",
+          "Ruhig genug, um sich wirklich zu unterhalten.",
+          "Gut erreichbar, damit beide selbstständig an- und abreisen können.",
+          "Ein Ort, an dem du dich selbst wohlfühlst."
+        ],
+      },
+      {
+        heading: "Sicherheit gehört dazu – ohne Misstrauen",
+        paragraphs: [
+          "Sicherheitsregeln haben nichts mit Misstrauen zu tun. Sie sind einfach vernünftig, egal wie sympathisch der Chat war.",
+          "Sag einer vertrauten Person, wo und mit wem du dich triffst. Reise selbst an und ab, damit du jederzeit unabhängig gehen kannst. Und teile Adresse oder sehr persönliche Details erst, wenn du dich wirklich sicher fühlst.",
+          "Wenn sich etwas falsch anfühlt, darfst du gehen. Ohne lange Erklärung. Ein höfliches „Ich mache mich jetzt auf den Weg“ reicht völlig. Bei Vela kannst du Profile außerdem melden, wenn dir ein Verhalten unangemessen erscheint."
+        ],
+      },
+      {
+        heading: "Erwartungen ehrlich ansprechen",
+        paragraphs: [
+          "Viele Missverständnisse entstehen, weil beide unterschiedliche Vorstellungen haben. Die eine Person sucht etwas Ernstes, die andere will erst mal schauen.",
+          "Das muss nicht beim ersten Satz geklärt werden. Aber eine ehrliche Antwort auf die Frage „Was suchst du eigentlich gerade?“ spart beiden Zeit und Enttäuschung. Bewusstes Kennenlernen bedeutet, solche Fragen ruhig und ohne Vorwurf zu stellen."
+        ],
+      },
+      {
+        heading: "Gesprächsthemen, die wirklich tragen",
+        paragraphs: [
+          "Statt Lebenslauf-Abfrage helfen Fragen, die Geschichten hervorlocken. Sie zeigen, wie jemand denkt und was ihn bewegt."
+        ],
+        bullets: [
+          "„Worauf hast du dich diese Woche am meisten gefreut?“",
+          "„Was machst du an einem freien Tag, wenn dich niemand stört?“",
+          "„Welches Hobby würdest du gern ausprobieren, hast dich aber noch nicht getraut?“",
+          "„Was hat dich an meinem Profil neugierig gemacht?“"
+        ],
+      },
+      {
+        heading: "Ein ehrlicher Abschluss",
+        paragraphs: [
+          "Am Ende eines Treffens hilft Klarheit. Wenn du die Person wiedersehen möchtest, sag es. Wenn nicht, ist eine freundliche, ehrliche Nachricht am nächsten Tag fairer als langsames Verschwinden.",
+          "Ein Satz wie „Danke für den netten Nachmittag, ich habe aber nicht das Gefühl, dass es zwischen uns funkt“ ist für beide leichter als wochenlange Ungewissheit."
+        ],
+      }
+    ],
+    takeaways: [
+      "Kurze, öffentliche Treffen nehmen beim ersten Date Druck raus.",
+      "Selbstständig an- und abreisen und eine vertraute Person informieren.",
+      "Erwartungen offen, aber ohne Druck ansprechen.",
+      "Ein ehrlicher Abschluss ist fairer als Ghosting."
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/open-source-dating-app"
+    ],
+  },
+  {
+    slug: "open-source-dating-was-bedeutet-das",
+    title: "Open Source beim Dating: Was offener Quellcode für dich als Nutzerin oder Nutzer bedeutet",
+    description: "Was heißt Open Source bei einer Dating-App konkret? Ein verständlicher Überblick über Transparenz, Grenzen und die Fragen, die du stellen kannst.",
+    kicker: "Open Source",
+    publishedAt: "2026-12-21",
+    readingMinutes: 5,
+    summary: "Open Source klingt technisch, betrifft aber direkt dein Vertrauen. Was offener Quellcode leisten kann – und was nicht.",
+    intro: [
+      "Bei den meisten Dating-Apps bleibt verborgen, wie sie funktionieren. Wer sieht welche Profile? Was passiert mit Nachrichten? Welche Regeln entscheiden über Sichtbarkeit? Als Nutzerin oder Nutzer muss man das einfach glauben.",
+      "Open Source dreht dieses Verhältnis um. Der Quellcode ist öffentlich einsehbar. Vela ist unter der MIT-Lizenz veröffentlicht, der Code liegt offen auf GitHub. Doch was bedeutet das im Alltag – auch für Menschen, die selbst nie eine Zeile Code lesen?"
+    ],
+    sections: [
+      {
+        heading: "Was Open Source überhaupt heißt",
+        paragraphs: [
+          "Open Source bedeutet, dass der Quellcode einer Software öffentlich zugänglich ist. Jeder kann nachlesen, wie die Anwendung aufgebaut ist, und Fehler oder Auffälligkeiten melden.",
+          "Eine Open-Source-Lizenz wie MIT regelt zusätzlich, dass der Code weiterverwendet und verändert werden darf. Für dich als Nutzerin oder Nutzer ist vor allem der erste Teil wichtig: Es gibt keine geheime Logik, die nur intern bekannt ist."
+        ],
+      },
+      {
+        heading: "Warum das beim Dating besonders zählt",
+        paragraphs: [
+          "Dating ist sehr persönlich. Du teilst Interessen, Fotos und Gespräche, die oft intimer sind als in anderen Apps. Umso wichtiger ist es, nachvollziehen zu können, was mit diesen Informationen geschieht.",
+          "Offener Code macht überprüfbar, ob etwa Tracker eingebunden sind oder ob Profile nach undurchsichtigen Kriterien sortiert werden. Bei Vela gibt es keine Werbe-Tracker und keine KI-Algorithmen, die über Matches entscheiden – und das lässt sich im Code nachprüfen."
+        ],
+      },
+      {
+        heading: "Was Open Source nicht automatisch garantiert",
+        paragraphs: [
+          "Offener Code ist kein Gütesiegel für alles. Er macht Dinge überprüfbar, aber er prüft sie nicht von selbst. Fehler können auch in offenem Code stecken, bis sie jemand findet.",
+          "Außerdem zeigt der veröffentlichte Code, wie die Software gebaut ist. Wie ein Dienst betrieben wird, wo Daten gespeichert werden und welche Regeln gelten, steht ergänzend in der Datenschutzerklärung. Beides zusammen ergibt ein ehrliches Bild."
+        ],
+        bullets: [
+          "Open Source heißt: überprüfbar, nicht automatisch fehlerfrei.",
+          "Datenschutzerklärung und Code ergänzen sich.",
+          "Transparenz lebt davon, dass Menschen tatsächlich hinschauen und Hinweise geben."
+        ],
+      },
+      {
+        heading: "Wie du Transparenz auch ohne Programmierkenntnisse nutzt",
+        paragraphs: [
+          "Du musst den Code nicht selbst lesen, um von Open Source zu profitieren. Schon das Wissen, dass andere ihn prüfen können, verändert die Anreize für einen Anbieter.",
+          "Wenn dich ein Thema konkret interessiert, kannst du gezielt nachfragen oder in öffentlichen Diskussionen auf GitHub mitlesen. Viele Fragen wurden dort vielleicht schon gestellt und beantwortet."
+        ],
+      },
+      {
+        heading: "Fragen, die du jeder Dating-App stellen kannst",
+        paragraphs: [
+          "Ob offen oder nicht: Diese Fragen helfen dir, eine App besser einzuschätzen."
+        ],
+        bullets: [
+          "Ist der Quellcode öffentlich einsehbar?",
+          "Welche Drittanbieter-Skripte oder Tracker sind eingebunden?",
+          "Nach welchen Regeln werden Profile angezeigt?",
+          "Wie kann ich mein Konto und meine Daten löschen?",
+          "Wo erfahre ich, wie Meldungen behandelt werden?"
+        ],
+      },
+      {
+        heading: "Offenheit als Haltung",
+        paragraphs: [
+          "Am Ende ist Open Source mehr als eine Lizenzfrage. Es ist eine Haltung: Wer seinen Code zeigt, lädt zur Kritik ein und muss sich daran messen lassen.",
+          "Für bewusstes Kennenlernen passt das gut zusammen. Ehrlichkeit zwischen Menschen fällt leichter, wenn auch die Plattform selbst nichts versteckt."
+        ],
+      }
+    ],
+    takeaways: [
+      "Open Source macht den Code einer App öffentlich überprüfbar.",
+      "Vela ist unter MIT-Lizenz auf GitHub veröffentlicht, ohne Werbe-Tracker.",
+      "Offener Code ist kein Garant für Fehlerfreiheit, aber eine Einladung zur Kontrolle.",
+      "Code und Datenschutzerklärung gemeinsam geben das vollständigste Bild."
+    ],
+    relatedSeoPaths: [
+      "/open-source-dating-app",
+      "/dating-ohne-ki"
+    ],
+  },
+  {
+    slug: "ghosting-vermeiden-ehrlich-absagen",
+    title: "Ghosting vermeiden: So sagst du ehrlich und respektvoll ab",
+    description: "Warum Ghosting beide Seiten belastet und wie du mit kurzen, ehrlichen Nachrichten freundlich absagst – mit Formulierungen für jede Situation.",
+    kicker: "Ehrliche Kommunikation",
+    publishedAt: "2026-12-21",
+    readingMinutes: 4,
+    summary: "Einfach nicht mehr antworten scheint bequem. Eine ehrliche Absage kostet zwei Sätze und hinterlässt bei beiden ein besseres Gefühl.",
+    intro: [
+      "Fast alle, die online daten, haben es schon erlebt: Ein Gespräch läuft gut, vielleicht gab es sogar ein Treffen – und dann kommt einfach nichts mehr. Keine Erklärung, keine Absage, nur Stille.",
+      "Ghosting fühlt sich für die verlassene Seite oft schlimmer an als eine klare Absage. Und auch wer ghostet, trägt das unangenehme Gefühl manchmal länger mit sich herum, als ihm lieb ist. Dabei braucht eine ehrliche Absage nur ein paar Worte."
+    ],
+    sections: [
+      {
+        heading: "Warum wir überhaupt ghosten",
+        paragraphs: [
+          "Meistens steckt keine böse Absicht dahinter. Viele wollen niemanden verletzen und hoffen, dass Schweigen sanfter ist als ein Nein. Andere sind unsicher, was sie schreiben sollen, und schieben die Nachricht so lange vor sich her, bis sie peinlich wird.",
+          "Auch die Masse an parallelen Chats spielt eine Rolle. Wer gleichzeitig mit vielen Menschen schreibt, verliert leichter den Überblick – und Einzelne fallen einfach durch. Slow Dating mit weniger, dafür bewussteren Gesprächen macht ehrliche Absagen deutlich leichter."
+        ],
+      },
+      {
+        heading: "Was Schweigen beim Gegenüber auslöst",
+        paragraphs: [
+          "Ohne Antwort bleibt die andere Person mit offenen Fragen zurück. War es etwas, das ich gesagt habe? Ist etwas passiert? Soll ich noch einmal schreiben?",
+          "Diese Ungewissheit kann tagelang beschäftigen. Eine klare, freundliche Absage beendet sie in einem Moment. Sie ist nicht hart, sondern respektvoll."
+        ],
+      },
+      {
+        heading: "Die Grundregeln einer guten Absage",
+        paragraphs: [
+          "Eine Absage muss weder lang noch perfekt sein. Sie sollte vor allem ehrlich, freundlich und eindeutig sein."
+        ],
+        bullets: [
+          "Kurz halten: Zwei bis drei Sätze genügen.",
+          "Bei dir bleiben: „Ich merke …“ statt „Du bist …“.",
+          "Eindeutig sein: Keine vagen Hoffnungen wecken, wenn du kein Interesse hast.",
+          "Danke sagen: Für das Gespräch oder das Treffen.",
+          "Keine Rechtfertigungsschleife: Du musst nicht jedes Detail begründen."
+        ],
+      },
+      {
+        heading: "Formulierungen für typische Situationen",
+        paragraphs: [
+          "Nach ein paar Nachrichten: „Danke für das nette Gespräch. Ich merke aber, dass es für mich nicht ganz passt, und wollte dir das ehrlich sagen. Alles Gute dir!“",
+          "Nach einem ersten Treffen: „Ich fand den Nachmittag angenehm, habe aber nicht das Gefühl, dass sich mehr daraus entwickelt. Danke für deine Zeit und viel Glück bei der Suche.“",
+          "Wenn sich deine Lebenssituation geändert hat: „Bei mir hat sich gerade einiges verändert, und ich möchte mich momentan nicht weiter kennenlernen. Das hat nichts mit dir zu tun.“"
+        ],
+      },
+      {
+        heading: "Wenn du eine Absage bekommst",
+        paragraphs: [
+          "Eine ehrliche Absage zu bekommen, tut kurz weh. Aber sie ist ein Zeichen von Respekt. Eine knappe Antwort wie „Danke für deine Ehrlichkeit, dir auch alles Gute“ reicht, um das Gespräch fair zu beenden.",
+          "Diskutieren oder Überreden lohnt sich fast nie. Gefühle lassen sich nicht verhandeln, und wer respektvoll gehen darf, behält beide Seiten in guter Erinnerung."
+        ],
+      },
+      {
+        heading: "Wann Schweigen in Ordnung ist",
+        paragraphs: [
+          "Es gibt eine wichtige Ausnahme: Wenn sich jemand übergriffig, beleidigend oder bedrohlich verhält, schuldest du keine Erklärung. Dann darfst du das Gespräch sofort beenden, die Person blockieren und das Profil melden.",
+          "Ehrliche Kommunikation ist eine Haltung gegenüber Menschen, die sich ebenfalls respektvoll verhalten – keine Pflicht gegenüber jedem."
+        ],
+      }
+    ],
+    takeaways: [
+      "Ghosting hinterlässt Ungewissheit, eine Absage schafft Klarheit.",
+      "Gute Absagen sind kurz, ehrlich, freundlich und eindeutig.",
+      "Wer weniger parallele Chats führt, sagt leichter ehrlich ab.",
+      "Bei übergriffigem Verhalten darfst du ohne Erklärung blockieren und melden."
+    ],
+    relatedSeoPaths: [
+      "/dating-ohne-ki",
+      "/slow-dating-salzburg"
+    ],
+  },
+  {
+    slug: "winter-dates-salzburg-ideen",
+    title: "Winter-Dates in Salzburg: Ideen für bewusste Treffen in der kalten Jahreszeit",
+    description: "Ruhige Date-Ideen für den Winter in Salzburg und Österreich: Spaziergänge, Aussichtspunkte und Tipps, wie Treffen bei Kälte entspannt bleiben.",
+    kicker: "Dating in Salzburg",
+    publishedAt: "2026-12-21",
+    readingMinutes: 5,
+    summary: "Kalte Tage sind kein Grund, Treffen aufzuschieben. Mit etwas Planung werden Winter-Dates in Salzburg ruhig, gemütlich und persönlich.",
+    intro: [
+      "Im Winter ziehen sich viele zurück. Es wird früh dunkel, draußen ist es kalt, und die Couch wirkt verlockender als jedes Treffen. Gleichzeitig ist die stille Jahreszeit eine gute Zeit, um Menschen bewusst kennenzulernen.",
+      "Salzburg hat dafür viel zu bieten, ohne dass man aufwendige Programme planen muss. Hier sind Ideen und praktische Tipps für Winter-Dates, die sich leicht anfühlen – in Salzburg und überall sonst in Österreich und im DACH-Raum."
+    ],
+    sections: [
+      {
+        heading: "Warum Winter-Dates gut zu Slow Dating passen",
+        paragraphs: [
+          "Im Winter ist der Alltag ruhiger. Weniger Termine, weniger Ablenkung, mehr Zeit für Gespräche. Das passt zu einem bewussten Kennenlernen, bei dem nicht die Menge an Treffen zählt, sondern ihre Qualität.",
+          "Außerdem bringt Kälte Menschen ganz natürlich zusammen: Man sucht gemeinsam einen warmen Ort, teilt einen Tee und hat sofort ein erstes Gesprächsthema."
+        ],
+      },
+      {
+        heading: "Spaziergänge mit Aussicht",
+        paragraphs: [
+          "Ein Spaziergang ist das klassische erste Treffen – auch im Winter. Wichtig ist nur, ihn kürzer zu planen und warm genug angezogen zu sein.",
+          "Am Salzach-Ufer lässt es sich gut nebeneinander gehen und reden, ohne dass Stille unangenehm wird. Wer etwas Aussicht mag, kann auf den Kapuzinerberg spazieren und von oben auf die verschneite Altstadt schauen. Der Mirabellgarten ist auch im Winter ein bekannter, gut erreichbarer Treffpunkt."
+        ],
+        bullets: [
+          "Bei Schnee und Eis auf rutschfeste Schuhe achten.",
+          "Lieber bei Tageslicht starten, weil es früh dunkel wird.",
+          "Einen warmen Ort für danach im Kopf haben.",
+          "Wege wählen, die belebt und gut beleuchtet sind."
+        ],
+      },
+      {
+        heading: "Drinnen statt draußen",
+        paragraphs: [
+          "Wenn es zu kalt ist, sind gemütliche Orte drinnen die bessere Wahl. Ein ruhiges Kaffeehaus hat in Österreich Tradition und eignet sich perfekt für lange Gespräche.",
+          "Auch Museen oder Ausstellungen funktionieren gut für ein zweites Treffen. Man hat einen gemeinsamen Gesprächsanlass, kann sich aber trotzdem unterhalten. Schau am besten vorher auf den offiziellen Seiten nach, was gerade geöffnet ist."
+        ],
+      },
+      {
+        heading: "Winterliche Stimmung bewusst erleben",
+        paragraphs: [
+          "In der Adventzeit und rund um die Feiertage gibt es in vielen österreichischen Städten Märkte und festliche Beleuchtung. Für ein erstes Date können sie allerdings sehr voll und laut sein.",
+          "Wenn du so etwas gemeinsam erleben möchtest, wähle lieber eine ruhigere Tageszeit oder spaziere nur kurz durch, bevor ihr euch für ein Gespräch an einen stilleren Ort setzt."
+        ],
+      },
+      {
+        heading: "Praktische Tipps für Treffen bei Kälte",
+        paragraphs: [
+          "Ein paar Kleinigkeiten machen den Unterschied, damit ein Winter-Date nicht an kalten Füßen scheitert."
+        ],
+        bullets: [
+          "Vorher klar absprechen, ob ihr draußen oder drinnen startet.",
+          "Einen flexiblen Plan B haben, falls das Wetter umschlägt.",
+          "Öffentliche Verkehrsmittel und Rückweg im Blick behalten.",
+          "Nicht zu spät am Abend starten, wenn ihr euch noch nicht kennt.",
+          "Ehrlich sagen, wenn dir kalt ist – das ist kein Stimmungskiller."
+        ],
+      },
+      {
+        heading: "Auch außerhalb von Salzburg",
+        paragraphs: [
+          "Die Ideen lassen sich leicht übertragen. Ob in Wien, Graz, Innsbruck, München oder Zürich: Ein Spaziergang an einem bekannten Fluss oder Park, danach ein warmes Getränk an einem ruhigen Ort – mehr braucht ein gutes erstes Treffen selten.",
+          "Entscheidend ist nicht die perfekte Kulisse, sondern dass ihr beide entspannt seid und euch zuhören könnt."
+        ],
+      }
+    ],
+    takeaways: [
+      "Der Winter ist eine ruhige, gute Zeit für bewusstes Kennenlernen.",
+      "Salzach-Ufer, Kapuzinerberg und Mirabellgarten eignen sich für kurze Spaziergänge.",
+      "Kaffeehäuser sind eine gemütliche Alternative bei Kälte.",
+      "Plan B, warme Kleidung und Tageslicht machen Winter-Dates entspannter."
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/dating-ohne-ki"
+    ],
+  },
 ];
 
 const MONTHS_DE = [

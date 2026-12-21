@@ -14,8 +14,8 @@ import {
 import { OG_IMAGE, SEO_PAGES, SITEMAP_PATHS, SITE_URL, buildSitemap, seoHead } from "./growth.ts";
 
 describe("blog posts data integrity", () => {
-  it("has 5 unique, valid slugs and non-empty metadata and sections", () => {
-    assert.equal(BLOG_POSTS.length, 5);
+  it("has 10 unique, valid slugs and non-empty metadata and sections", () => {
+    assert.equal(BLOG_POSTS.length, 10);
     const slugs = new Set<string>();
     const validSeoPaths = new Set(SEO_PAGES.map((p) => p.path));
 
