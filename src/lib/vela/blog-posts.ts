@@ -707,6 +707,334 @@ export const BLOG_POSTS: BlogPost[] = [
       "/dating-ohne-ki"
     ],
   },
+  {
+    slug: "dating-profil-ehrlich-schreiben",
+    title: "Ein ehrliches Dating-Profil schreiben: Warum echte Sätze mehr wirken als Perfektion",
+    description: "Wie du ein Dating-Profil schreibst, das ohne Floskeln neugierig macht und echte Gespräche anstößt – besonders, wenn Worte vor Fotos zählen.",
+    kicker: "Profil & Ausdruck",
+    publishedAt: "2026-12-22",
+    readingMinutes: 4,
+    summary: "Viele Profile klingen austauschbar, weil sie allen gefallen wollen. Mit ein paar konkreten Details aus deinem Alltag machst du es leicht, mit dir ins Gespräch zu kommen.",
+    intro: [
+      "Reisen, gutes Essen, mit Freunden lachen: Diese drei Sätze stehen in tausenden Dating-Profilen – und verraten fast nichts über den Menschen dahinter. Wer so ein Profil liest, weiß nicht, woran ein echtes Gespräch anknüpfen soll.",
+      "Ein gutes Profil muss nicht originell im Sinne einer Werbekampagne sein. Es reicht, wenn es nach dir klingt. Gerade bei Konzepten wie Vela, bei denen Profilfotos anfangs hinter einem Schleier bleiben, sind deine Worte der erste Eindruck – und gleichzeitig die beste Einladung für eine ehrliche Nachricht.",
+    ],
+    sections: [
+      {
+        heading: "Warum austauschbare Sätze Gespräche erschweren",
+        paragraphs: [
+          "Floskeln entstehen oft aus Vorsicht. Niemand möchte zu viel von sich preisgeben oder jemanden sofort abschrecken. Das Ergebnis ist jedoch ein Text, der so glatt ist, dass niemand daran hängen bleibt.",
+          "Stell dir vor, jemand möchte dir schreiben und sucht nach einem kleinen Anker. Wenn dort nur allgemeine Interessen stehen, bleibt dem Gegenüber kaum etwas anderes übrig als ein höfliches Hallo. Konkrete Sätze nehmen diesen Druck sofort aus dem Chat.",
+        ],
+      },
+      {
+        heading: "Konkrete Details statt großer Schlagworte",
+        paragraphs: [
+          "Du musst keine Lebensgeschichte erzählen. Zwei oder drei kleine Beobachtungen aus deinem Alltag sagen oft mehr als eine lange Liste an Hobbys. Je greifbarer ein Bild ist, desto leichter entsteht daraus eine Frage.",
+        ],
+        bullets: [
+          "Statt 'Ich mag Musik': 'Ich höre beim Kochen am liebsten alte Indie-Alben und verliere mich dabei regelmäßig in der Zeit.'",
+          "Statt 'Ich gehe gerne raus': 'Sonntagmorgens bin ich meistens am liebsten früh am Berg oder mit einem Kaffee am Fluss unterwegs.'",
+          "Statt 'Ich suche etwas Echtes': 'Mir sind ruhige Gespräche lieber als wochenlanges Hin- und Herschreiben ohne Treffen.'",
+        ],
+      },
+      {
+        heading: "Was du über deine Wünsche schreiben darfst",
+        paragraphs: [
+          "Viele zögern, im Profil klar zu sagen, wie sie sich das Kennenlernen wünschen. Dabei spart ein ruhiger, freundlicher Hinweis beiden Seiten viel Missverständnis.",
+          "Du kannst offen schreiben, ob du lieber langsam schreibst, dir Zeit vor einem ersten Treffen lässt oder Wert auf respektvolle Kommunikation legst. Das wirkt nicht streng, sondern erwachsen und klar.",
+        ],
+      },
+      {
+        heading: "Wovon du im Profil besser Abstand hältst",
+        paragraphs: [
+          "Negativlisten wie 'Bitte kein Drama' oder 'Wenn du X machst, wisch weiter' erzeugen sofort eine angespannte Stimmung – auch bei Menschen, die gar nicht gemeint sind. Formuliere lieber, was dir guttut, statt aufzuzählen, was dich nervt.",
+          "Achte außerdem auf deine Privatsphäre: Voller Nachname, genauer Arbeitsplatz, Wohnadresse oder tägliche Routinen gehören nicht in ein öffentliches Profil. Persönliches kannst du immer noch teilen, wenn Vertrauen gewachsen ist.",
+        ],
+      },
+      {
+        heading: "Ein schneller Check vor dem Speichern",
+        paragraphs: [
+          "Lies deinen Text einmal laut für dich selbst. Klingt er so, wie du auch bei einem ruhigen Kaffee sprechen würdest? Und gäbe es mindestens zwei Stellen, zu denen dir selbst sofort eine ehrliche Frage einfallen würde?",
+          "Wenn ja, ist dein Profil bereit. Du kannst es jederzeit anpassen, wenn sich deine Stimmung oder deine Interessen verändern – ein Profil ist kein Vertrag, sondern ein Gesprächsanfang.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Konkrete Alltagsdetails machen es deutlich leichter, ein Gespräch zu beginnen.",
+      "Ein ehrliches Profil will nicht allen gefallen, sondern den richtigen Menschen Anknüpfungspunkte geben.",
+      "Formuliere freundlich, was du dir wünschst, statt lange Negativlisten zu schreiben.",
+      "Schütze sensible Daten wie Nachname, Adresse oder genauen Arbeitsplatz im Profiltext.",
+    ],
+    relatedSeoPaths: [
+      "/dating-ohne-ki",
+      "/slow-dating-salzburg",
+    ],
+  },
+  {
+    slug: "dating-burnout-erkennen-und-pause-machen",
+    title: "Dating-Burnout erkennen: Wann eine bewusste Pause beim Kennenlernen hilft",
+    description: "Wenn Chats sich wie Pflichtaufgaben anfühlen, ist oft Dating-Burnout im Spiel. Woran du ihn erkennst und wie eine Pause dir wieder Ruhe bringt.",
+    kicker: "Achtsames Dating",
+    publishedAt: "2026-12-22",
+    readingMinutes: 4,
+    summary: "Ständiges Vergleichen, offene Chats und hohe Erwartungen rauben irgendwann die Freude am Kennenlernen. Eine bewusste Pause ist kein Rückschritt, sondern Selbstschutz.",
+    intro: [
+      "Manchmal öffnest du eine Dating-App nicht mehr aus Neugier, sondern aus reiner Gewohnheit. Jede neue Nachricht fühlt sich eher nach einer weiteren Aufgabe auf der To-do-Liste an als nach einem schönen Moment.",
+      "Dieses Gefühl hat einen Namen: Dating-Burnout. Es entsteht selten durch eine einzelne Enttäuschung, sondern durch die dauerhafte Überforderung aus vielen parallelen Eindrücken, kurzen Gesprächen und dem leisen Druck, ständig verfügbar zu sein.",
+    ],
+    sections: [
+      {
+        heading: "Woran du merkst, dass es gerade zu viel wird",
+        paragraphs: [
+          "Dating-Müdigkeit schleicht sich oft langsam ein. Anfangs denkst du vielleicht noch, du hättest einfach eine anstrengende Woche. Wenn sich bestimmte Muster wiederholen, lohnt sich ein ehrlicher Blick auf dein Energielevel.",
+        ],
+        bullets: [
+          "Du liest Profile nur noch im Schnelldurchlauf und suchst automatisch nach Gründen dagegen.",
+          "Antworten im Chat kosten dich deutlich mehr Kraft als früher.",
+          "Nach dem Schließen der App fühlst du dich eher leer oder gereizt als entspannt.",
+          "Du vereinbarst Treffen aus Pflichtgefühl, obwohl du eigentlich lieber allein wärst.",
+        ],
+      },
+      {
+        heading: "Warum ständige Auswahl erschöpft",
+        paragraphs: [
+          "Unser Kopf ist nicht dafür gemacht, am Abend dutzende fremde Menschen in Sekunden zu bewerten. Jede kleine Entscheidung verbraucht Aufmerksamkeit – und wenn fünf Gespräche gleichzeitig laufen, bleibt für keines davon echte Wärme übrig.",
+          "Dazu kommt der Vergleich mit einem idealisierten Bild: Wenn man das Gefühl hat, ständig performen oder besonders witzig sein zu müssen, wird aus Kennenlernen schnell Arbeit.",
+          "Viele merken erst in der Rückschau, wie viel unbemerkte Anspannung im Hintergrund mitlief: das kurze Prüfen des Bildschirms vor dem Einschlafen, das Grübeln über ausbleibende Antworten oder das Gefühl, etwas zu verpassen, wenn man einen Tag nicht online ist.",
+        ],
+      },
+      {
+        heading: "Wie eine gute Pause wirklich erholt",
+        paragraphs: [
+          "Eine Pause funktioniert am besten, wenn du sie bewusst triffst und nicht halbherzig nebenbei weiter schaust. Schließe offene Gespräche kurz und freundlich ab, damit nichts im Hinterkopf drückt.",
+          "Ein einfacher Satz reicht völlig: 'Ich merke gerade, dass ich eine kleine Dating-Pause brauche und mich ein paar Wochen zurückziehe. Alles Gute dir!' Das ist fair für dein Gegenüber und befreiend für dich.",
+        ],
+      },
+      {
+        heading: "Anders zurückkommen statt im alten Tempo",
+        paragraphs: [
+          "Wenn irgendwann wieder echte Neugier da ist, musst du nicht zu alten Gewohnheiten zurückkehren. Überlege dir vorher feste, ruhige Regeln: zum Beispiel nur ein oder zwei Gespräche gleichzeitig und feste Zeiten ohne Benachrichtigungen.",
+          "Slow Dating setzt genau hier an. Wer Tempo herausnimmt, schützt die eigene Energie – und begegnet anderen Menschen wieder mit offenem Kopf statt aus Erschöpfung.",
+        ],
+      },
+      {
+        heading: "Kleine Rituale für den Alltag ohne App-Druck",
+        paragraphs: [
+          "In der Pause hilft es, die gewonnene Zeit bewusst anders zu füllen: ein langer Spaziergang ohne Handy, ein Abend mit guten Freunden oder ein Hobby, bei dem niemand auf eine Antwort wartet. So merkst du schnell, dass dein Wohlbefinden nicht von neuen Nachrichten abhängt.",
+          "Auch wenn du später zurückkehrst, kannst du dieses ruhige Gefühl mitnehmen. Ein einziges ehrliches Gespräch pro Woche bringt mehr Freude als zehn halbe Chats an einem Abend.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Dating-Burnout zeigt sich oft durch Gereiztheit, Zynismus und das Gefühl von Pflicht statt Neugier.",
+      "Eine bewusste Pause ist ein gesunder Schritt und kein Scheitern.",
+      "Verabschiede dich kurz und ehrlich aus laufenden Chats, bevor du pausierst.",
+      "Beim Wiedereinstieg helfen weniger parallele Kontakte und ein ruhigeres Tempo.",
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/dating-ohne-ki",
+    ],
+  },
+  {
+    slug: "grenzen-setzen-beim-online-dating",
+    title: "Grenzen setzen beim Online-Dating: Klar bleiben ohne dich zu rechtfertigen",
+    description: "Wie du beim Online-Dating dein eigenes Tempo, deine Privatsphäre und deine Grenzen ruhig und klar kommunizierst – mit Beispielen für den Chat.",
+    kicker: "Kommunikation",
+    publishedAt: "2026-12-22",
+    readingMinutes: 5,
+    summary: "Gute Gespräche entstehen dort, wo sich beide sicher fühlen. Klare Grenzen sind nicht unhöflich – sie zeigen früh, ob jemand dich wirklich respektiert.",
+    intro: [
+      "Beim Kennenlernen möchten viele anfangs unkompliziert wirken. Aus Angst, streng oder abweisend zu klingen, geben Menschen manchmal früher ihre Telefonnummer weiter, stimmen einem späten Treffen zu oder beantworten Fragen, die sich noch zu privat anfühlen.",
+      "Dabei sind persönliche Grenzen kein Hindernis für Nähe, sondern ihre Voraussetzung. Wer früh und ruhig sagt, was sich gut anfühlt und was nicht, schützt sich selbst – und erkennt sofort, wie respektvoll das Gegenüber damit umgeht.",
+    ],
+    sections: [
+      {
+        heading: "Typische Situationen, in denen Grenzen wichtig sind",
+        paragraphs: [
+          "Grenzen betreffen nicht nur große Themen, sondern vor allem kleine Alltagsentscheidungen im Chat. Schon früh tauchen Fragen auf, bei denen du ganz allein über dein Tempo bestimmen darfst.",
+        ],
+        bullets: [
+          "Wann du den Chat von der Plattform auf eine private Telefonnummer oder einen Messenger verlegst.",
+          "Wie oft du am Tag antwortest, wenn Arbeit, Studium oder Alltag deine Zeit brauchen.",
+          "Wann du bereit bist, dein Profilfoto freizugeben oder dich persönlich zu treffen.",
+          "Über welche persönlichen Themen du am Anfang noch nicht sprechen möchtest.",
+        ],
+      },
+      {
+        heading: "Klar formulieren ohne lange Entschuldigungen",
+        paragraphs: [
+          "Eine Grenze braucht keinen dreiseitigen Aufsatz zur Begründung. Je ruhiger und direkter du sprichst, desto weniger Raum bleibt für Diskussionen. Höflichkeit und Klarheit schließen sich nicht aus.",
+          "Zum Beispiel: 'Ich bleibe anfangs lieber hier im Chat, bis wir uns etwas besser kennen.' Oder: 'Unter der Woche schaue ich abends nur kurz rein, ich melde mich morgen in Ruhe.' Solche Sätze sind freundlich und eindeutig zugleich.",
+          "Du musst auch nicht sofort antworten, wenn dich eine Nachricht überrumpelt. Nimm dir ruhig eine Stunde oder bis zum nächsten Tag Zeit, um zu spüren, was du eigentlich möchtest, bevor du schreibst.",
+        ],
+      },
+      {
+        heading: "Wie ein respektvolles Gegenüber reagiert",
+        paragraphs: [
+          "Die Reaktion auf eine kleine Grenze verrät oft mehr über einen Menschen als zwanzig nette Nachrichten davor. Wer dich ernst nimmt, akzeptiert ein Nein ohne beleidigte Rückfragen, ohne Druck und ohne Schuldgefühle zu erzeugen.",
+          "Wenn jemand hingegen drängt, deine Grenze kleinredet oder patzig reagiert, ist das ein deutliches Warnsignal. Du schuldest niemandem eine zweite Erklärung dafür, dass du dich wohlfühlen möchtest.",
+        ],
+      },
+      {
+        heading: "Sichere Werkzeuge nutzen, wenn es nötig ist",
+        paragraphs: [
+          "Manchmal reicht ein freundliches Gespräch nicht aus. Wenn eine Person Grenzen wiederholt überschreitet oder unangemessen schreibt, darfst du ein Gespräch jederzeit beenden, die Person blockieren oder ein Problem melden.",
+          "Vertrau dabei auf dein eigenes Gefühl. Du musst keinen handfesten Regelbruch abwarten, um einen Kontakt zu beenden, der sich für dich nicht gut anfühlt.",
+        ],
+      },
+      {
+        heading: "Grenzen dürfen sich mit der Zeit verändern",
+        paragraphs: [
+          "Eine Grenze, die am ersten Tag gilt, muss nicht für immer unverändert bleiben – genauso darfst du ein Tempo wieder verlangsamen, wenn dir etwas zu schnell geht. Kennenlernen ist kein gerader Weg, sondern ein laufendes Gespräch.",
+          "Wenn du offen sagst, dass du für den nächsten Schritt noch ein paar Tage brauchst, schaffst du Klarheit statt Unsicherheit. Menschen, die wirklich an dir interessiert sind, schätzen diese Ehrlichkeit.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Du bestimmst selbst über dein Schreibtempo, deine Kontaktdaten und den Zeitpunkt eines Treffens.",
+      "Kurze, freundliche Ich-Sätze sind wirksamer als lange Rechtfertigungen.",
+      "Die Reaktion auf eine kleine Grenze zeigt sehr früh, wie respektvoll jemand ist.",
+      "Bei Druck oder wiederholtem Überschreiten darfst du Gespräche sofort beenden und Blockierfunktionen nutzen.",
+    ],
+    relatedSeoPaths: [
+      "/dating-ohne-ki",
+      "/open-source-dating-app",
+    ],
+  },
+  {
+    slug: "warum-dating-apps-ohne-tracking-besser-sind",
+    title: "Dating-Apps ohne Tracking: Warum deine Suche nach Nähe kein Werbeprofil sein sollte",
+    description: "Was Tracker in vielen Dating-Apps im Hintergrund sammeln und warum ein sparsamer, transparenter Umgang mit Daten entspannteres Kennenlernen ermöglicht.",
+    kicker: "Privatsphäre",
+    publishedAt: "2026-12-22",
+    readingMinutes: 4,
+    summary: "Kaum ein digitaler Raum ist so privat wie die Suche nach einem passenden Menschen. Warum Werbe-Tracker dort nichts verloren haben und woran du datensparsame Angebote erkennst.",
+    intro: [
+      "Auf kaum einer anderen Plattform teilen Menschen so persönliche Dinge wie beim Dating: wen sie suchen, wann sie abends wach sind, welche Interessen ihnen wichtig sind und in welcher Region sie sich aufhalten. Trotzdem binden viele große Apps im Hintergrund zahlreiche Analyse- und Werbedienste ein.",
+      "Datensparsamkeit ist dabei kein abstraktes Technik-Thema. Sie entscheidet darüber, ob eine Plattform in erster Linie für dich gebaut ist – oder für ein Geschäftsmodell, das deine Aufmerksamkeit und dein Verhalten vermarktet.",
+    ],
+    sections: [
+      {
+        heading: "Was im Hintergrund oft mitläuft",
+        paragraphs: [
+          "Viele kommerzielle Apps nutzen externe Software-Bausteine für Werbung, Reichweitenmessung oder Nutzungsprofile. Dabei werden oft Geräteinformationen, Nutzungszeiten, Klickmuster und grobe Standortdaten mit Drittanbietern geteilt.",
+          "Selbst wenn keine Chat-Inhalte weitergegeben werden, entsteht aus diesen Metadaten ein erstaunlich genaues Bild deiner Gewohnheiten. Für die eigentliche Funktion – zwei Menschen miteinander ins Gespräch zu bringen – ist das überhaupt nicht nötig.",
+          "Auf dem Smartphone fällt dieses Mitlesen im Alltag kaum auf, weil alles unsichtbar im Hintergrund läuft. Erst wenn man einen Blick in die Datenschutzerklärung oder die Netzwerkanfragen wirft, wird sichtbar, wie viele fremde Stellen beteiligt sind.",
+        ],
+      },
+      {
+        heading: "Warum weniger Datensammlung auch das Produkt verändert",
+        paragraphs: [
+          "Plattformen ohne Werbe-Tracking müssen dich nicht mit psychologischen Tricks so lange wie möglich im Feed halten. Es gibt keinen Anreiz, künstliche Ungeduld zu erzeugen oder deine Aufmerksamkeit in Reichweite zu verwandeln.",
+          "Stattdessen rückt wieder der einfache Zweck in den Mittelpunkt: Du gehst hinein, liest in Ruhe, schreibst mit jemandem und legst das Handy danach entspannt wieder weg.",
+        ],
+      },
+      {
+        heading: "Woran du ein datensparsames Dating-Angebot erkennst",
+        paragraphs: [
+          "Keine Plattform kann absolute Sicherheit versprechen, aber gute Angebote machen ihre Arbeitsweise nachvollziehbar. Ein paar einfache Prüfpunkte helfen dir bei der Einschätzung.",
+        ],
+        bullets: [
+          "Eine verständliche Datenschutzerklärung ohne endlos lange Listen externer Werbepartner.",
+          "Keine versteckten Drittanbieter-Tracker oder Werbenetzwerke im Hintergrund.",
+          "Nur die Daten werden abgefragt, die für Profil und Gespräch wirklich gebraucht werden.",
+          "Offener Quellcode wie bei Vela macht zusätzlich überprüfbar, welche Skripte tatsächlich geladen werden.",
+        ],
+      },
+      {
+        heading: "Was du selbst zu deiner Privatsphäre beitragen kannst",
+        paragraphs: [
+          "Auch auf einer ruhigen, trackerfreien Web-App lohnt sich ein bewusster Umgang mit eigenen Angaben. Teile persönliche Kontaktdaten erst dann, wenn ihr euch wirklich sympathisch seid, und nutze ein eigenes, starkes Passwort.",
+          "Wenn Technik und eigenes Verhalten zusammenspielen, bleibt Online-Dating das, was es sein sollte: ein privater Raum für echte Gespräche, nicht für Datenhandel.",
+        ],
+      },
+      {
+        heading: "Warum Offenheit besser wirkt als große Versprechen",
+        paragraphs: [
+          "Im Internet liest man viele wohlklingende Sätze über Sicherheit und Privatsphäre. Wirklich hilfreich sind jedoch nüchterne, prüfbare Fakten: welche Daten gespeichert werden, wie lange sie bleiben und ob externe Dienste mitlesen.",
+          "Genau deshalb setzt Vela auf eine schlichte Web-App ohne Werbe-Tracker und auf offenen Quellcode. Niemand muss blind vertrauen, wenn Aufbau und Regeln transparent nachvollziehbar bleiben.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Dating-Daten sind besonders sensibel und gehören nicht in Werbe- oder Tracking-Profile.",
+      "Ohne Werbe-Tracker fällt der Druck weg, Nutzerinnen und Nutzer künstlich lange in der App zu halten.",
+      "Verständliche Datenschutzhinweise und offener Quellcode schaffen echte Nachvollziehbarkeit.",
+      "Datensparsame Technik und vorsichtiger Umgang mit privaten Details ergänzen sich am besten.",
+    ],
+    relatedSeoPaths: [
+      "/open-source-dating-app",
+      "/dating-ohne-ki",
+    ],
+  },
+  {
+    slug: "slow-dating-wien-graz-innsbruck",
+    title: "Slow Dating in Wien, Graz und Innsbruck: Ruhige Orte für echte Gespräche in Österreich",
+    description: "Ideen für entspannte, öffentliche erste Dates in Wien, Graz und Innsbruck – von ruhigen Spaziergängen bis zum klassischen Kaffeehaus ohne Druck.",
+    kicker: "Österreich & DACH",
+    publishedAt: "2026-12-22",
+    readingMinutes: 5,
+    summary: "Für ein gutes erstes Treffen braucht es keine laute Bar und kein teures Programm. Wie du in Wien, Graz, Innsbruck und anderen Städten Österreichs ruhige Orte findest.",
+    intro: [
+      "Nach guten Gesprächen im Chat stellt sich fast immer dieselbe Frage: Wo treffen wir uns, damit es sich natürlich anfühlt? Zu laute Lokale machen das Zuhören schwer, während ein langes Abendessen manchmal unnötig viel Erwartungsdruck aufbaut.",
+      "Österreichs Städte haben dafür eine wunderbare Stärke: kurze Wege, viel öffentliche Grünfläche und eine lebendige Kaffeehauskultur. Ob in Wien, Graz, Innsbruck oder einer kleineren Stadt – die besten Orte für Slow Dating sind fast immer einfach, gut erreichbar und öffentlich.",
+    ],
+    sections: [
+      {
+        heading: "Wien: Weitläufige Parks und zeitlose Kaffeehäuser",
+        paragraphs: [
+          "In Wien lohnt es sich, die trubeligsten Einkaufsstraßen kurz hinter sich zu lassen. Ein Spaziergang im Augarten, im Türkenschanzpark oder entlang ruhiger Abschnitte des Donaukanals gibt genug Raum, um nebeneinander zu gehen und entspannt zu reden.",
+          "Wenn das Wetter nicht mitspielt, bieten kleinere Kaffeehäuser abseits der Haupttouristenrouten eine ruhige Atmosphäre. Dort kann man problemlos eine Stunde bei einer Melange oder einem Tee sitzen, ohne dass ständig jemand drängt.",
+          "Wer es besonders unkompliziert mag, trifft sich rund um den Nachmittag statt spät am Abend. Bei Tageslicht wirken viele Ecken entspannter, und beide Seiten können danach problemlos ihren eigenen Abend planen.",
+        ],
+      },
+      {
+        heading: "Graz: Murufer, Stadtpark und entspannte Innenhöfe",
+        paragraphs: [
+          "Graz wirkt durch seine kompakte Innenstadt fast automatisch entschleunigt. Eine kleine Runde entlang der Mur oder durch den Stadtpark lässt sich wunderbar mit einem kurzen Stopp in einem Café rund um das Lendviertel oder die Altstadt verbinden.",
+          "Wer Lust auf etwas mehr Bewegung hat, kann den Spaziergang Richtung Schlossberg-Wege ausdehnen – allerdings lieber gemütlich und nur, wenn beide passende Schuhe und Lust darauf haben.",
+        ],
+      },
+      {
+        heading: "Innsbruck: Inn-Promenade und ruhige Ecken mit Bergblick",
+        paragraphs: [
+          "In Innsbruck liegt die passende Kulisse buchstäblich vor der Haustür. Ein Spaziergang entlang der Inn-Promenade oder durch den Hofgarten ist zentral, gut belebt und trotzdem angenehm ruhig.",
+          "Danach bietet sich ein warmes Getränk in einem kleineren Café in St. Nikolaus oder nahe der Innenstadt an. Gerade nachmittags bei Tageslicht entsteht so eine offene, unkomplizierte Stimmung.",
+        ],
+      },
+      {
+        heading: "Grundregeln, die in jeder österreichischen Stadt funktionieren",
+        paragraphs: [
+          "Auch außerhalb der großen Städte gilt dasselbe Prinzip: Ein gutes erstes Treffen lässt beiden Seiten Bewegungsfreiheit und einen einfachen Ausstieg, falls die Chemie doch nicht passt.",
+        ],
+        bullets: [
+          "Treffpunkt gut mit Öffis erreichbar wählen, damit niemand kompliziert anreisen muss.",
+          "Am Anfang rund 60 bis 90 Minuten einplanen – verlängern kann man immer noch.",
+          "Öffentliche, belebte Orte bei Tageslicht oder am frühen Abend bevorzugen.",
+          "Vorab kurz klären, ob ihr lieber spazieren geht oder euch direkt hinsetzt.",
+        ],
+      },
+      {
+        heading: "Wenn das Wetter in Österreich spontan umschlägt",
+        paragraphs: [
+          "Gerade zwischen Herbst und Frühling kann aus Sonne in wenigen Minuten Wind, Regen oder Schnee werden. Wer bei der Planung gleich ein ruhiges Café oder eine gemütliche Bäckerei in Gehweite im Hinterkopf hat, bleibt völlig gelassen.",
+          "So entsteht kein unangenehmer Bruch im Gespräch, und ihr müsst nicht erst minutenlang auf dem Handy nach einer Alternative suchen. Kleine Vorbereitung schafft genau die Ruhe, die Slow Dating ausmacht.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Öffentliche Parks, Flussufer und ruhige Kaffeehäuser nehmen den Druck aus dem ersten Treffen.",
+      "Wien, Graz und Innsbruck bieten viele entspannte Orte mit guter Öffi-Anbindung.",
+      "Ein klares Zeitfenster von ein bis eineinhalb Stunden macht den Einstieg leichter.",
+      "Wichtiger als die spektakuläre Location ist ein Ort, an dem ihr euch in Ruhe zuhören könnt.",
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/open-source-dating-app",
+    ],
+  },
 ];
 
 const MONTHS_DE = [
