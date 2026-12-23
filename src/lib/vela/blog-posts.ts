@@ -1035,6 +1035,304 @@ export const BLOG_POSTS: BlogPost[] = [
       "/open-source-dating-app",
     ],
   },
+  {
+    slug: "gespraeche-im-chat-vertiefen-statt-smalltalk",
+    title: "Vom Smalltalk zum echten Gespräch: Wie Chats beim Kennenlernen lebendig bleiben",
+    description: "Warum viele Dating-Chats nach drei Nachrichten einschlafen und wie du mit Neugier, offenen Fragen und eigenem Tempo echte Gespräche führst.",
+    kicker: "Gespräche",
+    publishedAt: "2026-12-23",
+    readingMinutes: 4,
+    summary: "Nach dem ersten Hallo verfliegt die Spannung oft überraschend schnell. Mit ein paar einfachen Gewohnheiten wird aus höflichem Frage-Antwort-Spiel ein echtes Gespräch.",
+    intro: [
+      "Viele Kennenlern-Chats starten freundlich – und bleiben trotzdem nach wenigen Sätzen stecken. 'Wie war dein Tag?', 'Gut, und deiner?', 'Auch gut, viel zu tun.' Niemand meint es böse, aber beide Seiten spüren rasch, dass sich das Gespräch im Kreis dreht.",
+      "Der Grund ist selten fehlende Sympathie. Häufig behandeln wir den Chat wie ein kurzes Bewerbungsgespräch mit Standardfragen statt wie eine entspannte Unterhaltung. Dabei reichen kleine Veränderungen, damit Neugier und Persönlichkeit spürbar werden.",
+    ],
+    sections: [
+      {
+        heading: "Warum Standardfragen Gespräche austrocknen",
+        paragraphs: [
+          "Fragen nach Beruf, Wetter oder dem groben Ablauf der Woche lassen sich im Halbschlaf beantworten. Sie verlangen kaum eigene Gedanken und geben dem Gegenüber wenig Material, an das es anknüpfen kann.",
+          "Wenn beide nur noch höflich abfragen, was im Kalender steht, entsteht eine Art Pflichtprogramm. Man antwortet, weil man nicht unhöflich sein möchte – nicht, weil man wirklich gespannt auf die nächste Nachricht ist.",
+          "Sobald du merkst, dass ein Chat zu knapp wird, lohnt sich ein bewusster Themenwechsel hin zu etwas Konkretem aus dem Alltag oder aus dem Profil.",
+        ],
+      },
+      {
+        heading: "Mit kleinen Geschichten statt nur mit Fragen schreiben",
+        paragraphs: [
+          "Ein lebendiges Gespräch lebt von Gegenseitigkeit. Statt drei Fragen hintereinander zu stellen, teile ruhig selbst einen kurzen Gedanken, eine kleine Beobachtung oder eine ehrliche Meinung und hänge eine offene Frage daran.",
+          "Das nimmt den Druck aus dem Chat, weil dein Gegenüber nicht nur ausgefragt wird, sondern gleichzeitig etwas über deinen Humor, deine Sichtweise und deinen Tonfall erfährt.",
+        ],
+        bullets: [
+          "Statt 'Was machst du gern am Wochenende?' lieber: 'Ich habe mir am Sonntag endlich wieder Zeit für ein Buch genommen – was bringt dich nach einer langen Woche am ehesten runter?'",
+          "Auf ein Detail aus der letzten Antwort eingehen, statt sofort das nächste Thema aufzumachen.",
+          "Auch einmal kurz nachfragen, warum jemand etwas mag, statt das Stichwort nur abzunicken.",
+          "Lieber zwei durchdachte Sätze schreiben als zehn hastige Ein-Wort-Nachrichten.",
+        ],
+      },
+      {
+        heading: "Warum Text vor dem Foto das Zuhören leichter macht",
+        paragraphs: [
+          "Wenn im Vordergrund noch kein perfekt inszeniertes Bild steht, lenkt nichts vom eigentlichen Gespräch ab. Du achtest automatisch stärker darauf, wie jemand formuliert, ob Rückfragen kommen und ob ihr denselben Rhythmus findet.",
+          "Bei Vela bleiben Profilbilder genau deshalb hinter einem Foto-Schleier, bis ihr euch über echte Nachrichten besser kennt. So entscheidet nicht ein flüchtiger Blick über das Gespräch, sondern der tatsächliche Austausch.",
+        ],
+      },
+      {
+        heading: "Wissen, wann ein Gespräch reif für den nächsten Schritt ist",
+        paragraphs: [
+          "Ein guter Chat muss nicht wochenlang weiterlaufen, um zu beweisen, dass es passt. Wenn ihr mehrere Tage lang gern miteinander schreibt und die Neugier wächst, ist ein ruhiger Vorschlag für ein kurzes Treffen im Alltag oft der beste nächste Schritt.",
+          "Und wenn trotz ehrlicher Mühe kein richtiger Fluss entsteht, ist auch das eine hilfreiche Erkenntnis: Dann darfst du das Gespräch freundlich beenden, statt es aus Gewohnheit weiterzuführen.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Standardfragen führen schnell zu austauschbaren Antworten und Gesprächsmüdigkeit.",
+      "Eigene kleine Beobachtungen machen Chats persönlicher als reines Abfragen.",
+      "Wer auf konkrete Details eingeht, zeigt echtes Interesse ohne große Gesten.",
+      "Ohne visuelle Ablenkung am Anfang fällt es leichter, auf Tonfall und Chemie zu achten.",
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/dating-ohne-ki",
+    ],
+  },
+  {
+    slug: "foto-freigabe-richtiger-moment-blind-dating",
+    title: "Wann der Foto-Schleier fällt: Den richtigen Moment für die Freigabe finden",
+    description: "Wie du beim Kennenlernen mit Foto-Schleier ohne Druck entscheidest, wann der richtige Zeitpunkt für die gegenseitige Freigabe ist – und respektvoll bleibst.",
+    kicker: "Foto-Schleier",
+    publishedAt: "2026-12-23",
+    readingMinutes: 4,
+    summary: "Erst schreiben, dann sehen nimmt am Anfang viel Druck heraus. Doch irgendwann steht die Frage im Raum: Wann fühlt sich der Moment richtig an, die Fotos freizugeben?",
+    intro: [
+      "Wer sich zuerst über Worte kennenlernt, merkt oft rasch, wie angenehm ruhig der Einstieg sein kann. Niemand wird in einer halben Sekunde nach Licht, Winkel oder Hintergrund beurteilt – stattdessen zählt erst einmal das Gespräch.",
+      "Gleichzeitig macht der Moment vor der Foto-Freigabe viele Menschen ein wenig nervös. Zu früh wirkt gehetzt, zu spät erzeugt manchmal unnötige Fantasiebilder im Kopf. Mit einer gelassenen Haltung findest du den passenden Zeitpunkt ganz ohne Stress.",
+    ],
+    sections: [
+      {
+        heading: "Woran du merkst, dass der Zeitpunkt passt",
+        paragraphs: [
+          "Es gibt keine starre Regel nach einer bestimmten Anzahl von Stunden oder Tagen. Wichtiger als die Uhr ist die Qualität eures Austauschs: Habt ihr über mehr gesprochen als nur höfliche Begrüßungen?",
+          "Ein gutes Zeichen ist, wenn ihr beide merkbar gern antwortet, ähnliche Vorstellungen vom Kennenlernen habt und die Neugier auf den Menschen dahinter natürlich wächst. Dann fühlt sich die Freigabe wie ein stimmiger nächster Schritt an – nicht wie eine Prüfung.",
+        ],
+      },
+      {
+        heading: "Warum zu langes Warten Erwartungen verzerren kann",
+        paragraphs: [
+          "Manche zögern die Freigabe über Wochen hinaus, weil der Chat so harmonisch läuft. Doch je länger das Kennenlernen rein im Kopf stattfindet, desto stärker füllt die eigene Fantasie alle offenen Lücken aus.",
+          "Ein realistischer Blick nach einigen guten, inhaltlichen Gesprächen schützt beide Seiten davor, sich in ein Wunschbild zu verlieben. Das nimmt dem Moment die Schwere und hält das Kennenlernen bodenständig.",
+        ],
+      },
+      {
+        heading: "Ohne Druck ansprechen und gemeinsam entscheiden",
+        paragraphs: [
+          "Am angenehmsten ist es, die Freigabe offen und ohne Eile anzusprechen. So hat dein Gegenüber die Freiheit, ehrlich zu sagen, ob es sich schon bereit fühlt oder lieber noch ein wenig weiterschreiben möchte.",
+        ],
+        bullets: [
+          "Offen fragen statt drängen: 'Ich schreibe sehr gern mit dir – wie fühlst du dich damit, wenn wir bald unsere Fotos freigeben?'",
+          "Ein ehrliches 'Ich brauche noch ein, zwei Tage' gelassen akzeptieren.",
+          "Aktuelle, natürliche Fotos im Profil verwenden, damit zwischen Bild und echtem Treffen kein Bruch entsteht.",
+          "Den Moment nicht zu groß machen: Ein Foto ist ein weiterer Eindruck, kein Urteil über den Wert eines Menschen.",
+        ],
+      },
+      {
+        heading: "Respektvoll bleiben – egal wie es danach weitergeht",
+        paragraphs: [
+          "Wenn der Funke nach dem Freigeben weiter überspringt, ist der Weg zu einem entspannten Treffen meist nicht mehr weit. Aber auch der umgekehrte Fall gehört zum ehrlichen Kennenlernen dazu: Manchmal stimmt die Chemie im Gespräch, und trotzdem spürt man danach, dass es romantisch nicht ganz passt.",
+          "Gerade in diesem Moment zeigt sich echter Respekt. Statt wortlos zu verschwinden, genügt ein kurzer, freundlicher Satz, der sich für den schönen Austausch bedankt und klar sagt, dass es für einen selbst nicht weitergeht.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Der richtige Moment richtet sich nach der Tiefe eures Gesprächs, nicht nach einer Stoppuhr.",
+      "Einige gute, echte Gespräche sind meist besser als wochenlanges Hinauszögern.",
+      "Sprich die Freigabe locker an und respektiere es, wenn jemand noch etwas Zeit möchte.",
+      "Auch falls der Funke danach ausbleibt, verdient ein gutes Gespräch eine freundliche, ehrliche Rückmeldung.",
+    ],
+    relatedSeoPaths: [
+      "/dating-ohne-ki",
+      "/open-source-dating-app",
+    ],
+  },
+  {
+    slug: "dating-als-introvertierte-person-ohne-druck",
+    title: "Entspanntes Dating für ruhige und introvertierte Menschen: Kennenlernen im eigenen Tempo",
+    description: "Warum schnelle Swipe-Feeds ruhige Menschen oft auslaugen und wie Slow Dating, klare Pausen und entspannte Treffen deutlich besser zu deiner Energie passen.",
+    kicker: "Slow Dating",
+    publishedAt: "2026-12-23",
+    readingMinutes: 5,
+    summary: "Online-Dating wirkt oft laut, schnell und auf Selbstdarstellung ausgelegt. Dabei liegen die Stärken ruhiger Menschen genau dort, wo echte Gespräche entstehen.",
+    intro: [
+      "Wer im Alltag eher ruhig ist, gerne genau zuhört und Energie aus Zeit für sich zieht, fühlt sich in klassischen Dating-Apps oft fehl am Platz. Laute Profile, schnelle Reaktionen und das Gefühl, ständig unterhaltsam sein zu müssen, kosten enorm viel Kraft.",
+      "Dabei ist ruhige Aufmerksamkeit beim Kennenlernen kein Nachteil, sondern eine große Stärke. Wenn das Umfeld langsamer wird, können introvertierte Menschen genau das einbringen, was vielen Chats heute fehlt: echtes Interesse und Tiefe.",
+    ],
+    sections: [
+      {
+        heading: "Warum Tempo und Reizüberflutung so anstrengend sind",
+        paragraphs: [
+          "Viele Plattformen belohnen dauerhafte Präsenz: viele parallele Chats, ständige Benachrichtigungen und das Gefühl, eine Antwort innerhalb weniger Minuten schuldig zu sein. Für Menschen, die Eindrücke gern in Ruhe verarbeiten, wird daraus rasch Stress.",
+          "Dazu kommt der Druck, sich auf wenigen Zeilen möglichst witzig und extrovertiert zu verkaufen. Wer sich dabei verstellt, zieht am Ende vor allem Kontakte an, die ein ganz anderes Tempo erwarten.",
+          "Nach mehreren Abenden in so einem Tempo fühlt sich das Kennenlernen schnell wie eine zusätzliche Schicht nach der Arbeit an. Dabei geht es beim Dating nicht darum, möglichst viele Eindrücke in kurzer Zeit zu sammeln, sondern eine Person zu finden, bei der du durchatmen kannst.",
+        ],
+      },
+      {
+        heading: "So gestaltest du Kennenlernen passend zu deiner Energie",
+        paragraphs: [
+          "Du musst deine Art nicht ändern, um jemanden kennenzulernen. Entscheidend ist, dir selbst einen Rahmen zu setzen, in dem du dich wohlfühlst und nicht ausbrennst.",
+        ],
+        bullets: [
+          "Führe bewusst nur ein oder zwei Gespräche gleichzeitig, damit jede Nachricht Raum hat.",
+          "Lege feste Zeiten am Tag fest, an denen du in Ruhe liest und antwortest – und schalte dazwischen ab.",
+          "Schreibe offen in dein Profil, dass du ruhige Gespräche und ehrliche Treffen schätzt statt Dauer-Smalltalk.",
+          "Nutze Plattformen, die Text und Gespräch in den Mittelpunkt stellen statt schneller Fotobewertung.",
+        ],
+      },
+      {
+        heading: "Erste Treffen ohne laute Kulisse planen",
+        paragraphs: [
+          "Ein überfülltes Lokal mit lauter Musik macht es schwer, sich entspannt zu unterhalten – besonders beim allerersten Kennenlernen. Deutlich angenehmer sind Orte, an denen Pausen im Gespräch sich natürlich anfühlen.",
+          "Ein Spaziergang im Park, ein ruhiges Nachmittagscafé oder ein kurzer Besuch in einer kleinen Ausstellung bieten gemeinsame Eindrücke, über die man ganz nebenbei ins Gespräch kommt. Auch ein klarer zeitlicher Rahmen von etwa einer Stunde nimmt viel Anspannung heraus.",
+        ],
+      },
+      {
+        heading: "Ehrlich über das eigene Tempo sprechen",
+        paragraphs: [
+          "Wenn du nach einem langen Arbeitstag erst am nächsten Abend antwortest oder nach einem schönen Treffen einen ruhigen Tag zum Nachdenken brauchst, darfst du das schlicht aussprechen.",
+          "Ein kurzer Satz wie 'Ich freue mich über deine Nachricht und antworte dir morgen in Ruhe' schafft Vertrauen. Menschen, die wirklich zu dir passen, empfinden diese Klarheit als wohltuend statt distanziert.",
+          "Wenn du deine Pausen nicht heimlich einlegst, sondern sie ruhig erklärst, verschwindet auch das schlechte Gewissen. Ein ruhiger Rhythmus ist kein Zeichen von Desinteresse – er zeigt einfach, dass du Gespräche ernst nimmst.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Ruhiges Zuhören und Tiefe sind beim Kennenlernen echte Stärken, keine Schwächen.",
+      "Wenige parallele Chats und feste Schreibzeiten schützen deine Energie.",
+      "Spaziergänge oder ruhige Cafés am Nachmittag sind oft entspannter als laute Abendtermine.",
+      "Wer sein Tempo früh und freundlich ausspricht, findet leichter Menschen mit ähnlichem Rhythmus.",
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/dating-ohne-ki",
+    ],
+  },
+  {
+    slug: "warum-algorithmen-keine-chemie-berechnen-koennen",
+    title: "Warum Algorithmen keine echte Chemie berechnen können – und du das besser merkst",
+    description: "Kompatibilitätswerte und KI-Rankings versprechen Treffsicherheit beim Dating. Warum echte Anziehung sich nicht in Prozentzahlen messen lässt.",
+    kicker: "Ohne KI",
+    publishedAt: "2026-12-23",
+    readingMinutes: 4,
+    summary: "Viele Plattformen werben mit cleveren Berechnungen, die angeblich wissen, wer zu dir passt. Doch das, was zwischen zwei Menschen wirklich funkt, entzieht sich jeder Formel.",
+    intro: [
+      "Ein hoher Prozentwert neben einem Profil wirkt auf den ersten Blick beruhigend. Wenn eine Software nach Interessen, Klicks und Antwortzeiten ausrechnet, dass zwei Menschen zusammenpassen, klingt das nach einer Abkürzung zu weniger Enttäuschung.",
+      "In der Praxis merken die meisten jedoch rasch: Zwei identische Musikgeschmäcker und ähnliche Hobbys garantieren noch lange kein gutes Gespräch. Echte Chemie entsteht nicht in einer Datenbank, sondern im Moment zwischen zwei Menschen.",
+    ],
+    sections: [
+      {
+        heading: "Was Software messen kann – und was ihr entgeht",
+        paragraphs: [
+          "Ein Algorithmus kann Muster in Daten erkennen: welche Begriffe im Profil stehen, wie oft jemand online ist oder wie schnell auf ähnliche Profile reagiert wird. Das sind messbare Signale, aber sie beschreiben nur die Oberfläche.",
+          "Wie jemand auf einen leisen Scherz reagiert, ob zwischen euch eine angenehme Ruhe entsteht, wie warm ein Tonfall wirkt oder ob ihr im Gespräch aufeinander eingeht – all das lässt sich vorab nicht sinnvoll in Punkte übersetzen.",
+          "Selbst Menschen selbst überraschen sich oft damit, mit wem sie sich plötzlich stundenlang unterhalten können. Eine Formel, die nur vergangene Klicks fortschreibt, schließt genau solche unerwarteten Begegnungen leicht aus.",
+        ],
+      },
+      {
+        heading: "Die Falle der scheinbaren Optimierung",
+        paragraphs: [
+          "Wenn eine App unsichtbare Bewertungen vergibt, verändert sich auch unser eigenes Verhalten. Statt neugierig zu lesen, verlassen wir uns auf eine Zahl – oder fragen uns umgekehrt, warum wir manchen Profilen kaum noch angezeigt werden.",
+          "Undurchsichtige Rankings erzeugen leicht das Gefühl, ein System austricksen zu müssen, statt einfach man selbst zu sein. Kennenlernen wird dann zur Optimierungsaufgabe statt zu einer menschlichen Begegnung.",
+          "Statt sich zu fragen, ob man eine Person wirklich interessant findet, fragt man sich plötzlich, was im eigenen Profil besser ankommen könnte. Genau diese Selbstbeobachtung nimmt dem Kennenlernen die Natürlichkeit.",
+        ],
+      },
+      {
+        heading: "Woran du selbst echte Passung erkennst",
+        paragraphs: [
+          "Deine eigene Wahrnehmung im Gespräch ist deutlich feiner als jede automatische Vorauswahl. Nach wenigen ehrlichen Nachrichten zeigen sich Hinweise, die keine Prozentzahl ersetzen kann.",
+        ],
+        bullets: [
+          "Fühlst du dich nach dem Lesen einer Nachricht ruhiger und neugieriger – oder eher angespannt?",
+          "Stellt dein Gegenüber echte Rückfragen und merkt sich kleine Details aus dem Gespräch?",
+          "Passt euer Humor zusammen, ohne dass sich eine Seite verbiegen muss?",
+          "Geht ihr respektvoll miteinander um, wenn einmal eine unterschiedliche Meinung aufkommt?",
+        ],
+      },
+      {
+        heading: "Klare Regeln statt schwarzer Kiste",
+        paragraphs: [
+          "Vela verzichtet bewusst auf KI-Scoring und verdeckte Beliebtheitswerte. Stattdessen gelten einfache, nachvollziehbare Regeln, bei denen deine eigene Entscheidung im Vordergrund steht.",
+          "Das verspricht keine Abkürzung und kein perfektes Ergebnis auf Knopfdruck – aber es gibt dir die Freiheit zurück, Menschen selbst einzuschätzen, statt dich auf eine unsichtbare Formel zu verlassen.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Gemeinsame Stichwörter im Profil sagen wenig darüber aus, wie sich ein echtes Gespräch anfühlt.",
+      "Undurchsichtige Rankings verleiten dazu, sich anzupassen statt authentisch zu bleiben.",
+      "Tonfall, Neugier und respektvoller Umgang im Chat sind verlässlichere Hinweise als jeder Prozentwert.",
+      "Transparente Regeln ohne KI-Scoring lassen Raum für echte, eigene Entscheidungen.",
+    ],
+    relatedSeoPaths: [
+      "/dating-ohne-ki",
+      "/open-source-dating-app",
+    ],
+  },
+  {
+    slug: "kennenlernen-in-oberoesterreich-und-salzburger-land",
+    title: "Bewusstes Kennenlernen im Salzburger Land und in Oberösterreich: Tipps abseits großer Städte",
+    description: "Wie entspanntes Online-Dating zwischen Salzburger Land, Salzkammergut und Oberösterreich gelingt – mit realistischen Wegen und guten Ideen für erste Treffen.",
+    kicker: "Österreich",
+    publishedAt: "2026-12-23",
+    readingMinutes: 5,
+    summary: "Abseits großer Metropolen ist die Auswahl an Profilen kleiner – und genau das kann beim bewussten Kennenlernen ein echter Vorteil sein.",
+    intro: [
+      "Wer im Salzburger Land, im Salzkammergut oder in Oberösterreich lebt, kennt beim Online-Dating ein ganz anderes Bild als in Millionenstädten. Der Radius reicht schnell über mehrere Orte hinweg, und man sieht nicht jeden Abend hunderte völlig neue Profile.",
+      "Auf schnellen Swipe-Plattformen wirkt das manchmal frustrierend. Beim bewussten Kennenlernen dreht sich dieser Eindruck jedoch oft um: Wenn weniger Menschen im Feed vorbeiziehen, nimmt man sich automatisch mehr Zeit für die einzelnen Gespräche.",
+    ],
+    sections: [
+      {
+        heading: "Warum kleinere Regionen gut zu Slow Dating passen",
+        paragraphs: [
+          "In kleineren Städten und ländlicheren Bezirken zwischen Pinzgau, Pongau, Flachgau, Linz, Wels, Steyr oder dem Innviertel ist die Versuchung deutlich geringer, nach jedem kleinen Zweifel sofort weiterzuwischen.",
+          "Wer weiß, dass gute Gespräche wertvoll sind, liest Profile aufmerksamer und gibt einem ruhigen Start eher eine faire Chance. Statt Masse zählt die Qualität des einzelnen Austauschs.",
+          "Außerdem entstehen regionale Gespräche oft erstaunlich leicht: Man teilt ähnliche Ausflugsziele, weiß, wie das Wetter am Berg oder am See umschlägt, und findet rasch gemeinsame Anknüpfungspunkte im Alltag.",
+        ],
+      },
+      {
+        heading: "Entfernungen realistisch einschätzen",
+        paragraphs: [
+          "Zwanzig oder vierzig Kilometer fühlen sich im Alltag sehr unterschiedlich an, je nachdem ob eine gute Zugverbindung besteht oder man im Winter über Landstraßen fahren muss. Es hilft, das früh und entspannt anzusprechen.",
+          "Wenn ihr beide wisst, wie flexibel eure Wochen aussehen und welche Orte für beide gut erreichbar sind, entsteht später kein unnötiger Druck rund um die Planung.",
+          "Gerade im Winter oder unter der Woche macht es einen großen Unterschied, ob man sich nach Feierabend kurz auf einen Kaffee treffen kann oder erst ein freies Wochenende abwartet. Ehrliche Absprachen verhindern unnötige Enttäuschungen.",
+        ],
+      },
+      {
+        heading: "Entspannte Treffpunkte auf halbem Weg",
+        paragraphs: [
+          "Für das erste Kennenlernen muss niemand eine halbe Weltreise auf sich nehmen. Ein gut erreichbarer Treffpunkt in der Mitte sorgt dafür, dass beide entspannt ankommen und sich auf gleicher Augenhöhe begegnen.",
+        ],
+        bullets: [
+          "Ein helles Café nahe dem Bahnhof – etwa in Salzburg, Linz, Wels, Vöcklabruck oder Bischofshofen – spart Parkplatzsuche und erleichtert die Anreise mit Öffis.",
+          "Ein ruhiger Spaziergang am Seeufer im Salzkammergut oder an der Salzach, Donau oder Traun bei Tageslicht.",
+          "Ein kurzer Marktbesuch am Vormittag, bei dem man nebenbei einen warmen Kaffee mitnehmen kann.",
+          "Ein klares Zeitfenster von einer bis eineinhalb Stunden, damit sich der Weg lohnt, aber niemand feststeckt.",
+        ],
+      },
+      {
+        heading: "Privatsphäre wahren, wenn die Region überschaubar ist",
+        paragraphs: [
+          "In kleineren Orten kennt man sich oft über zwei Ecken. Umso angenehmer ist ein Kennenlernen, bei dem nicht sofort das eigene Foto quer durch einen offenen Feed wandert und du selbst bestimmst, mit wem du ins Gespräch gehst.",
+          "Teile sensible Alltagsdetails wie deinen genauen Arbeitsplatz oder Wohnort erst dann, wenn ihr euch etwas besser kennt. So bleibt das Kennenlernen in deiner Region angenehm privat und entspannt.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Ein kleinerer regionaler Umkreis fördert aufmerksames Lesen statt endlosem Weiterwischen.",
+      "Sprich Anfahrtswege und Öffi-Verbindungen früh und entspannt an.",
+      "Gut erreichbare Cafés nahe Bahnhöfen oder Ufer-Spaziergänge auf halbem Weg nehmen Druck aus dem ersten Treffen.",
+      "Gerade in überschaubaren Regionen schützt ein sparsamer Umgang mit Fotos und Alltagsdetails deine Privatsphäre.",
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/open-source-dating-app",
+    ],
+  },
 ];
 
 const MONTHS_DE = [
