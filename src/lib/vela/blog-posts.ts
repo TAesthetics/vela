@@ -1631,6 +1631,316 @@ export const BLOG_POSTS: BlogPost[] = [
       "/open-source-dating-app",
     ],
   },
+  {
+    slug: "erwartungen-beim-dating-frueh-klaeren",
+    title: "Erwartungen beim Dating früh klären: Wie du offen sagst, was du suchst",
+    description:
+      "Wie du beim Online-Dating früh und entspannt ansprichst, was du dir wünschst – ohne Verhör-Stimmung und ohne Missverständnisse.",
+    kicker: "Ehrliche Kommunikation",
+    publishedAt: "2026-12-25",
+    readingMinutes: 4,
+    summary:
+      "Viele Enttäuschungen beim Kennenlernen entstehen nicht aus böser Absicht, sondern aus unausgesprochenen Erwartungen. So sprichst du früh und locker darüber.",
+    intro: [
+      "Am Anfang eines guten Chats möchte man nichts kaputt machen. Also bleibt man oft im Ungefähren, lächelt über vage Antworten hinweg und hofft still, dass die andere Person ungefähr dasselbe sucht wie man selbst.",
+      "Das Problem: Wenn Erwartungen Wochen lang unausgesprochen bleiben, wächst die Enttäuschung auf beiden Seiten. Dabei muss ein ehrliches Gespräch darüber, was man sich wünscht, weder schwer noch unangenehm sein.",
+    ],
+    sections: [
+      {
+        heading: "Warum wir das Thema oft zu lange aufschieben",
+        paragraphs: [
+          "Viele Menschen haben beim Online-Dating Angst, zu direkt oder zu fordernd zu wirken. Wer früh sagt, dass er oder sie sich langfristig eine echte Beziehung wünscht, befürchtet manchmal, das Gegenüber zu verschrecken.",
+          "Genau das Gegenteil ist meist der Fall: Wer klar benennt, in welche Richtung das Kennenlernen gehen darf, schafft Entspannung. Menschen mit ähnlichen Wünschen atmen auf – und wenn es nicht zusammenpasst, spart ihr euch beide unnötige Schleifen.",
+          "Dazu kommt ein praktischer Nebeneffekt: Wenn beide Seiten wissen, worauf sie sich einlassen, verliert jede einzelne Nachricht den Beigeschmack eines heimlichen Tests. Statt zwischen den Zeilen zu raten, ob aus dem Kontakt mehr werden könnte, bleibt der Kopf frei für echtes Interesse.",
+        ],
+      },
+      {
+        heading: "Wann der richtige Moment dafür ist",
+        paragraphs: [
+          "Du musst keine Lebensplanung in die erste Nachricht packen. Ein guter Zeitpunkt ist oft nach einigen ehrlichen Nachrichten im Chat oder spätestens rund um das erste oder zweite Treffen, wenn du merkst, dass echtes Interesse da ist.",
+          "Wichtig ist der Ton: Es geht nicht darum, eine Zusage einzufordern, sondern die eigene Haltung transparent zu teilen. Du sprichst über dich – nicht über einen Vertrag.",
+        ],
+        bullets: [
+          "Sprich in Ich-Botschaften: „Ich merke, dass ich gerade Lust auf ein ruhiges Kennenlernen mit Perspektive habe – wie siehst du das für dich?“",
+          "Lass Raum für ehrliche Antworten, auch wenn dein Gegenüber noch unentschlossen ist.",
+          "Vermeide Standard-Etiketten ohne Bedeutung und beschreibe lieber konkret, wie du dir gemeinsamen Kontakt vorstellst.",
+          "Nimm eine abweichende Antwort nicht persönlich – verschiedene Lebensphasen sind normal.",
+        ],
+      },
+      {
+        heading: "Tempo und Verbindlichkeit gehören zusammen",
+        paragraphs: [
+          "Erwartungen drehen sich nicht nur um die große Frage nach Beziehung oder lockerem Kontakt. Oft geht es viel praktischer um das Tempo: Wie oft wollen wir schreiben? Wann fühlt sich ein Treffen richtig an? Wie viel Raum braucht der eigene Alltag?",
+          "Gerade im Slow Dating ist dieses gemeinsame Ausloten ein Pluspunkt. Wenn ihr ohne Druck über euer Tempo redet, entsteht Verbindlichkeit ganz natürlich statt über unausgesprochene Regeln.",
+        ],
+      },
+      {
+        heading: "Ehrlichkeit als Filter statt Hürde",
+        paragraphs: [
+          "Wenn du bei Vela jemanden zuerst über echte Sätze kennenlernst, merkst du schnell, wie offen jemand kommuniziert. Eine kurze, ruhige Frage nach den eigenen Wünschen passt genau in diese Atmosphäre.",
+          "Am Ende verlierst du durch Klarheit nie die richtige Person – du findest sie nur deutlich entspannter.",
+          "Wenn du merkst, dass jemand einer freundlichen, klaren Frage dauerhaft ausweicht, ist auch das eine wertvolle Information. Du musst niemanden überzeugen – du darfst einfach ruhig weiterziehen.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Unausgesprochene Erwartungen führen später häufiger zu Frust als eine freundliche, frühe Frage.",
+      "Ich-Botschaften halten das Gespräch leicht und verhindern Verhör-Stimmung.",
+      "Sprich neben dem Beziehungsziel auch offen über dein bevorzugtes Tempo beim Schreiben und Treffen.",
+      "Unterschiedliche Wünsche früh zu erkennen spart beiden Seiten Energie und hält den Umgang respektvoll.",
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/dating-ohne-ki",
+    ],
+  },
+  {
+    slug: "warum-der-erste-eindruck-im-chat-oft-ehrlicher-ist",
+    title: "Warum der erste Eindruck im Chat oft ehrlicher ist als ein schnelles Profilfoto",
+    description:
+      "Ein perfektes Foto sagt wenig über Humor, Aufmerksamkeit und Gesprächskultur. Warum Text-First-Kennenlernen ein realistischeres Bild liefert.",
+    kicker: "Foto-Schleier",
+    publishedAt: "2026-12-25",
+    readingMinutes: 4,
+    summary:
+      "Profilbilder zeigen oft nur einen inszenierten Augenblick. Wer zuerst miteinander schreibt, erkennt viel früher, ob ein echtes Gespräch trägt.",
+    intro: [
+      "Auf den meisten Dating-Plattformen entscheidet ein einzelnes Bild in weniger als einer Sekunde über Interesse oder Desinteresse. Ein gutes Licht, ein Urlaubshintergrund oder ein routiniertes Lächeln reichen – und unser Kopf dichtet automatisch Sympathie, Humor und Verlässlichkeit hinzu.",
+      "Erst im Gespräch zeigt sich dann oft, dass hinter dem perfekten Foto wenig Neugier steckt, während jemand mit einem unscheinbaren Schnappschuss sofort warm, aufmerksam und witzig schreibt.",
+    ],
+    sections: [
+      {
+        heading: "Wie Fotos unsere Wahrnehmung verzerren",
+        paragraphs: [
+          "In der Psychologie spricht man vom Halo-Effekt: Wenn uns ein einzelnes Merkmal – etwa ein ansprechendes Foto – sofort gefällt, übertragen wir diesen Eindruck unbewusst auf den ganzen Menschen. Umgekehrt sortieren wir spannende Persönlichkeiten aus, nur weil sie sich vor der Kamera unwohl fühlen.",
+          "Dabei sind nicht alle Menschen fotogen oder geübt darin, sich in Bildern zu inszenieren. Manche blühen erst auf, wenn sie über ein Thema sprechen, das sie wirklich interessiert.",
+          "Studien und Alltagserfahrungen zeigen dasselbe Muster: Ein gestelltes Foto beantwortet höchstens, wie jemand in einem gut ausgeleuchteten Moment aussah. Es sagt nichts darüber aus, wie es sich anfühlt, an einem verregneten Dienstagabend eine Stunde mit dieser Person zu sprechen.",
+        ],
+      },
+      {
+        heading: "Was man schon nach wenigen Sätzen erkennt",
+        paragraphs: [
+          "Ein kurzer Austausch im Chat verrät erstaunlich viel über den Alltag mit einer Person. Es geht nicht um literarische Meisterwerke, sondern um kleine Signale der Aufmerksamkeit.",
+        ],
+        bullets: [
+          "Geht dein Gegenüber wirklich auf das ein, was du geschrieben hast, oder spult es Standardfragen ab?",
+          "Passt der Humor – lacht ihr über ähnliche Details oder redet ihr aneinander vorbei?",
+          "Wirkt der Ton respektvoll, geduldig und neugierig statt gehetzt?",
+          "Entsteht das Gefühl, dass ein echtes Hin und Her trägt, ohne dass eine Seite alles ziehen muss?",
+        ],
+      },
+      {
+        heading: "Wie der Foto-Schleier bei Vela den Blick verändert",
+        paragraphs: [
+          "Bei Vela bleibt das Profilbild am Anfang bewusst hinter einem Schleier. Erst wenn ihr beide jeweils drei echte Nachrichten miteinander getauscht habt, hebt er sich.",
+          "Diese kleine Verzögerung ändert die Reihenfolge im Kopf: Du begegnest zuerst einer Stimme, einer Haltung und einem Gesprächsthema. Wenn das Foto danach sichtbar wird, ordnest du es einer echten Person zu – nicht einer anonymen Karte in einem Stapel.",
+          "Gleichzeitig sinkt der Druck, das eigene Profil wie eine Hochglanz-Broschüre aufzubereiten. Ein normales, authentisches Foto reicht völlig aus, wenn vorher bereits ein gutes Gespräch entstanden ist.",
+        ],
+      },
+      {
+        heading: "Aussehen zählt trotzdem – nur am besseren Platz",
+        paragraphs: [
+          "Text-First bedeutet nicht, dass Anziehung egal wäre. Es bedeutet nur, dass ein Foto nicht mehr alles andere übertönt. Wer zuerst eine gute Wellenlänge erlebt, schaut danach oft viel gelassener, menschlicher und wohlwollender auf ein Gesicht.",
+          "Viele merken erst nach diesem Perspektivwechsel, wie entspannend Dating ohne sofortiges Bewerten sein kann. Der Fokus rutscht weg vom Vergleichen und hin zu echtem gegenseitigem Kennenlernen.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Schnelle Foto-Urteile verstärken den Halo-Effekt und blenden Gesprächskultur und Humor aus.",
+      "Schon wenige echte Nachrichten zeigen, ob Aufmerksamkeit, Ton und Neugier zusammenpassen.",
+      "Der Foto-Schleier bei Vela dreht die Reihenfolge um: erst gegenseitiger Austausch, dann das Bild.",
+      "Anziehung bleibt wichtig, bekommt aber nach einem guten Gespräch ein viel ehrlicheres Fundament.",
+    ],
+    relatedSeoPaths: [
+      "/dating-ohne-ki",
+      "/open-source-dating-app",
+    ],
+  },
+  {
+    slug: "datenminimierung-beim-online-dating-weniger-preisgeben",
+    title: "Datenminimierung beim Online-Dating: Warum weniger Daten dich besser schützen",
+    description:
+      "Was Datenminimierung beim Online-Dating konkret bedeutet und wie du im Profil und im Chat deine Privatsphäre entspannt schützt.",
+    kicker: "Datenschutz",
+    publishedAt: "2026-12-25",
+    readingMinutes: 4,
+    summary:
+      "Je weniger persönliche Daten eine Plattform sammelt, desto weniger kann missbraucht oder weitergegeben werden. Ein Leitfaden für sparsames, sicheres Dating.",
+    intro: [
+      "Wer sich auf einer Dating-Plattform anmeldet, teilt persönliche Seiten von sich: Vorlieben, Wünsche, manchmal auch Fotos und private Gedanken. Umso erstaunlicher ist es, wie selbstverständlich viele Dienste nebenbei Standortverläufe, Gerätedaten, Werbekennungen und Social-Media-Verknüpfungen abfragen.",
+      "Dabei gilt beim Datenschutz ein einfaches Grundprinzip: Daten, die gar nicht erst erhoben werden, können nicht ausgewertet, verkauft oder ungewollt verknüpft werden. Genau darum geht es bei Datenminimierung.",
+    ],
+    sections: [
+      {
+        heading: "Was eine Dating-Plattform wirklich braucht – und was nicht",
+        paragraphs: [
+          "Um zwei Menschen ins Gespräch zu bringen, braucht es kein lückenloses Bewegungsprofil und keine Werbe-Tracker im Hintergrund. Nötig sind im Kern nur die Angaben, die du selbst bewusst in dein Profil schreibst, sowie die Nachrichten, die du sendest.",
+          "Verzichten lässt sich dagegen gut auf Social-Logins, die dein Dating-Konto mit anderen Netzwerken verbinden, auf dauerhaftes GPS-Tracking oder auf Drittanbieter-Skripte, die dein Klickverhalten analysieren.",
+          "Je schlanker ein Dienst gebaut ist, desto überschaubarer bleiben die Risiken. Du musst keine versteckten Werbeprofile fürchten und nicht ständig prüfen, welche neuen Einstellungen nach einem Update plötzlich aktiviert wurden.",
+        ],
+      },
+      {
+        heading: "Wie offener Code Vertrauen überprüfbar macht",
+        paragraphs: [
+          "Viele Dienste versprechen Privatsphäre in langen Texten, bleiben technisch aber eine Blackbox. Bei einem Open-Source-Ansatz wie Vela ist der Quellcode öffentlich einsehbar. Wer möchte, kann nachvollziehen, welche Daten verarbeitet werden und dass keine versteckten Werbe-Tracker mitlaufen.",
+          "Das ersetzt keinen eigenen bewussten Umgang mit persönlichen Infos, schafft aber eine deutlich ehrlichere Grundlage als bloße Marketing-Versprechen.",
+          "Gerade im deutschsprachigen Raum achten immer mehr Menschen darauf, welche Spuren sie im Netz hinterlassen. Eine schlanke Web-App ohne Tracker, ohne künstliche Auswertung von Chat-Inhalten und ohne unnötige Pflichtfelder zeigt schon im Aufbau, dass deine Privatsphäre ernst genommen wird.",
+        ],
+      },
+      {
+        heading: "Praktische Datenminimierung im eigenen Dating-Alltag",
+        paragraphs: [
+          "Auch unabhängig von der Technik kannst du mit ein paar einfachen Gewohnheiten selbst dafür sorgen, dass deine Privatsphäre geschützt bleibt, bis echtes Vertrauen gewachsen ist.",
+          "Solche kleinen Schutzmaßnahmen kosten im Alltag fast keine Mühe und machen einen spürbaren Unterschied, falls ein Gespräch doch nicht in die gewünschte Richtung geht.",
+        ],
+        bullets: [
+          "Verwende im Profil deinen Vornamen oder einen Spitznamen statt deines vollständigen Namens.",
+          "Teile genauen Arbeitsplatz, Wohnadresse oder tägliche Routinen erst dann, wenn ihr euch persönlich gut kennt.",
+          "Wähle Profilbilder, auf denen keine Hausnummern, Firmenlogos oder Autokennzeichen erkennbar sind.",
+          "Bleib für die ersten Gespräche im Plattform-Chat, statt sofort Telefonnummer oder private Social-Media-Konten herauszugeben.",
+        ],
+      },
+      {
+        heading: "Privatsphäre nimmt Druck aus dem Kennenlernen",
+        paragraphs: [
+          "Wenn du weißt, dass du die Kontrolle über deine Angaben behältst, schreibst du entspannter und offener. Datenminimierung ist deshalb kein trockenes Technik-Thema, sondern eine Voraussetzung für ruhiges, vertrauensvolles Dating.",
+          "Du kannst dir in Ruhe ein eigenes Bild machen, bevor du private Kontaktdaten teilst. Genau dieses Gefühl von Sicherheit sorgt dafür, dass Gespräche ehrlich und ungezwungen bleiben.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Datenminimierung schützt am wirksamsten: Was nicht gesammelt wird, kann nicht missbraucht werden.",
+      "Für echte Gespräche braucht es weder Werbe-Tracker noch dauerhaftes Standort-Tracking.",
+      "Offener Quellcode macht technische Versprechen zur Privatsphäre nachprüfbar.",
+      "Gib vollen Namen, Adresse, Arbeitsplatz und Telefonnummer erst weiter, wenn Vertrauen gewachsen ist.",
+    ],
+    relatedSeoPaths: [
+      "/open-source-dating-app",
+      "/dating-ohne-ki",
+    ],
+  },
+  {
+    slug: "antwortzeiten-beim-online-dating-ohne-spielchen",
+    title: "Antwortzeiten beim Online-Dating: Warum gute Gespräche keine Spielchen brauchen",
+    description:
+      "Künstlich warten oder sofort antworten? Wie du beim Online-Dating einen ehrlichen Schreibrhythmus ohne Zeitspielchen findest.",
+    kicker: "Slow Dating",
+    publishedAt: "2026-12-25",
+    readingMinutes: 4,
+    summary:
+      "Stundenlang absichtlich warten, um interessant zu wirken, macht Gespräche nur zäh. Warum ein natürlicher, ehrlicher Rhythmus beim Schreiben viel besser funktioniert.",
+    intro: [
+      "Kaum ein Thema sorgt beim Online-Dating für so viel unnötiges Grübeln wie die Uhrzeit neben einer Nachricht. Antwortet man zu schnell, wirkt man vielleicht übereifrig; wartet man zu lange, wirkt man desinteressiert. Also beginnen viele, künstlich auf die Uhr zu schauen.",
+      "Dabei zerstört genau dieses Taktieren das, worum es eigentlich geht: einen lebendigen, unkomplizierten Austausch zwischen zwei Menschen mit echtem Alltag.",
+    ],
+    sections: [
+      {
+        heading: "Warum künstliche Wartezeiten Gespräche abkühlen",
+        paragraphs: [
+          "Wenn jemand eine Nachricht liest, eigentlich gerne antworten würde, aber aus Prinzip drei Stunden wartet, verliert das Gespräch seinen Schwung. Der Gedanke ist weg, die Stimmung verflogen, und am Ende kommt oft nur ein knapper Satz heraus.",
+          "Noch anstrengender wird es, wenn beide Seiten dieses Spiel mitspielen. Dann entstehen zähe Ping-Pong-Chats mit zwei Nachrichten pro Tag, bei denen niemand mehr spürt, ob überhaupt echtes Interesse vorhanden ist.",
+          "Besonders schade ist das, wenn eigentlich eine gute Basis da wäre. Ein Gespräch, das aus Angst vor dem falschen Eindruck künstlich gebremst wird, verliert genau die Leichtigkeit, die beim Kennenlernen am schönsten ist.",
+        ],
+      },
+      {
+        heading: "Dauererreichbarkeit ist genauso wenig die Lösung",
+        paragraphs: [
+          "Auf der anderen Seite bedeutet Ehrlichkeit nicht, rund um die Uhr am Handy zu kleben. Arbeit, Studium, Sport, Freundschaften und ruhige Abende gehen vor – und genau das darf beim Kennenlernen auch sichtbar sein.",
+          "Entscheidend ist der Unterschied zwischen echtem Alltag und taktischem Schweigen. Wenn du erst abends nach der Arbeit Ruhe hast, ist eine aufmerksame Antwort am Abend zehnmal wertvoller als ein gehetztes „Haha ja“ zwischendurch.",
+          "Wenn du dir selbst erlaubst, nicht sofort verfügbar zu sein, fällt es dir außerdem viel leichter, auch deinem Gegenüber denselben Freiraum zuzugestehen. So entsteht von Anfang an eine ruhige Atmosphäre auf Augenhöhe.",
+        ],
+      },
+      {
+        heading: "So findet ihr einen entspannten Schreibrhythmus",
+        paragraphs: [
+          "Gute Chats fühlen sich leicht an, weil niemand raten muss, woran er ist. Ein paar einfache Grundsätze helfen dabei sofort.",
+        ],
+        bullets: [
+          "Antworte dann, wenn du wirklich kurz Zeit und Kopf dafür hast – egal ob nach fünf Minuten oder am nächsten Abend.",
+          "Wenn eine stressige Woche ansteht, sag es kurz in einem Satz: „Bin bis Donnerstag ziemlich eingespannt, melde mich danach in Ruhe.“",
+          "Lass dich nicht von fehlenden Benachrichtigungen stressen: Im Browser bei Vela schaust du bewusst vorbei, statt ständig gepusht zu werden.",
+          "Wenn ein Gespräch über mehrere Tage gut läuft, wechselt lieber zu einem kurzen Treffen statt endlosem Chat-Druck.",
+        ],
+      },
+      {
+        heading: "Wer dich mag, freut sich über Echtheit",
+        paragraphs: [
+          "Niemand verliebt sich in eine perfekt getimte Wartestrategie. Menschen schätzen Verlässlichkeit, Wärme und das Gefühl, dass sich jemand ehrlich Zeit nimmt. Wer Spielchen weglässt, macht das Kennenlernen für beide Seiten sofort angenehmer.",
+          "Ein ehrlicher Rhythmus wirkt im ersten Moment vielleicht ungewohnt, wenn man andere Apps gewohnt ist. Nach wenigen Tagen merkt man aber, wie viel ruhiger der Kopf bleibt, wenn niemand mehr Minuten zählt.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Künstliches Warten nimmt Gesprächen ihren Schwung und sorgt für unnötige Unsicherheit.",
+      "Eine aufmerksame Antwort am Abend ist wertvoller als gehetzte Einzeiler im Minutentakt.",
+      "Ein kurzer Hinweis bei stressigen Tagen schafft Klarheit ohne Rechtfertigungsdruck.",
+      "Bewusstes Öffnen statt ständiger Push-Meldungen unterstützt einen natürlichen Schreibrhythmus.",
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/dating-ohne-ki",
+    ],
+  },
+  {
+    slug: "ruhiges-dating-in-niederoesterreich-burgenland-und-steiermark",
+    title: "Ruhiges Dating in Niederösterreich, dem Burgenland und der Steiermark: Tipps für echte Treffen",
+    description:
+      "Bewusstes Kennenlernen zwischen Wachau, Neusiedler See und Steiermark: Tipps für entspannte erste Treffen abseits der Großstadt-Hektik.",
+    kicker: "Österreich",
+    publishedAt: "2026-12-25",
+    readingMinutes: 5,
+    summary:
+      "Auch abseits der größten Ballungsräume lässt sich entspannt daten. Wie du in Niederösterreich, dem Burgenland und der Steiermark gute Treffen planst.",
+    intro: [
+      "Viele Tipps rund ums Online-Dating tun so, als würden alle Menschen mitten in einer Millionenstadt wohnen. Im Alltag zwischen St. Pölten, Baden, Eisenstadt, der Wachau, Leoben oder der Südsteiermark sieht Kennenlernen aber anders aus: Wege sind etwas weiter, Orte überschaubarer – und genau darin liegt eine echte Stärke.",
+      "Wo weniger Hektik herrscht, haben ruhige Gespräche oft mehr Gewicht. Mit etwas realistischer Planung werden erste Treffen auch in kleineren Städten und Regionen entspannt und unkompliziert.",
+    ],
+    sections: [
+      {
+        heading: "Wege und Bahnverbindungen realistisch einplanen",
+        paragraphs: [
+          "In Flächenbundesländern wie Niederösterreich, dem Burgenland oder der Steiermark sagt eine Kilometerangabe allein wenig aus. Eine halbe Stunde entlang der Westbahn, Südbahn oder im Murtal ist oft viel unkomplizierter als eine kürzere Strecke quer über Nebenstraßen.",
+          "Es hilft, schon im Chat locker über gute Treffpunkte auf halbem Weg zu sprechen. Ein gut erreichbarer Bahnhofsplatz oder eine kleine Innenstadt mit Parkmöglichkeiten nimmt beiden Seiten den Organisationsstress.",
+        ],
+      },
+      {
+        heading: "Entspannte Ideen für erste Treffen in der Region",
+        paragraphs: [
+          "Gerade im Osten und Südosten Österreichs gibt es viele freundliche Orte bei Tageslicht, die weder steif noch überlaufen sind. Ein klares Zeitfenster von etwa einer Stunde sorgt dafür, dass sich der Weg lohnt und niemand unter Druck steht.",
+        ],
+        bullets: [
+          "In Niederösterreich: ein Kaffee in der Altstadt von Krems oder Baden, ein Spaziergang an der Donau in der Wachau oder ein ruhiges Café nahe dem Zentrum von St. Pölten.",
+          "Im Burgenland: ein Spaziergang durch die Fußgängerzone von Eisenstadt, ein helles Café in Rust oder ein entspannter Nachmittag am Ufer rund um den Neusiedler See.",
+          "In der Steiermark abseits von Graz: ein ruhiges Treffen am Hauptplatz in Leoben oder Bruck an der Mur, ein Kaffee in Leibnitz oder ein kurzer Spaziergang in einer der kleineren Thermen- und Weinregionen.",
+          "Bei kaltem oder regnerischem Wetter: ein gut beleuchtetes Kaffeehaus oder eine gemütliche Bäckerei mit Sitzplätzen statt einer lauten Bar.",
+        ],
+      },
+      {
+        heading: "Diskretion in kleineren Städten und Gemeinden",
+        paragraphs: [
+          "In überschaubaren Regionen kennt oft jemand jemanden – ob aus dem Verein, dem Studium oder dem Nachbarort. Viele Menschen schätzen es deshalb, nicht sofort mit offenen Profilfotos durch einen öffentlichen Feed zu wandern.",
+          "Der Foto-Schleier bei Vela passt gut zu genau diesem Wunsch: Ihr schreibt zuerst einige echte Nachrichten miteinander und seht erst danach das Profilbild. So bleibt dein Kennenlernen privat und selbstbestimmt.",
+        ],
+      },
+      {
+        heading: "Qualität statt endloser Auswahl",
+        paragraphs: [
+          "In regionalen Räumen gibt es naturgemäß weniger Profile pro Quadratkilometer als in einer Metropole. Wer langsam liest und einem sympathischen Gespräch wirklich Raum gibt, merkt jedoch schnell, dass einige wenige gute Kontakte deutlich mehr wert sind als hunderte flüchtige Wischbewegungen.",
+          "Außerdem entsteht in regionalen Gesprächen oft schneller Verbindlichkeit: Wenn beide wissen, dass man sich nicht beliebig durch hunderte Alternativen wischt, gehen beide sorgfältiger und respektvoller miteinander um.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Plane Treffen in Niederösterreich, dem Burgenland und der Steiermark entlang guter Bahn- oder Pendelachsen.",
+      "Altstädte, Seeufer und helle Cafés nahe Bahnhöfen bieten entspannte erste Treffpunkte auf halbem Weg.",
+      "Ein Foto-Schleier schützt deine Privatsphäre besonders in kleineren Orten, in denen man sich schnell begegnet.",
+      "Weniger Profile bedeuten keinen Nachteil, sondern mehr Ruhe für echte Gespräche.",
+    ],
+    relatedSeoPaths: [
+      "/slow-dating-salzburg",
+      "/open-source-dating-app",
+    ],
+  },
 ];
 
 const MONTHS_DE = [
