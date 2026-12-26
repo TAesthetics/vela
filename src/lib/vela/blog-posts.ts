@@ -1941,6 +1941,276 @@ export const BLOG_POSTS: BlogPost[] = [
       "/open-source-dating-app",
     ],
   },
+  {
+    "slug": "silvester-und-neujahr-bewusst-daten",
+    "title": "Dating rund um Silvester und Neujahr: Bewusst starten statt Vorsatz-Druck",
+    "description": "Warum die Tage rund um den Jahreswechsel oft unnötigen Dating-Druck erzeugen – und wie du mit Slow Dating ruhig ins neue Jahr startest.",
+    "kicker": "Slow Dating",
+    "publishedAt": "2026-12-26",
+    "readingMinutes": 4,
+    "summary": "Rund um Silvester und den Jahresanfang steigt der Druck, schnell jemanden kennenzulernen. Warum Gelassenheit in dieser Zeit zu besseren Begegnungen führt.",
+    "intro": [
+      "Die Tage zwischen Weihnachten und Neujahr fühlen sich oft ruhiger an als der Rest des Jahres. Gleichzeitig taucht genau dann bei vielen Menschen ein leiser Druck auf: Ein neues Jahr beginnt, alle sprechen über Vorsätze, und das Gefühl wächst, beim Kennenlernen endlich schneller vorankommen zu müssen.",
+      "Anfang Jänner öffnen viele Menschen wieder häufiger Dating-Plattformen, wischen hektisch durch Dutzende Profile und sind schon nach wenigen Abenden erschöpft. Dabei lässt sich der Jahreswechsel viel angenehmer nutzen – ohne starre Vorsätze und ohne das Gefühl, etwas nachholen zu müssen."
+    ],
+    "sections": [
+      {
+        "heading": "Warum Vorsatz-Dating selten gut funktioniert",
+        "paragraphs": [
+          "Gute Vorsätze klingen im ersten Moment motivierend, setzen aber oft eine künstliche Frist. Wer sich vornimmt, im neuen Jahr möglichst schnell viele Dates zu vereinbaren, verwandelt Kennenlernen in eine Aufgabenliste. Jedes Gespräch wird dann danach bewertet, ob es schnell genug zu einem Ergebnis führt.",
+          "Unter diesem Zeitdruck leidet genau das, was echte Nähe möglich macht: Neugier, Humor und entspannte Offenheit. Dein Gegenüber merkt meist rasch, ob du wirklich interessiert bist oder nur einen Punkt auf deiner Neujahrsliste abhaken möchtest.",
+          "Dazu kommt der stille Vergleich mit anderen: Wenn im Freundeskreis oder in sozialen Medien alle von großen Zielen sprechen, wirkt langsames Kennenlernen plötzlich fast altmodisch. Dabei entstehen die schönsten Verbindungen fast nie aus Hektik, sondern dann, wenn beide Seiten ohne inneren Terminkalender schreiben."
+        ]
+      },
+      {
+        "heading": "Die ruhigen Tage für Klarheit statt Tempo nutzen",
+        "paragraphs": [
+          "Die Zeit rund um Silvester eignet sich wunderbar, um kurz innezuhalten und dein eigenes Profil in Ruhe anzusehen. Passt dein Text noch zu dem, was dich gerade beschäftigt? Beschreibt er ehrlich, wie du deine Freizeit verbringst und was dir in einem Gespräch wichtig ist?",
+          "Statt zehn neue Chats gleichzeitig zu beginnen, kannst du dir bewusst ein oder zwei Profile aussuchen, die dich wirklich ansprechen. Ein entspannter Satz über ein Buch, einen Winterspaziergang oder einen ruhigen Plan für den Jahresbeginn wirkt echter als jeder übertriebene Neujahrsspruch."
+        ],
+        "bullets": [
+          "Formuliere keine starre Zahl an Dates als Ziel, sondern achte darauf, wie sich Gespräche anfühlen.",
+          "Aktualisiere ein oder zwei Sätze in deinem Profil, damit es zu deinem aktuellen Alltag passt.",
+          "Nimm dir rund um Silvester bewusst Pausen vom Bildschirm, statt nebenbei zu schreiben.",
+          "Schlage für den Jänner ein unkompliziertes Treffen tagsüber vor, etwa einen Kaffee oder Spaziergang."
+        ]
+      },
+      {
+        "heading": "Wie Vela ruhige Anfänge unterstützt",
+        "paragraphs": [
+          "Bei Vela gibt es keine lauten Neujahrs-Aktionen und keinen Algorithmus, der dich mit künstlicher Dringlichkeit zurück in den Feed zieht. Profilfotos bleiben am Anfang hinter dem Foto-Schleier und öffnen sich erst, nachdem ihr beide je drei echte Nachrichten ausgetauscht habt.",
+          "Gerade zum Jahreswechsel tut diese Ruhe gut: Du öffnest Vela im Browser, wenn du wirklich Zeit hast, liest einen ehrlichen Satz und beginnst ein Gespräch in deinem eigenen Rhythmus – ganz ohne Hektik.",
+          "Wenn du dir für die ersten Wochen des neuen Jahres nur eine Sache vornimmst, dann diese: Schreib nur dann, wenn du wirklich Lust auf ein Gespräch hast. Weniger Zwang sorgt fast automatisch dafür, dass du ehrlicher antwortest – und Menschen anziehst, die genau diese Ruhe schätzen."
+        ]
+      }
+    ],
+    "takeaways": [
+      "Der Jahreswechsel braucht keinen Dating-Marathon – wenige bewusste Gespräche bringen mehr.",
+      "Ein kurzes Überarbeiten des eigenen Profils hilft, ehrlich ins neue Jahr zu starten.",
+      "Entspannte Treffen im Jänner ohne große Erwartungen nehmen beiden Seiten den Druck.",
+      "Slow Dating sorgt dafür, dass Kennenlernen sich wie ein echtes Gespräch anfühlt statt wie ein Vorsatz."
+    ],
+    "relatedSeoPaths": [
+      "/slow-dating-salzburg",
+      "/dating-ohne-ki"
+    ]
+  },
+  {
+    "slug": "gespraechspausen-im-chat-entspannt-deuten",
+    "title": "Wenn ein Chat ins Stocken gerät: So belebst du gute Gespräche ohne Druck",
+    "description": "Was tun, wenn ein angenehmer Dating-Chat nach ein paar Tagen ruhiger wird? Praktische Ideen, um das Gespräch locker wieder aufzunehmen.",
+    "kicker": "Ehrliche Kommunikation",
+    "publishedAt": "2026-12-26",
+    "readingMinutes": 4,
+    "summary": "Auch gute Gespräche geraten im Alltag manchmal kurz ins Stocken. Wie du erkennst, ob ein neuer Impuls sinnvoll ist – und wie du ihn locker setzt.",
+    "intro": [
+      "Die ersten Nachrichten liefen richtig gut, ihr habt über gemeinsame Interessen gelacht und echte Fragen gestellt – und plötzlich bleibt der Chat nach einer kurzen Antwort hängen. Sofort beginnt im Kopf oft das Grübeln: Habe ich etwas Falsches geschrieben? Ist das Interesse weg?",
+      "In vielen Fällen steckt dahinter gar keine Ablehnung, sondern schlicht der normale Alltag. Ein langer Arbeitstag, wenig Energie am Abend oder eine Antwort, an die man nicht sofort anknüpfen konnte, reichen völlig aus, damit ein gutes Gespräch kurz pausiert."
+    ],
+    "sections": [
+      {
+        "heading": "Warum gute Chats manchmal abflachen",
+        "paragraphs": [
+          "Nicht jede Pause bedeutet Desinteresse. Oft endet eine Nachricht mit einer geschlossenen Aussage wie „Das klingt schön“ oder „Ja, stimmt“, sodass die andere Person nicht sofort weiß, wie sie weiterschreiben soll. Beide warten kurz ab, und aus Stunden werden Tage.",
+          "Ein weiterer häufiger Grund ist, dass man zu lange nur über allgemeine Themen schreibt. Nach drei Tagen über Wetter, Arbeit und Wochenende fehlt irgendwann der nächste Schritt – entweder ein neues, persönliches Thema oder die Frage nach einem echten Treffen.",
+          "Gerade wer beruflich oder im Studium viel am Bildschirm sitzt, hat abends manchmal schlicht keine Kraft mehr für lange Texte. Wer das im Hinterkopf behält, interpretiert eine ruhige Phase viel entspannter und reagiert nicht vorschnell mit Rückzug oder Enttäuschung."
+        ]
+      },
+      {
+        "heading": "Wie du den Faden natürlich wieder aufnimmst",
+        "paragraphs": [
+          "Wenn dir die Person sympathisch war, lohnt sich ein lockerer zweiter Impuls fast immer. Wichtig ist dabei der Ton: kein Vorwurf, kein passiv-aggressives Nachhaken und keine langen Rechtfertigungen. Ein frischer, freundlicher Satz nimmt sofort jede Spannung raus.",
+          "Besonders gut funktioniert ein kleiner Bezug auf etwas aus eurem bisherigen Gespräch oder auf etwas Alltägliches, das dich gerade an euer Thema erinnert hat. So bietest du deinem Gegenüber eine einfache Brücke zurück ins Gespräch."
+        ],
+        "bullets": [
+          "Knüpfe an ein früheres Detail an: „Ich musste heute an deinen Tipp mit dem Café denken – warst du dort letztens wieder?“",
+          "Wechsle bewusst das Thema mit einer offenen, konkreten Frage statt mit einem bloßen „Alles klar bei dir?“.",
+          "Wenn ihr schon gut geschrieben habt, schlag direkt ein kurzes Treffen vor statt weiter im Chat zu kreisen.",
+          "Bleibt auch nach einem freundlichen Impuls alles still, lass es ruhig los – Klarheit schützt deine Energie."
+        ]
+      },
+      {
+        "heading": "Warum weniger parallele Chats Pausen seltener machen",
+        "paragraphs": [
+          "Wenn du nur zwei oder drei Gespräche gleichzeitig führst, bleibt dir viel besser im Kopf, was dein Gegenüber erzählt hat. Du antwortest aufmerksamer, und Gespräche verlieren seltener ihren roten Faden.",
+          "Bei Vela beginnt jeder Kontakt mit echten Sätzen, noch bevor das Profilbild sichtbar wird. Das schafft von Anfang an mehr Substanz, auf die du auch nach einer kurzen Alltagspause ganz natürlich zurückkommen kannst.",
+          "Und sollte ein Gespräch trotz gutem Start einmal nicht weitergehen, ist das kein Scheitern. Manchmal stimmt der Moment einfach nicht. Ein freundlicher Versuch zeigt Offenheit – und wenn danach Stille bleibt, schaffst du mit ruhigem Loslassen wieder Platz für die nächste echte Begegnung."
+        ]
+      }
+    ],
+    "takeaways": [
+      "Eine Gesprächspause im Chat liegt oft am Alltag oder an geschlossenen Sätzen, nicht automatisch an Ablehnung.",
+      "Ein freundlicher, konkreter Themenwechsel wirkt viel besser als ungeduldiges Nachfragen.",
+      "Nach mehreren guten Nachrichten ist ein kurzes Treffen oft der beste nächste Schritt.",
+      "Wenn nach einem ehrlichen Impuls keine Antwort kommt, hilft gelassenes Weitergehen."
+    ],
+    "relatedSeoPaths": [
+      "/dating-ohne-ki",
+      "/slow-dating-salzburg"
+    ]
+  },
+  {
+    "slug": "dating-ohne-swipe-sucht-dopamin-falle-verstehen",
+    "title": "Warum Swipe-Apps süchtig machen – und wie du aus der Dopamin-Falle aussteigst",
+    "description": "Endlose Feeds, variable Belohnungen und Push-Reize: Warum klassische Swipe-Apps ermüden und wie ruhiges Dating im Browser den Kopf frei hält.",
+    "kicker": "Dating ohne KI",
+    "publishedAt": "2026-12-26",
+    "readingMinutes": 4,
+    "summary": "Viele Dating-Apps nutzen Spielmechaniken, die dich möglichst lange am Bildschirm halten. Wer diese Muster kennt, kann wieder bewusster kennenlernen.",
+    "intro": [
+      "Du wolltest eigentlich nur kurz schauen, ob eine neue Nachricht da ist – und dreißig Minuten später wischst du immer noch durch Profile, ohne dir ein einziges wirklich gemerkt zu haben. Dieses Muster ist kein Zufall, sondern das Ergebnis eines Designs, das Aufmerksamkeit binden soll.",
+      "Klassische Swipe-Apps leihen sich viele Prinzipien aus sozialen Feeds und Handyspielen. Wer versteht, wie diese Reize wirken, merkt schnell, warum entspanntes Kennenlernen in einer ruhigen Umgebung so viel angenehmer ist."
+    ],
+    "sections": [
+      {
+        "heading": "Das Prinzip der variablen Belohnung",
+        "paragraphs": [
+          "Beim schnellen Wischen weißt du nie, ob das nächste Profil ein Treffer ist oder nicht. Genau diese Ungewissheit sorgt für kurze Spannungsmomente – ähnlich wie beim Ziehen an einem Hebel. Dein Gehirn gewöhnt sich an den schnellen Kick des nächsten Bildes.",
+          "Das Problem dabei: Ein echtes Gespräch liefert keinen Sekundentakt-Kick. Es braucht Geduld, Zuhören und zwei Minuten Ruhe zum Formulieren. Wer sich an das Tempo des Wischens gewöhnt hat, empfindet normale Gespräche oft plötzlich als zu langsam – obwohl genau dort Nähe entsteht.",
+          "Nach einigen Wochen entsteht dadurch oft eine Art innerer Unruhe: Man wischt weiter, obwohl man eigentlich müde ist, und hofft auf das eine Profil, das plötzlich alles verändert. Diese Mischung aus Langeweile und Erwartung kostet viel mehr Energie, als man im Moment merkt."
+        ]
+      },
+      {
+        "heading": "Wie Push-Meldungen und Feeds Unruhe erzeugen",
+        "paragraphs": [
+          "Ständige Hinweise auf angebliche neue Likes, ablaufende Chancen oder besondere Momente erzeugen künstliche Dringlichkeit. Sie ziehen dich immer wieder aus deinem Alltag heraus, selbst wenn du gerade gar keine Lust auf Dating hast.",
+          "Mit der Zeit entsteht ein merkwürdiger Widerspruch: Man verbringt viel Bildschirmzeit mit Dating-Apps, hat aber kaum echte Begegnungen. Aus Vorfreude wird Abstumpfung."
+        ],
+        "bullets": [
+          "Prüfe, ob du eine App aus echter Neugier öffnest oder nur aus Langeweile in kurzen Pausen.",
+          "Lege feste, ruhige Zeiten fürs Schreiben fest statt reflexartig zwischendurch zu wischen.",
+          "Achte auf Plattformen ohne künstliche Spielmechaniken, Zähler oder endlose Foto-Stapel.",
+          "Miss deinen Erfolg nicht an der Anzahl der Matches, sondern an der Qualität deiner Gespräche."
+        ]
+      },
+      {
+        "heading": "Bewusstes Design ohne künstliche Reize",
+        "paragraphs": [
+          "Vela geht bewusst den umgekehrten Weg: keine KI-gestützte Suchtoptimierung, kein endloses Durchwischen nach schnellen Bildern und keine lauten Spieltricks. Stattdessen liest du zuerst ein paar ehrliche Sätze und entscheidest in Ruhe, ob du antworten möchtest.",
+          "Weil Vela direkt im Browser läuft, bleibt dein Smartphone frei von dauernder App-Unruhe. Du öffnest die Seite, wenn du wirklich da bist – und schließt sie wieder mit einem klaren Kopf.",
+          "Schon nach wenigen Tagen ohne endloses Wischen spüren viele Menschen, wie der Kopf wieder ruhiger wird. Statt fünfzig Gesichter in zehn Minuten zu überfliegen, reicht ein einziges echtes Gespräch am Abend – und genau das fühlt sich wieder nach menschlicher Begegnung an."
+        ]
+      }
+    ],
+    "takeaways": [
+      "Schnelles Swipen setzt auf kurze Spannungsmomente, die echtes Zuhören oft verdrängen.",
+      "Künstliche Dringlichkeit durch ständige Push-Reize fördert Bildschirmzeit, aber selten gute Treffen.",
+      "Feste, bewusste Zeiten fürs Schreiben brechen das automatische Scrollen im Alltag auf.",
+      "Ruhiges Dating ohne Spielmechaniken gibt echten Gesprächen wieder den nötigen Raum."
+    ],
+    "relatedSeoPaths": [
+      "/dating-ohne-ki",
+      "/open-source-dating-app"
+    ]
+  },
+  {
+    "slug": "offener-quellcode-und-sicherheit-beim-dating",
+    "title": "Warum Transparenz beim Datenschutz mehr zählt als große Versprechen",
+    "description": "Woran erkennst du beim Online-Dating ehrlichen Datenschutz? Über offenen Quellcode, klare Grenzen und nachvollziehbare Regeln ohne Werbe-Tracker.",
+    "kicker": "Open Source",
+    "publishedAt": "2026-12-26",
+    "readingMinutes": 4,
+    "summary": "Viele Plattformen versprechen maximale Sicherheit, bleiben aber eine Blackbox. Warum überprüfbare Offenheit und ehrliche Grenzen mehr Vertrauen schaffen.",
+    "intro": [
+      "Fast jede Dating-Plattform schreibt heute große Worte über Privatsphäre und Sicherheit auf ihre Startseite. Doch für Nutzerinnen und Nutzer ist kaum zu erkennen, was im Hintergrund tatsächlich passiert: Welche Daten werden gespeichert, welche Skripte laufen mit und wie werden Profile überhaupt sortiert?",
+      "Echtes Vertrauen entsteht nicht durch makellose Werbesprüche, sondern durch Nachvollziehbarkeit. Gerade beim Online-Dating, wo persönliche Gedanken und Fotos im Spiel sind, zählt Transparenz mehr als jedes Hochglanzversprechen."
+    ],
+    "sections": [
+      {
+        "heading": "Woran du ehrlichen Datenschutz im Alltag erkennst",
+        "paragraphs": [
+          "Ein gutes erstes Zeichen ist verständliche Sprache. Wenn eine Datenschutzerklärung klar benennt, welche Angaben wirklich nötig sind und auf welche Daten bewusst verzichtet wird, ist das ein starkes Signal. Ebenso wichtig ist der Verzicht auf Werbe-Tracker und Drittanbieter-Skripte, die dein Verhalten über verschiedene Websites hinweg verfolgen.",
+          "Genauso aussagekräftig ist, ob eine Plattform ehrlich über ihre Grenzen spricht. Keine Technik der Welt kann jede unehrliche Absicht vollständig verhindern. Seriöse Angebote erklären deshalb offen, welche Schutzmechanismen es gibt – und wo gesunder Menschenverstand weiterhin wichtig bleibt.",
+          "Hilfreich ist auch ein kurzer Blick darauf, wie einfach du deine eigenen Angaben wieder ändern oder löschen kannst. Gute Privatsphäre zeigt sich nicht nur bei der Anmeldung, sondern vor allem daran, dass du jederzeit die Kontrolle über dein Profil und deine Nachrichten behältst."
+        ]
+      },
+      {
+        "heading": "Was offener Quellcode konkret leistet",
+        "paragraphs": [
+          "Bei einem Open-Source-Projekt wie Vela ist der Quellcode öffentlich einsehbar. Wer technisch interessiert ist, kann selbst nachprüfen, wie der Foto-Schleier funktioniert, ob tatsächlich keine KI-Bewertung im Hintergrund läuft und welche Daten im Browser verarbeitet werden.",
+          "Du musst dafür selbst nicht programmieren können. Allein die Tatsache, dass unabhängige Menschen den Code lesen, prüfen und verbessern können, schafft eine ganz andere Verantwortung als bei geschlossenen Systemen, in die niemand hineinsehen darf."
+        ],
+        "bullets": [
+          "Überprüfbare Regeln statt geheimer Ranking-Logik im Hintergrund.",
+          "Kein Bedarf an versteckten Werbe-Trackern oder externen Profiling-Skripten.",
+          "Klare, ehrliche Kommunikation darüber, was die Plattform leistet und was nicht.",
+          "Direkte Nutzung im Browser ohne unübersichtliche App-Berechtigungen am Smartphone."
+        ]
+      },
+      {
+        "heading": "Vertrauen wächst durch Einfachheit",
+        "paragraphs": [
+          "Je schlanker ein System gebaut ist, desto weniger unnötige Angriffsflächen und Datenströme entstehen. Bei Vela geht es um das Wesentliche: ein klares Profil, echte Nachrichten und ein Foto-Schleier, der sich nach drei gegenseitigen Nachrichten hebt.",
+          "Wer auf Transparenz statt auf große Versprechen setzt, schafft eine Umgebung, in der sich Menschen entspannter öffnen können – weil sie wissen, woran sie sind.",
+          "Datenschutz ist beim Online-Dating kein trockenes Technikthema, sondern die Grundlage für entspanntes Schreiben. Wenn du nicht ständig überlegen musst, wer im Hintergrund mitliest oder Daten weiterverkauft, fällt es viel leichter, ganz einfach du selbst zu sein."
+        ]
+      }
+    ],
+    "takeaways": [
+      "Ehrlicher Datenschutz zeigt sich an klaren Regeln, Datenminimierung und dem Verzicht auf Werbe-Tracker.",
+      "Offener Quellcode macht Behauptungen überprüfbar, statt nur auf Vertrauen zu hoffen.",
+      "Seriöse Plattformen benennen auch ihre Grenzen ehrlich, statt perfekte Sicherheit zu versprechen.",
+      "Schlanke Browser-Anwendungen reduzieren unnötige Berechtigungen und Datenströme."
+    ],
+    "relatedSeoPaths": [
+      "/open-source-dating-app",
+      "/dating-ohne-ki"
+    ]
+  },
+  {
+    "slug": "slow-dating-in-der-dach-region-grenzuebergreifend",
+    "title": "Slow Dating in der DACH-Region: Kennenlernen zwischen Salzburg, Bayern und der Schweiz",
+    "description": "Tipps für bewusstes Kennenlernen über Landesgrenzen hinweg: realistische Bahnstrecken, gute Treffpunkte auf halbem Weg und echte Gespräche.",
+    "kicker": "DACH & Region",
+    "publishedAt": "2026-12-26",
+    "readingMinutes": 4,
+    "summary": "In Grenzregionen wie Salzburg–Bayern oder Vorarlberg–Ostschweiz liegen interessante Menschen oft nur eine kurze Zugfahrt entfernt. So gelingt entspanntes Kennenlernen.",
+    "intro": [
+      "Wer in Salzburg, Tirol oder Vorarlberg lebt, merkt im Alltag schnell, wie wenig eine Staatsgrenze über echte Nähe aussagt. Von Salzburg nach Freilassing, Traunstein oder Rosenheim ist es oft kürzer als in eine andere österreichische Landeshauptstadt – und am Bodensee liegen Bregenz, Lindau und St. Gallen praktisch nebeneinander.",
+      "Trotzdem schränken viele Menschen ihre Suche unbewusst zu stark ein oder verlieren sich umgekehrt in endlosen Fernkontakten ohne realistisches Treffen. Mit etwas Augenmaß lässt sich grenzübergreifendes Slow Dating erstaunlich entspannt gestalten."
+    ],
+    "sections": [
+      {
+        "heading": "Realistische Wege statt Luftlinie zählen",
+        "paragraphs": [
+          "Auf der Karte sehen sechzig Kilometer manchmal nah aus, im Alltag entscheidet aber die Verbindung. Eine direkte Zugstrecke mit Westbahn, Railjet oder regionaler S-Bahn macht ein spontanes Treffen viel einfacher als eine kurvige Strecke ohne gute Anbindung.",
+          "Überlege dir schon früh, welche Fahrtzeit für dich im normalen Alltag realistisch bleibt. Wer etwa rund um Salzburg wohnt, erreicht das Berchtesgadener Land oder den Chiemgau entspannt – während tägliches Pendeln über mehrere Stunden auf Dauer schnell anstrengend wird.",
+          "Besonders in der DACH-Region spielen auch regionale Fahrkarten und Taktverbindungen eine große Rolle. Wer einmal prüft, wie oft am Abend der letzte Zug zurückfährt, spart sich unnötige Hektik und kann ein Treffen entspannt genießen, ohne ständig auf die Uhr schauen zu müssen."
+        ]
+      },
+      {
+        "heading": "Gute Treffpunkte auf halbem Weg wählen",
+        "paragraphs": [
+          "Wenn ihr in verschiedenen Städten oder diesseits und jenseits der Grenze wohnt, ist ein neutraler, gut erreichbarer Ort auf halbem Weg ideal. Ein helles Café nahe dem Bahnhof oder eine kleine Altstadt-Runde sorgt dafür, dass niemand den ganzen Aufwand allein trägt.",
+          "Gerade bei einem ersten Treffen über eine etwas längere Anfahrt hilft eine klare zeitliche Planung: Lieber am frühen Nachmittag für ein bis zwei Stunden verabreden, sodass beide entspannt wieder nach Hause kommen und kein künstlicher Erwartungsdruck entsteht."
+        ],
+        "bullets": [
+          "Zwischen Salzburg und Bayern bieten sich etwa Salzburg-Altstadt, Bad Reichenhall oder Traunstein als entspannte Treffpunkte an.",
+          "Rund um den Bodensee lassen sich Treffen in Bregenz, Lindau oder St. Gallen leicht mit der Bahn verbinden.",
+          "Zwischen Tirol und Südbayern funktionieren Kufstein oder Rosenheim gut als unkomplizierte Mitte.",
+          "Klärt vorab offen, wie flexibel ihr zeitlich seid, damit kein unnötiger Stress bei der Anreise entsteht."
+        ]
+      },
+      {
+        "heading": "Warum erst kennenlernen bei größeren Distanzen besonders hilft",
+        "paragraphs": [
+          "Wenn eine Anfahrt dreißig oder fünfzig Minuten dauert, möchtest du vorher wissen, ob die Chemie im Gespräch überhaupt stimmt. Genau hier spielt Slow Dating seine Stärke aus: Durch ruhige Nachrichten merkst du schon vor dem ersten Treffen, ob ihr denselben Humor teilt und einander wirklich zuhört.",
+          "Bei Vela lernst du dein Gegenüber zuerst über ehrliche Sätze kennen, bevor der Foto-Schleier nach drei gegenseitigen Nachrichten fällt. So fährst du nur dann los, wenn du dich wirklich auf das Gespräch freust.",
+          "Wenn beide Seiten offen über Entfernung, Alltag und Wochenendpläne sprechen, wird aus der Landesgrenze schnell eine Nebensache. Eine kurze Fahrt in die Nachbarstadt kann sich sogar wie ein kleiner Tapetenwechsel anfühlen – vorausgesetzt, die Basis im Gespräch stimmt bereits."
+        ]
+      }
+    ],
+    "takeaways": [
+      "Bei grenzübergreifendem Dating zählt die reale Zug- oder Fahrtzeit mehr als die reine Kilometerzahl.",
+      "Ein öffentlicher Treffpunkt auf halbem Weg nahe einem Bahnhof macht das erste Date für beide fair.",
+      "Ein kurzes Nachmittagstreffen nimmt den Druck aus einer etwas längeren Anreise.",
+      "Gute Gespräche vorab helfen dabei, nur für wirklich stimmige Begegnungen loszufahren."
+    ],
+    "relatedSeoPaths": [
+      "/slow-dating-salzburg",
+      "/open-source-dating-app"
+    ]
+  },
 ];
 
 const MONTHS_DE = [
